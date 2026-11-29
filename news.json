@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-11-28T19:13:00.530Z",
+  "generatedAt": "2026-11-29T01:44:04.630Z",
   "items": [
+    {
+      "id": "n_3933843841",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+      "summary": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker treffen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+      "publishedAt": "2026-11-29T01:43:27.000Z"
+    },
+    {
+      "id": "n_3c1bda29b6",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Erdbeben verursacht Schäden im Großraum Los Angeles",
+      "summary": "Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5.0 hat Kalifornien erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
+      "publishedAt": "2026-11-29T01:42:59.000Z"
+    },
+    {
+      "id": "n_987d6cc5f1",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "New York feiert 100. Thanksgiving-Parade nach",
+      "summary": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
+      "publishedAt": "2026-11-28T20:48:28.000Z"
+    },
+    {
+      "id": "n_3aa866a6f1",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
+      "summary": "Pfiffe, Buhrufe und Parteiaustritte teils via Saalmikrofon: Beim BSW-Bundesparteitag prallte Wagenknechts Idee vom \"Magdeburger Weg\" auf den Wunsch nach klarer Abgrenzung zur AfD. Durchgesetzt hat sich Wagenknecht - mit Folgen. Von A. Budweg.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html",
+      "publishedAt": "2026-11-28T20:06:42.000Z"
+    },
     {
       "id": "n_3ba5e9eb4f",
       "type": "news",
@@ -39,55 +83,11 @@
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Bundeskongress der Jusos: Heil wirbt auf der Bühne um Unterstützung",
+      "headline": "Bundeskongress der Jusos: Heil wirbt um Unterstützung",
       "summary": "Die Jusos wollen eine Frau an der Spitze der SPD. Bislang kandidiert aber nur ein Mann: Hubertus Heil. Auf dem Juso-Bundeskongress warb er um Unterstützung. Aber auch eine hoch gehandelte SPD-Frau meldete sich zu Wort. Von N. Kohnert und C. Nagel.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
       "publishedAt": "2026-11-28T17:15:17.000Z"
-    },
-    {
-      "id": "n_fd281dcdc4",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Bundesparteitag: BSW gegen Abgrenzung von AfD - mehrere Austritte",
-      "summary": "Das BSW will mit der AfD zusammenarbeiten. Ein Antrag, sich stärker abzugrenzen, fand auf dem Bundesparteitag keine Mehrheit. Daraufhin traten 30 Mitglieder aus der Partei aus - darunter Mitgründer Ernst.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html",
-      "publishedAt": "2026-11-28T16:10:05.000Z"
-    },
-    {
-      "id": "n_38701e2916",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
-      "summary": "Bei erneuten Protesten in Albanien ist es zu Zusammenstößen zwischen Demonstrierenden und der Polizei gekommen. Der Unmut richtet sich seit Monaten gegen Großinvestoren und vermeintlich korrupte Politiker.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
-      "publishedAt": "2026-11-28T15:50:05.000Z"
-    },
-    {
-      "id": "n_00e6484e4f",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-      "summary": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-      "publishedAt": "2026-11-28T15:45:16.000Z"
-    },
-    {
-      "id": "n_ea04e244a8",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Flugverkehr am Airport Köln/Bonn nach Drohnensichtung zeitweise gestoppt",
-      "summary": "Am Airport Köln/Bonn ist am späten Abend der Flugverkehr vorübergehend eingestellt worden. Anlass war eine gesichtete Drohne. Warum sie dort unterwegs war, ist unklar. Mittlerweile können die Flugzeuge wieder starten und landen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/drohnensichtung-flugverkehr-am-airport-koelnbonn-gestoppt-100.html",
-      "publishedAt": "2026-11-28T15:35:00.000Z"
     },
     {
       "id": "n_e4a68ef663",
