@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-11-29T19:38:06.402Z",
+  "generatedAt": "2026-11-30T02:17:37.233Z",
   "items": [
+    {
+      "id": "n_34ed7f72ad",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+      "summary": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+      "publishedAt": "2026-11-30T00:04:18.000Z"
+    },
+    {
+      "id": "n_f0b16eeccf",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "summary": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+      "publishedAt": "2026-11-29T20:29:30.000Z"
+    },
     {
       "id": "n_c420d27335",
       "type": "news",
@@ -68,28 +90,6 @@
       "publishedAt": "2026-11-29T16:08:50.000Z"
     },
     {
-      "id": "n_d07ec6a300",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-      "summary": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-      "publishedAt": "2026-11-29T15:44:41.000Z"
-    },
-    {
-      "id": "n_5089e52088",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-      "summary": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-      "publishedAt": "2026-11-29T14:22:26.000Z"
-    },
-    {
       "id": "n_e4a68ef663",
       "type": "news",
       "topic": "tech",
@@ -106,7 +106,7 @@
       "topic": "tech",
       "lang": "de",
       "headline": "Kritik an elektronischer Patientenakte: „Es brennt bei der ePA“",
-      "summary": "Ex-Datenschützer Ulrich Kelber sieht gravierende Mängel bei der elektronischen Patientenakte und fordert stattdessen föderale Datenhaltung.",
+      "summary": "Der frühere Bundesdatenschutzbeauftragte sieht gravierende Mängel bei der elektronischen Patientenakte und fordert stattdessen föderale Datenhaltung.",
       "source": "heise online",
       "url": "https://www.heise.de/news/Kritik-an-elektronischer-Patientenakte-Es-brennt-bei-der-ePA-11541550.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
       "publishedAt": "2026-11-28T14:51:00.000Z"
@@ -266,6 +266,39 @@
       "publishedAt": "2026-11-29T10:59:02.000Z"
     },
     {
+      "id": "n_024667471f",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T23:19:35.000Z"
+    },
+    {
+      "id": "n_b9b99290b5",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T21:25:49.000Z"
+    },
+    {
+      "id": "n_7978368930",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Harry Styles fan injured after falling from balcony at concert",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T21:00:57.000Z"
+    },
+    {
       "id": "n_b817c72d07",
       "type": "news",
       "topic": "general",
@@ -315,43 +348,10 @@
       "topic": "general",
       "lang": "en",
       "headline": "Why Spain's election is so important",
-      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T08:41:47.000Z"
-    },
-    {
-      "id": "n_502b17e140",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T05:44:25.000Z"
-    },
-    {
-      "id": "n_ba3dbc5857",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Google halts 'illegal construction' of Belgian AI data centre",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T02:28:05.000Z"
-    },
-    {
-      "id": "n_f873d13ab8",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T02:17:31.000Z"
     },
     {
       "id": "n_12e93693f2",
@@ -530,6 +530,17 @@
       "publishedAt": "2026-11-26T12:15:42.000Z"
     },
     {
+      "id": "n_5e8e56494b",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different Hou",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "publishedAt": "2026-11-29T21:43:48.000Z"
+    },
+    {
       "id": "n_73f44d865d",
       "type": "news",
       "topic": "ai",
@@ -605,17 +616,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
       "publishedAt": "2026-11-25T14:12:33.000Z"
-    },
-    {
-      "id": "n_929f2b2360",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Has vibe coding made open source the new normal for synths?",
-      "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding commu",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "publishedAt": "2026-11-25T13:00:00.000Z"
     },
     {
       "id": "n_cb4782794f",
