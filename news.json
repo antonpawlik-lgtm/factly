@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-04T22:13:37.554Z",
+  "generatedAt": "2026-12-05T04:56:09.249Z",
   "items": [
+    {
+      "id": "n_86441f2be3",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "summary": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+      "publishedAt": "2026-12-05T02:31:52.000Z"
+    },
+    {
+      "id": "n_5d49d9bcfe",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
+      "summary": "Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
+      "publishedAt": "2026-12-05T02:03:03.000Z"
+    },
+    {
+      "id": "n_57ee725163",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
+      "summary": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
+      "publishedAt": "2026-12-04T23:04:32.000Z"
+    },
     {
       "id": "n_a7abbcd427",
       "type": "news",
@@ -55,39 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
       "publishedAt": "2026-12-04T18:51:08.000Z"
-    },
-    {
-      "id": "n_22ff3f0f89",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
-      "summary": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-      "publishedAt": "2026-12-04T18:15:13.000Z"
-    },
-    {
-      "id": "n_634191bdfe",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
-      "summary": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leiterer.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
-      "publishedAt": "2026-12-04T17:30:13.000Z"
-    },
-    {
-      "id": "n_e4f82e10e0",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
-      "summary": "Nach dem \"PiSA-Schock\" vor 25 Jahren verbesserte sich das deutsche Bildungssystem deutlich. Doch seit einigen Jahren werden die Leistungen wieder schlechter. Wie gelingt eine nachhaltige Trendumkehr? Von Anja Braun.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
-      "publishedAt": "2026-12-04T17:27:28.000Z"
     },
     {
       "id": "n_263a04904e",
@@ -266,6 +266,50 @@
       "publishedAt": "2026-12-04T15:54:02.000Z"
     },
     {
+      "id": "n_b321d7bd11",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T03:48:08.000Z"
+    },
+    {
+      "id": "n_cbe6a091e3",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T02:34:15.000Z"
+    },
+    {
+      "id": "n_65b4340dd3",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T02:00:24.000Z"
+    },
+    {
+      "id": "n_bfeb9681ff",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Second US judge blocks Trump's plan to build giant arch",
+      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T01:32:05.000Z"
+    },
+    {
       "id": "n_3db4acb0cf",
       "type": "news",
       "topic": "general",
@@ -299,28 +343,6 @@
       "publishedAt": "2026-12-04T21:14:42.000Z"
     },
     {
-      "id": "n_cbe6a091e3",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T21:13:36.000Z"
-    },
-    {
-      "id": "n_65b4340dd3",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T21:00:52.000Z"
-    },
-    {
       "id": "n_68b8037d46",
       "type": "news",
       "topic": "general",
@@ -332,26 +354,26 @@
       "publishedAt": "2026-12-04T20:54:46.000Z"
     },
     {
-      "id": "n_b321d7bd11",
+      "id": "n_ad1c1e1c2f",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "headline": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T20:13:49.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T02:08:26.000Z"
     },
     {
-      "id": "n_9c4a2f723b",
+      "id": "n_0ba8b19209",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+      "headline": "Tech Now",
+      "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T20:03:12.000Z"
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T01:00:00.000Z"
     },
     {
       "id": "n_117f23a5bb",
@@ -409,26 +431,26 @@
       "publishedAt": "2026-12-04T00:14:54.000Z"
     },
     {
-      "id": "n_ad1c1e1c2f",
+      "id": "n_b1dfc84a95",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "The biggest revelations of Jensen Huang's week in Washington",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T22:51:27.000Z"
+      "headline": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "publishedAt": "2026-12-04T22:52:03.000Z"
     },
     {
-      "id": "n_91ebe589a2",
+      "id": "n_ffe471c205",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "China seeks to regulate relationships between humans and robots",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T18:53:03.000Z"
+      "headline": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "publishedAt": "2026-12-04T22:14:15.000Z"
     },
     {
       "id": "n_7c8057d636",
@@ -495,28 +517,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
       "publishedAt": "2026-12-04T18:27:06.000Z"
-    },
-    {
-      "id": "n_882a29a9d7",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "publishedAt": "2026-12-04T17:37:42.000Z"
-    },
-    {
-      "id": "n_0f0f821da5",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Research roundup: 6 cool science stories we almost missed",
-      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-      "publishedAt": "2026-12-04T17:10:18.000Z"
     },
     {
       "id": "n_4e02ed2490",
@@ -923,7 +923,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "Threat of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "headline": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
