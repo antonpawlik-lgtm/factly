@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-05T22:03:17.772Z",
+  "generatedAt": "2026-12-06T04:35:08.393Z",
   "items": [
+    {
+      "id": "n_7a02815c99",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+      "summary": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+      "publishedAt": "2026-12-06T03:58:54.000Z"
+    },
+    {
+      "id": "n_aa529c694f",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
+      "summary": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
+      "publishedAt": "2026-12-06T03:04:03.000Z"
+    },
+    {
+      "id": "n_8632dd0bb3",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Wie China den Bau von Rechenzentren vorantreibt",
+      "summary": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
+      "publishedAt": "2026-12-06T03:03:55.000Z"
+    },
+    {
+      "id": "n_c114f1fda3",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+      "summary": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+      "publishedAt": "2026-12-06T03:03:40.000Z"
+    },
     {
       "id": "n_a8bbc89e83",
       "type": "news",
@@ -44,50 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
       "publishedAt": "2026-12-05T17:24:38.000Z"
-    },
-    {
-      "id": "n_f33cd5d97a",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
-      "summary": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
-      "publishedAt": "2026-12-05T16:01:48.000Z"
-    },
-    {
-      "id": "n_86441f2be3",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-      "summary": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt. Wer dafür verantwortlich ist, ist unklar. Die iranische Armee spricht von \"friendly fire\".",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
-      "publishedAt": "2026-12-05T15:57:47.000Z"
-    },
-    {
-      "id": "n_eff9501f1b",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-      "summary": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-      "publishedAt": "2026-12-05T15:27:46.000Z"
-    },
-    {
-      "id": "n_f5ef43c09c",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
-      "summary": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
-      "publishedAt": "2026-12-05T15:10:56.000Z"
     },
     {
       "id": "n_e298ab6c19",
@@ -178,6 +178,17 @@
       "publishedAt": "2026-12-04T09:46:00.000Z"
     },
     {
+      "id": "n_aa5b75e9b0",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Kryptografie: Anthropic und OpenAI finden Lücken in Verschlüsselung",
+      "summary": "Anthropic und OpenAI haben bei Tests mit neuen KI-Modellen Schwachstellen in verbreiteter Kryptografie gefunden. (Verschlüsselung, KI)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html",
+      "publishedAt": "2026-12-05T22:09:01.000Z"
+    },
+    {
       "id": "n_6f3d23ff94",
       "type": "news",
       "topic": "tech",
@@ -255,17 +266,6 @@
       "publishedAt": "2026-12-05T10:57:01.000Z"
     },
     {
-      "id": "n_c4bf3aeb82",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein",
-      "summary": "Ein Designfehler bremst die Fahrcomputer von rund vier Millionen Elektroautos aus. Tesla hatte den Käufern autonomes Fahren versprochen. (Tesla, Elektroauto)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html",
-      "publishedAt": "2026-12-05T10:28:01.000Z"
-    },
-    {
       "id": "n_2e85b3299b",
       "type": "news",
       "topic": "general",
@@ -274,7 +274,18 @@
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T22:02:07.000Z"
+      "publishedAt": "2026-12-06T03:21:21.000Z"
+    },
+    {
+      "id": "n_9d97d5f04c",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Watch: What we know about attack on Pakistan mine",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T22:59:01.000Z"
     },
     {
       "id": "n_6b1a785933",
@@ -292,7 +303,7 @@
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
@@ -325,7 +336,7 @@
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Hezbollah says it is launching political movement to defend its existence",
+      "headline": "Hezbollah says it is launching political campaign to defend its existence",
       "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
@@ -343,15 +354,15 @@
       "publishedAt": "2026-12-05T16:59:38.000Z"
     },
     {
-      "id": "n_68b8037d46",
+      "id": "n_4c9b07c936",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "headline": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T15:55:50.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T00:37:46.000Z"
     },
     {
       "id": "n_047acc1d50",
@@ -429,17 +440,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-04T21:14:42.000Z"
-    },
-    {
-      "id": "n_117f23a5bb",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T18:26:00.000Z"
     },
     {
       "id": "n_e60bd22b53",
@@ -530,6 +530,17 @@
       "publishedAt": "2026-12-04T19:48:39.000Z"
     },
     {
+      "id": "n_f9c8f6bb2c",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to canc",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "publishedAt": "2026-12-05T22:46:47.000Z"
+    },
+    {
       "id": "n_aa094c6772",
       "type": "news",
       "topic": "ai",
@@ -605,17 +616,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
       "publishedAt": "2026-12-03T22:59:14.000Z"
-    },
-    {
-      "id": "n_868471174b",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "publishedAt": "2026-12-03T20:22:46.000Z"
     },
     {
       "id": "n_67e1399c1f",
@@ -934,7 +934,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "headline": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
