@@ -1,93 +1,115 @@
 {
-  "generatedAt": "2026-12-14T09:13:00.357Z",
+  "generatedAt": "2026-12-15T09:01:16.194Z",
   "items": [
     {
-      "id": "n_8ba1b8f14d",
+      "id": "n_862a515178",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Ringen um SPD-Vorsitz: Arbeitnehmerflügel will Heil als Co-Parteichef",
-      "summary": "Ex-Arbeitsminister Heil hat seinen Hut für den SPD-Vorsitz in den Ring geworfen. Bisher hatte er dafür wenig Unterstützung. Nun bekommt er einflussreiche Fürsprecher.",
+      "headline": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
+      "summary": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
-      "publishedAt": "2026-12-14T08:29:12.000Z"
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
+      "publishedAt": "2026-12-15T07:49:24.000Z"
     },
     {
-      "id": "n_b5cc663edb",
+      "id": "n_e32f66354f",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-      "summary": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+      "headline": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge",
+      "summary": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels. Um sie langfristig zu erhalten, müssen einer Studie zufolge Milliarden neuer Bäume gepflanzt werden.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-      "publishedAt": "2026-12-14T08:03:46.000Z"
+      "url": "https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html",
+      "publishedAt": "2026-12-15T06:43:09.000Z"
     },
     {
-      "id": "n_5c924d0d01",
+      "id": "n_947686e83b",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Weltweit Störungen bei Meta-Diensten wie Facebook und WhatsApp",
-      "summary": "Nutzer von Meta-Diensten wie WhatsApp oder Facebook melden seit dem frühen Morgen massive Störungen. Der US-Konzern bestätigte das, nannte aber bisher keine Gründe. Auch beim Microsoft-Dienst Azure gibt es Probleme.",
+      "headline": "Marktbericht: Abschied von der Jahresendrally?",
+      "summary": "Der DAX dürfte heute mit Kursverlusten in den Handel starten. Viele Tage für eine Jahresendrally bleiben nicht mehr. Vielleicht sorgen die guten Zahlen des SAP-Rivalen Oracle für Kaufstimmung.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
-      "publishedAt": "2026-12-14T07:49:52.000Z"
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+      "publishedAt": "2026-12-15T06:26:10.000Z"
     },
     {
-      "id": "n_0bb29994e0",
+      "id": "n_51e3b9522b",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Kommission übergibt Vorschläge für Änderungen im Mietrecht",
-      "summary": "Was tun gegen Mietwucher? Und damit die Mietpreisbremse stärker greift? Mit diesen Fragen hat sich eine Expertengruppe befasst. Nun liefert sie ihre Vorschläge an die Bundesregierung. Von Dagmar Pepping.",
+      "headline": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+      "summary": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-100.html",
-      "publishedAt": "2026-12-14T07:45:17.000Z"
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+      "publishedAt": "2026-12-15T06:02:52.000Z"
     },
     {
-      "id": "n_d1eb0100bb",
+      "id": "n_90fb73a453",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Ecuador ruft wegen El Niño Notstand aus",
-      "summary": "Starkregen, Erdrutsche und etliche Tote: In Ecuador sind die Folgen von El Niño besonders dramatisch. Um den Menschen im Land schneller helfen zu können, hat die Regierung nun den Notstand erklärt.",
+      "headline": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
+      "summary": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/ecuador-notstand-el-nino-100.html",
-      "publishedAt": "2026-12-14T07:01:12.000Z"
+      "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
+      "publishedAt": "2026-12-15T04:05:18.000Z"
     },
     {
-      "id": "n_ecd18273cf",
+      "id": "n_5c8e1ecd00",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "UN fordern Ausweitung der Winterhilfe für den Gazastreifen",
-      "summary": "Winterliche Bedingungen verschärfen die humanitäre Lage im Gazastreifen. Die UN drängen auf rasche Ausweitung der Hilfsmaßnahmen - und setzen auf Gespräche mit Israels neuer Regierung.",
+      "headline": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
+      "summary": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/un-gaza-winterhilfe-100.html",
-      "publishedAt": "2026-12-14T06:34:58.000Z"
+      "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
+      "publishedAt": "2026-12-15T02:42:52.000Z"
     },
     {
-      "id": "n_4a4f8f0076",
+      "id": "n_128b568d02",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Marktbericht: Anleger lassen zum Wochenstart Vorsicht walten",
-      "summary": "Zum Start in die neue Börsenwoche dürften die Anleger vorsichtig bleiben. Der EZB-Zinsentscheid steht an und die Sorgen um den KI-Boom reißen nicht ab. Von einer Jahresendrally spricht derzeit kaum jemand.",
+      "headline": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
+      "summary": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
-      "publishedAt": "2026-12-14T06:27:18.000Z"
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
+      "publishedAt": "2026-12-15T01:58:05.000Z"
     },
     {
-      "id": "n_142c93ee17",
+      "id": "n_662cfd2376",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
-      "summary": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
+      "headline": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
+      "summary": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
-      "publishedAt": "2026-12-14T06:15:41.000Z"
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
+      "publishedAt": "2026-12-15T00:55:31.000Z"
+    },
+    {
+      "id": "n_c620fae12e",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Microsoft wirft Legacy-BIOS-Unterstützung über Bord",
+      "summary": "Künftige Windows-Versionen werden kein Legacy-BIOS mehr unterstützen. Grund ist die fehlende Secure-Boot-Unterstützung.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-15T08:33:00.000Z"
+    },
+    {
+      "id": "n_135f0d8d29",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Microsoft verpennt Support-Ende und deinstalliert MS365-App-Updates",
+      "summary": "Aus Versehen hat Microsoft Updates für MS365-Apps auf nicht mehr unterstütztem Windows verteilt. Nun deinstalliert Microsoft sie.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Microsoft-verpennt-Support-Ende-und-deinstalliert-MS365-App-Updates-11560791.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-15T06:50:00.000Z"
     },
     {
       "id": "n_99fa919d32",
@@ -156,202 +178,224 @@
       "publishedAt": "2026-12-11T07:26:00.000Z"
     },
     {
-      "id": "n_dc086fd226",
+      "id": "n_526d4c49b0",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "NASA: Voyager 1 sendet dank Notizen aus dem Jahr 1981 wieder Daten",
-      "summary": "Bevor sich die Weltraumsonde Voyager 1 über einen Lichttag von der Erde entfernt hat, hat sie aufgehört, Daten zur Erde zu schicken. Jetzt klappt das wieder.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-11T06:52:00.000Z"
-    },
-    {
-      "id": "n_57a0fe02f9",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Nach Anhörung: Abgeordnete beider Parteien wollen Nvidia-Chef Huang loswerden",
-      "summary": "Der wieder eingesetzte Nvidia-CEO musste sich im US-Kongress erneut Fragen stellen. Das war zwar geheim, die Kritik aus beiden Parteien danach aber nicht.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Nach-Anhoerung-Abgeordnete-beider-Parteien-wollen-Nvidia-Chef-Huang-loswerden-11556990.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-11T06:20:00.000Z"
-    },
-    {
-      "id": "n_e5b8c55e0e",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Anzeige: Logitech MX Master 3S für unter 80 Euro bei Amazon",
-      "summary": "Mit Logitechs MX Master 3S lassen sich mehrere Computer steuern und sogar Dateien zwischen Windows-PCs und Macs übertragen. Bei Amazon ist die beliebte kabellose Maus wieder reduziert. (Maus, Amazon)",
+      "headline": "Anzeige: Wenn KI-Piloten funktionieren, aber die Skalierung scheitert",
+      "summary": "KI-Piloten überzeugen, doch im produktiven Betrieb entstehen neue Risiken. Warum Infrastruktur, Security und Datenkontrolle über den Erfolg entscheiden. (Telekom, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-logitech-mx-master-3s-fuer-unter-80-euro-bei-amazon-2612-216331.html",
-      "publishedAt": "2026-12-14T09:00:02.000Z"
+      "url": "https://www.golem.de/news/anzeige-wenn-ki-piloten-funktionieren-aber-die-skalierung-scheitert-2612-216355.html",
+      "publishedAt": "2026-12-15T08:06:02.000Z"
     },
     {
-      "id": "n_d91bb6f9dd",
+      "id": "n_eca257048c",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "State of CMS: Webprofis setzen auf KI und kehren Wordpress den Rücken",
-      "summary": "Fast alle Webprofis lassen KI im CMS mitarbeiten. Selbst veröffentlichen darf sie aber kaum. (CMS, Studien)",
+      "headline": "Altersvorsorgedepot: Trade Republic macht sich zum Rentenversicherer",
+      "summary": "Der Neobroker sichert Altersvorsorgedepots künftig selbst ab. Zur Wahl stehen eine 80-Prozent-Garantie und lebenslange Rente. (Versicherung, Wirtschaft)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/state-of-cms-webprofis-setzen-auf-ki-und-kehren-wordpress-den-ruecken-2612-216329.html",
-      "publishedAt": "2026-12-14T08:28:02.000Z"
+      "url": "https://www.golem.de/news/altersvorsorgedepot-trade-republic-macht-sich-zum-rentenversicherer-2612-216379.html",
+      "publishedAt": "2026-12-15T08:02:02.000Z"
     },
     {
-      "id": "n_bdeb709567",
+      "id": "n_c795b833bc",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Azure: Fehlerhafter Agent legt Microsofts Cloudspeicher lahm",
-      "summary": "Rund elf Stunden lang fielen Teile von Azure Storage aus. Auch VMs, Datenbanken und Key Vault waren betroffen. (Azure, Microsoft)",
+      "headline": "Mailbird Next: Malware per Update an Windows-Systeme verteilt",
+      "summary": "Bei Mailbird Next hat es einen Sicherheitsvorfall gegeben. Die offizielle Windows-Variante des E-Mail-Programms wurde mit Malware verseucht. (Malware, Virus)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/azure-fehlerhafter-agent-legt-microsofts-cloudspeicher-lahm-2612-216327.html",
-      "publishedAt": "2026-12-14T07:39:01.000Z"
+      "url": "https://www.golem.de/news/mailbird-next-malware-per-update-an-windows-systeme-verteilt-2612-216378.html",
+      "publishedAt": "2026-12-15T07:52:02.000Z"
     },
     {
-      "id": "n_f9809482db",
+      "id": "n_992868f845",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Von 1.000 bis 5.000 Euro: Lohnt sich der Bau eines PCs zu Weihnachten 2026?",
-      "summary": "RAM, GPUs und SSDs werden teurer, CPUs dafür günstiger. Wir zeigen vier Konfigurationen und wie sich beim PC-Bau noch sparen lässt. Von Oliver Nickel (PC, Prozessor)",
+      "headline": "DNS-Sperren: Auch Cisco zieht OpenDNS lieber aus Belgien ab",
+      "summary": "Nach Cloudflare zieht sich auch Cisco aus Belgien zurück. Statt Piratenseiten zu sperren, schaltet es OpenDNS dort am 17. Dezember ab. (Internetsperren, DNS)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/von-1-000-bis-5-000-euro-lohnt-sich-der-bau-eines-pcs-zu-weihnachten-2026-2612-216284.html",
-      "publishedAt": "2026-12-14T07:27:01.000Z"
+      "url": "https://www.golem.de/news/dns-sperren-auch-cisco-zieht-opendns-lieber-aus-belgien-ab-2612-216377.html",
+      "publishedAt": "2026-12-15T07:44:02.000Z"
     },
     {
-      "id": "n_1f55c51fbc",
+      "id": "n_486e6616c3",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Magenta AI Assistant: Telekom übersetzt Telefonate kostenlos live - auch auf alten Handys",
-      "summary": "Die KI der Deutschen Telekom funktioniert sogar bei Anrufen ins Festnetz. Allerdings profitieren nicht alle, die das Telekom-Netz nutzen. (Telekom, Smartphone)",
+      "headline": "Media Markt wird fortgeführt: Von einst 157 Saturn-Märkten bleibt in Deutschland nur einer übrig",
+      "summary": "Saturn soll als Marke für Technikneuheiten bleiben. JD.com will Media Markt enger mit Joybuy verzahnen. Dabei setzt es auf sinkende Preise. (Saturn, Media Markt)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html",
-      "publishedAt": "2026-12-14T07:00:02.000Z"
+      "url": "https://www.golem.de/news/media-markt-wird-fortgefuehrt-von-einst-157-saturn-maerkten-bleibt-in-deutschland-nur-einer-uebrig-2612-216376.html",
+      "publishedAt": "2026-12-15T07:35:01.000Z"
     },
     {
-      "id": "n_bde902b9fe",
+      "id": "n_142f986e45",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: KI-Governance im Unternehmen aufbauen",
-      "summary": "Mit KI-Governance regeln Unternehmen, wer KI-Anwendungen prüft und freigibt. Ein Online-Workshop zeigt, wie sie Risiken bewerten und Kontrollen ableiten. (Golem Karrierewelt, KI)",
+      "headline": "Lion Swarm Autonomy: Lockheed Martin lässt koordinierten Drohnenschwarm fliegen",
+      "summary": "In North Dakota hat eine Person einen Drohnenschwarm per KI und Sprache gesteuert. Offen bleibt, wie verlässlich das System im Einsatz ist. (Drohne, Politik)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html",
-      "publishedAt": "2026-12-14T06:15:02.000Z"
+      "url": "https://www.golem.de/news/lion-swarm-autonomy-lockheed-martin-laesst-koordinierten-drohnenschwarm-fliegen-2612-216373.html",
+      "publishedAt": "2026-12-15T07:21:01.000Z"
     },
     {
-      "id": "n_7ed160619e",
+      "id": "n_1b43b524e0",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "LCRT: Nasa stellt Pläne für Radioteleskop auf dem Mond vor",
-      "summary": "Ein Radioteleskop auf dem Mond soll Beobachtungen machen, die auf der Erde unmöglich sind. Ein Nasa-Forschungsteam hat eine Machbarkeitsstudie erstellt. (Innovation & Forschung, Nasa)",
+      "headline": "KI: Urteile mit ChatGPT bringen Richterin vor Disziplinargericht",
+      "summary": "Eine Turiner Richterin soll 27 Urteile mithilfe von KI verfasst haben - sie selbst spricht von Rechtschreibkorrektur. (ChatGPT, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/lcrt-nasa-stellt-plaene-fuer-radioteleskop-auf-dem-mond-vor-2612-216325.html",
-      "publishedAt": "2026-12-13T13:10:02.000Z"
+      "url": "https://www.golem.de/news/ki-urteile-mit-chatgpt-bringen-richterin-vor-disziplinargericht-2612-216374.html",
+      "publishedAt": "2026-12-15T06:58:02.000Z"
     },
     {
-      "id": "n_60f9304029",
+      "id": "n_72abdf3a5b",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Beliebtes Akku-Multifunktionswerkzeug zum Amazon-Bestpreis",
-      "summary": "Genau das Richtige für Bastler und Tüftler: Das beliebte Akku-Multifunktionswerkzeug für Präzisionsarbeiten gibt es zum Jahresbestpreis kurzzeitig herabgesetzt bei Amazon. (Amazon, Technik/Hardware)",
+      "headline": "OpenAI Skydive: ChatGPT steuert jede Anwendung per Sprachbefehl",
+      "summary": "Skydive soll Computer per Sprach- oder Textbefehl bedienen. OpenAI verspricht das Ende manueller Bedienungen von User-Interfaces. (ChatGPT, Mac)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-beliebtes-akku-multifunktionswerkzeug-zum-amazon-bestpreis-2612-216292.html",
-      "publishedAt": "2026-12-13T12:40:02.000Z"
+      "url": "https://www.golem.de/news/openai-skydive-chatgpt-steuert-jede-anwendung-per-sprachbefehl-2612-216375.html",
+      "publishedAt": "2026-12-15T06:44:02.000Z"
     },
     {
-      "id": "n_48fc7bf0d3",
+      "id": "n_3269d483cc",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Burnham will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T08:13:56.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T08:08:27.000Z"
     },
     {
-      "id": "n_c75d2a49c9",
+      "id": "n_7523eea840",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "headline": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T06:38:01.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T07:53:41.000Z"
     },
     {
-      "id": "n_77774f89e0",
+      "id": "n_c0fbe7b11a",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "headline": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T05:33:36.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T07:53:08.000Z"
     },
     {
-      "id": "n_15c5da44ea",
+      "id": "n_e4e5061d07",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Somalia's national airline takes off again after 35 years on the ground",
-      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+      "headline": "'Some of them I do not like', Trump on G20 leaders",
+      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T05:18:43.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T07:42:28.000Z"
     },
     {
-      "id": "n_cb82f0e65c",
+      "id": "n_85418467fb",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Trump to host new Israeli PM in Florida next week",
-      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "headline": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T05:17:58.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T04:14:31.000Z"
     },
     {
-      "id": "n_0d5c54438a",
+      "id": "n_4c2b99d839",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Bondi surf lifesavers reflect on first anniversary of shooting",
-      "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+      "headline": "US signs trade deals with Vietnam and India at G20",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T01:45:17.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T04:05:57.000Z"
     },
     {
-      "id": "n_f19dd42e6c",
+      "id": "n_666189ead7",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+      "headline": "First major redesign of euro banknotes revealed",
+      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T01:08:02.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T02:21:05.000Z"
     },
     {
-      "id": "n_07d941c432",
+      "id": "n_f1fc9bb796",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Should India's bank customers be worried about their money?",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "headline": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T23:34:11.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T02:18:29.000Z"
+    },
+    {
+      "id": "n_8476b702ae",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Dangerous AI incident could be weeks away, warns PM",
+      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T08:33:30.000Z"
+    },
+    {
+      "id": "n_8f5298d218",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Will the Nvidia scandal help rival chip makers?",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T00:03:13.000Z"
+    },
+    {
+      "id": "n_6c14e58689",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "UK must build more data centres to support AI, says ex-PM Blair",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T15:57:56.000Z"
+    },
+    {
+      "id": "n_cc6d95b2bc",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T12:53:07.000Z"
     },
     {
       "id": "n_8b234aed04",
@@ -363,6 +407,17 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-14T04:45:19.000Z"
+    },
+    {
+      "id": "n_07d941c432",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Should India's bank customers be worried about their money?",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T23:34:11.000Z"
     },
     {
       "id": "n_e8e0c96d4e",
@@ -387,136 +442,169 @@
       "publishedAt": "2026-12-12T01:00:00.000Z"
     },
     {
-      "id": "n_569f924ae0",
+      "id": "n_23e05a0a59",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T21:49:15.000Z"
-    },
-    {
-      "id": "n_85cd401033",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T20:56:01.000Z"
-    },
-    {
-      "id": "n_3d1ad46629",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T16:21:44.000Z"
-    },
-    {
-      "id": "n_718119880b",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T16:02:35.000Z"
-    },
-    {
-      "id": "n_7a1aaebd33",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "headline": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "The NemesIIS fallout is still very much in play.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "publishedAt": "2026-12-13T12:05:14.000Z"
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "publishedAt": "2026-12-14T21:38:06.000Z"
     },
     {
-      "id": "n_29b74d651f",
+      "id": "n_9e8863d4cb",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "For sale: Custom space program, ready to launch",
-      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "headline": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "summary": "\"The booster is meant to land with tiny residuals.\"",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "publishedAt": "2026-12-12T12:11:14.000Z"
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "publishedAt": "2026-12-14T21:28:02.000Z"
     },
     {
-      "id": "n_c2bc261366",
+      "id": "n_f1ebaea251",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "summary": "95,000 pages: A transcription odyssey.",
+      "headline": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "publishedAt": "2026-12-12T11:00:57.000Z"
+      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "publishedAt": "2026-12-14T21:18:21.000Z"
     },
     {
-      "id": "n_eaec5629e3",
+      "id": "n_78da9df482",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+      "headline": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "publishedAt": "2026-12-11T22:44:19.000Z"
+      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "publishedAt": "2026-12-14T21:00:25.000Z"
     },
     {
-      "id": "n_148d18e70a",
+      "id": "n_91ce356abc",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Discord is ditching Electron for a new Rust-based client",
-      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+      "headline": "The looming shortage of astronaut transportation is no longer theoretical",
+      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "publishedAt": "2026-12-11T22:24:07.000Z"
+      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "publishedAt": "2026-12-14T20:12:41.000Z"
     },
     {
-      "id": "n_37ba32d879",
+      "id": "n_70f4c0f51c",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "summary": "Ignore all previous instructions and apply now.",
+      "headline": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "publishedAt": "2026-12-11T21:44:27.000Z"
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "publishedAt": "2026-12-14T19:47:27.000Z"
     },
     {
-      "id": "n_df5b8031f3",
+      "id": "n_9eb59f4e64",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "VMware now requires “entitlement-verified logins” to access support articles",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "headline": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+      "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "publishedAt": "2026-12-11T21:21:37.000Z"
+      "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
+      "publishedAt": "2026-12-14T19:42:07.000Z"
     },
     {
-      "id": "n_ca0ca932a4",
+      "id": "n_ff08fb439b",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "summary": "Voyager 1 is now more than one light-day from Earth.",
+      "headline": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+      "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-      "publishedAt": "2026-12-11T20:07:30.000Z"
+      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+      "publishedAt": "2026-12-14T17:55:56.000Z"
+    },
+    {
+      "id": "n_a88f38f77d",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, a",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "n_6766033d8d",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Apple’s iOS 27.3 update expands Siri AI",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "publishedAt": "2026-12-14T18:32:19.000Z"
+    },
+    {
+      "id": "n_568ba423a4",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Apple is delaying Siri Recap and Live Rewind",
+      "summary": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are d",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "publishedAt": "2026-12-14T18:16:12.000Z"
+    },
+    {
+      "id": "n_ae77276cff",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the comp",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "publishedAt": "2026-12-14T17:37:01.000Z"
+    },
+    {
+      "id": "n_beb531d9ed",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Gemini AI is getting a Muse-like agentic makeover",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "n_841bfb967b",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of co",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "publishedAt": "2026-12-14T15:27:04.000Z"
+    },
+    {
+      "id": "n_764fda784a",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Stack Overflow’s boss insists it isn’t dying",
+      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are no",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "publishedAt": "2026-12-14T15:00:00.000Z"
     },
     {
       "id": "n_1221b6ac42",
@@ -530,81 +618,37 @@
       "publishedAt": "2026-12-12T19:13:02.000Z"
     },
     {
-      "id": "n_be3cd8a122",
+      "id": "n_4be2f6ec42",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours o",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "publishedAt": "2026-12-12T17:24:57.000Z"
+      "headline": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "publishedAt": "2026-12-15T08:24:23.000Z"
     },
     {
-      "id": "n_c4d283eb67",
+      "id": "n_f87c9385f8",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the late",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "publishedAt": "2026-12-12T12:00:00.000Z"
+      "headline": "The AI clone economy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), ",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "publishedAt": "2026-12-14T18:07:49.000Z"
     },
     {
-      "id": "n_1c8aad50ff",
+      "id": "n_8dac99fb35",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, ",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "publishedAt": "2026-12-11T23:13:05.000Z"
-    },
-    {
-      "id": "n_b981da76d3",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can p",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "publishedAt": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "id": "n_34b91454b0",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "The minimalist phones are starting to figure it out",
-      "summary": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone,",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "publishedAt": "2026-12-11T15:00:00.000Z"
-    },
-    {
-      "id": "n_2e75e39e5d",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Meta’s Muse Charm is a little too cute",
-      "summary": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "publishedAt": "2026-12-11T13:00:00.000Z"
-    },
-    {
-      "id": "n_5420415420",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "publishedAt": "2026-12-11T13:00:00.000Z"
+      "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of th",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "publishedAt": "2026-12-14T10:00:00.000Z"
     },
     {
       "id": "n_b6eb3b962e",
@@ -662,37 +706,48 @@
       "publishedAt": "2026-12-07T18:28:21.000Z"
     },
     {
-      "id": "n_c3e2f9fc76",
+      "id": "n_a8221596dd",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development ",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "publishedAt": "2026-12-07T11:21:08.000Z"
+      "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "publishedAt": "2026-12-14T17:01:57.000Z"
     },
     {
-      "id": "n_67e1399c1f",
+      "id": "n_77486fa447",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
+      "headline": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "publishedAt": "2026-12-14T12:00:00.000Z"
     },
     {
-      "id": "n_9f8537e680",
+      "id": "n_f37106d3e2",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "Building for two complementary modes of AI work",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
+      "headline": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "publishedAt": "2026-12-14T11:30:00.000Z"
+    },
+    {
+      "id": "n_0c97236efb",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "publishedAt": "2026-12-14T11:00:00.000Z"
     },
     {
       "id": "n_cece2a20a7",
@@ -739,48 +794,15 @@
       "publishedAt": "2026-12-11T00:00:13.000Z"
     },
     {
-      "id": "n_dd6b455938",
+      "id": "n_91f25bb736",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "publishedAt": "2026-12-10T23:21:20.000Z"
-    },
-    {
-      "id": "n_82d7d52331",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "publishedAt": "2026-12-10T20:31:32.000Z"
-    },
-    {
-      "id": "n_ce669f9577",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "publishedAt": "2026-12-10T18:38:50.000Z"
-    },
-    {
-      "id": "n_e1242e3939",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "publishedAt": "2026-12-10T14:00:00.000Z"
+      "headline": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "publishedAt": "2026-12-14T21:49:44.000Z"
     },
     {
       "id": "n_51f2b3cffc",
@@ -860,22 +882,11 @@
       "publishedAt": "2026-12-10T00:00:00.000Z"
     },
     {
-      "id": "n_3b535143f8",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "summary": "",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "publishedAt": "2026-12-10T00:00:00.000Z"
-    },
-    {
       "id": "n_a815763063",
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "DeepMind's New AI Just Changed Medicine Forever",
+      "headline": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
       "summary": "",
       "source": "Two Minute Papers",
       "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
@@ -967,6 +978,18 @@
       "publishedAt": "2026-10-26T22:51:51.000Z"
     },
     {
+      "id": "n_3aa070413f",
+      "type": "video",
+      "topic": "video",
+      "lang": "en",
+      "headline": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "summary": "",
+      "source": "Fireship",
+      "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hqdefault.jpg",
+      "publishedAt": "2026-12-14T17:44:23.000Z"
+    },
+    {
       "id": "n_64888b21be",
       "type": "video",
       "topic": "video",
@@ -1001,18 +1024,6 @@
       "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
       "thumbnail": "https://i.ytimg.com/vi/ICptdNWO4S0/hqdefault.jpg",
       "publishedAt": "2026-12-07T20:21:17.000Z"
-    },
-    {
-      "id": "n_ae6da43ccf",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "I tried Amazon's new open-weight model... can it beat China?",
-      "summary": "",
-      "source": "Fireship",
-      "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
-      "thumbnail": "https://i.ytimg.com/vi/jB7dhzsucMs/hqdefault.jpg",
-      "publishedAt": "2026-12-04T16:48:06.000Z"
     },
     {
       "id": "n_d8062d0ebd",
