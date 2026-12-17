@@ -1,6 +1,61 @@
 {
-  "generatedAt": "2026-12-17T17:41:11.735Z",
+  "generatedAt": "2026-12-17T21:34:30.956Z",
   "items": [
+    {
+      "id": "n_49fc3397a1",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
+      "summary": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
+      "publishedAt": "2026-12-17T21:27:17.000Z"
+    },
+    {
+      "id": "n_c08f6d11f8",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+      "summary": "Nach dem US-Repräsentantenhaus hat auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
+      "publishedAt": "2026-12-17T19:22:08.000Z"
+    },
+    {
+      "id": "n_ef376f4f70",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Bundestag beschließt Investitionspflicht für Streamingdienste",
+      "summary": "Streaminganbieter wie Netflix oder Amazon Prime machen mit Kunden aus Deutschland gute Geschäfte. Davon sollen nun auch deutsche Produktionen profitieren. Der Bundestag beschloss eine Investitionspflicht - es geht um Milliardeninvestitionen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
+      "publishedAt": "2026-12-17T18:31:39.000Z"
+    },
+    {
+      "id": "n_c81f86f952",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
+      "summary": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von Georg Schwarte.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
+      "publishedAt": "2026-12-17T18:30:17.000Z"
+    },
+    {
+      "id": "n_dabf5f396b",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
+      "summary": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
+      "publishedAt": "2026-12-17T17:52:20.000Z"
+    },
     {
       "id": "n_fcc0cfc766",
       "type": "news",
@@ -35,59 +90,26 @@
       "publishedAt": "2026-12-17T16:34:16.000Z"
     },
     {
-      "id": "n_552dc56dc7",
+      "id": "n_7600cdeb82",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Betreiber von Online-Drogenhandel im Darknet muss in Haft",
-      "summary": "Er betrieb die einst weltweit größte Drogenplattform im Darknet - und verdiente damit Millionen. Nun hat das Landgericht Frankfurt einen 31-Jährigen dafür zu einer langen Haftstrafe verurteilt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/haftstrafe-fuer-betreiber-von-drogenhandel-darknet-100.html",
-      "publishedAt": "2026-12-17T15:42:58.000Z"
+      "headline": "Google-Suche: Ohne Login nur noch 30 Treffer",
+      "summary": "Google schränkt die Ausgabe von Suchergebnissen auf Computern ein. Ohne Login ist nach 30 Treffern Schluss.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-17T21:00:00.000Z"
     },
     {
-      "id": "n_d7b45acef5",
+      "id": "n_89ab8ecffc",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-      "summary": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-      "publishedAt": "2026-12-17T15:12:55.000Z"
-    },
-    {
-      "id": "n_1c02644632",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
-      "summary": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
-      "publishedAt": "2026-12-17T15:08:29.000Z"
-    },
-    {
-      "id": "n_df7a432514",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Premier Burnham will britisches Parlament reformieren",
-      "summary": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
-      "publishedAt": "2026-12-17T14:42:50.000Z"
-    },
-    {
-      "id": "n_08d4624dbd",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
-      "summary": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
-      "publishedAt": "2026-12-17T14:40:59.000Z"
+      "headline": "Kapazitätsmarkt soll drohende Stromlücken ab 2032 abfedern",
+      "summary": "Die Bundesnetzagentur sieht bis 2037 steigende Risiken bei Dunkelflauten und Netzengpässen. Die Regierung setzt auf Ausschreibungen und einen Kapazitätsmarkt.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-17T17:52:00.000Z"
     },
     {
       "id": "n_428087dd2a",
@@ -156,26 +178,37 @@
       "publishedAt": "2026-12-17T13:50:00.000Z"
     },
     {
-      "id": "n_4085a10c49",
+      "id": "n_5ab5738787",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Bundestag beschließt TKG-Novelle: Vorrang für Funkmasten, Bahn und Glasfaser",
-      "summary": "Das Parlament schärft den TKG-Entwurf nach: Es pocht auf die Kupfer-Glas-Migration, vorrangigen Strom für Funkmasten, Bahn-Pflichten und ein Ausbau-Dashboard.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-17T13:33:00.000Z"
+      "headline": "Schwachstellensuche mit KI: Airbus zählt 65 besonders kritische Sicherheitslücken",
+      "summary": "Airbus muss einen deutlichen Anstieg kritischer Fälle in seiner Software verarbeiten und sich auf noch kürzere Reaktionszeiten einstellen. (Security, KI)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html",
+      "publishedAt": "2026-12-17T19:18:01.000Z"
     },
     {
-      "id": "n_7ef2b34eca",
+      "id": "n_3bdb9ae691",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Google stellt Dialog-KI mit Vollduplex-Fähigkeit vor",
-      "summary": "Google zieht bei Vollduplex-Sprachmodellen mit OpenAI gleich und erweitert das Konzept um eine visuelle Komponente.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-17T13:12:00.000Z"
+      "headline": "Anzeige: Cyber Resilience Act in der Produktentwicklung umsetzen",
+      "summary": "Der Cyber Resilience Act stellt Hersteller vor technische Herausforderungen. Ein zweitägiger Workshop zeigt, wie sich Sicherheitsanforderungen in die Produktentwicklung integrieren lassen. (Golem Karrierewelt, Server-Applikationen)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/anzeige-cyber-resilience-act-in-der-produktentwicklung-umsetzen-2612-216408.html",
+      "publishedAt": "2026-12-17T17:45:02.000Z"
+    },
+    {
+      "id": "n_2b4b0c702c",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Snowpod: 3D-Drucker für Edelstahl bei Kickstarter",
+      "summary": "Der Snowpod soll Metallpulver schichtweise zu belastbaren Bauteilen verschmelzen. Noch wird das Gerät über Kickstarter finanziert. (3D-Drucker, Wirtschaft)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/snowpod-3d-drucker-fuer-edelstahl-bei-kickstarter-2612-216490.html",
+      "publishedAt": "2026-12-17T17:42:01.000Z"
     },
     {
       "id": "n_86643d66b5",
@@ -233,55 +266,44 @@
       "publishedAt": "2026-12-17T16:34:01.000Z"
     },
     {
-      "id": "n_527c6997c3",
+      "id": "n_40c3cf6b0e",
       "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Illegales Sport-Streaming: Google hält 8.8.8. ...",
-      "summary": "Cloudflare verschiebt seine komplette DNS-Sperre nach Gesprächen mit Dazn auf Anfang Januar. (Streaming, Google)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/illegales-sport-streaming-google-haelt-8-8-8-8-in-belgien-aktiv-und-legt-gegen-dns-sperren-berufung-ein-2612-216519.html",
-      "publishedAt": "2026-12-17T16:18:02.000Z"
+      "topic": "general",
+      "lang": "en",
+      "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T21:20:29.000Z"
     },
     {
-      "id": "n_72e7e233e3",
+      "id": "n_645b9fe0ef",
       "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Anzeige: Lego-Sets aus dem Star-Wars-Universum zum Amazon-Bestpreis",
-      "summary": "Wer sich als Lego-Fan weniger für Star Wars als für Star Trek interessiert, findet bei Amazon gerade auch ein zeitlich befristetes Angebot. (Lego, Amazon)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-lego-sets-aus-dem-star-wars-universum-zum-amazon-bestpreis-2612-216516.html",
-      "publishedAt": "2026-12-17T16:11:01.000Z"
-    },
-    {
-      "id": "n_a0b1ed8b9e",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Anzeige: Flipper Zero zum Tiefstpreis bei Amazon",
-      "summary": "Was normalerweise mehrere spezialisierte Geräte erfordert, erledigt der Flipper Zero im Taschenformat. Bei Amazon kostet er rund 152 Euro. (Technik/Hardware, Amazon)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-flipper-zero-zum-tiefstpreis-bei-amazon-2612-216509.html",
-      "publishedAt": "2026-12-17T15:40:01.000Z"
+      "topic": "general",
+      "lang": "en",
+      "headline": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T18:26:09.000Z"
     },
     {
       "id": "n_520f6c0621",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Nigeria hit by nationwide blackout after power grid collapse",
-      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "headline": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:49:08.000Z"
+      "publishedAt": "2026-12-17T17:46:04.000Z"
     },
     {
       "id": "n_1c3f7530ff",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Five countries to receive first ever payouts from UN climate fund",
+      "headline": "Five countries first to receive cash from UN loss and damage climate fund",
       "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
@@ -334,24 +356,13 @@
     {
       "id": "n_a8cde5b0fd",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
       "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T14:03:48.000Z"
-    },
-    {
-      "id": "n_8143500aa1",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T13:52:29.000Z"
     },
     {
       "id": "n_ec1cd22f21",
@@ -420,15 +431,59 @@
       "publishedAt": "2026-12-17T00:18:13.000Z"
     },
     {
-      "id": "n_4494dbe069",
+      "id": "n_1d68d58916",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T21:15:58.000Z"
+      "headline": "Celebrate the holidays with this nanoscale Christmas tree",
+      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "publishedAt": "2026-12-17T20:51:14.000Z"
+    },
+    {
+      "id": "n_edbdef6c79",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "publishedAt": "2026-12-17T19:51:27.000Z"
+    },
+    {
+      "id": "n_d2aa08076f",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "publishedAt": "2026-12-17T19:18:22.000Z"
+    },
+    {
+      "id": "n_31d6cf9652",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "publishedAt": "2026-12-17T18:46:25.000Z"
+    },
+    {
+      "id": "n_1c140b4259",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "publishedAt": "2026-12-17T17:57:09.000Z"
     },
     {
       "id": "n_fb095e7777",
@@ -464,59 +519,26 @@
       "publishedAt": "2026-12-17T14:10:45.000Z"
     },
     {
-      "id": "n_c599312145",
+      "id": "n_314173d4f3",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "Science Corp. is making a \"living\" brain implant",
-      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "publishedAt": "2026-12-17T13:00:01.000Z"
+      "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explo",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "publishedAt": "2026-12-17T18:53:08.000Z"
     },
     {
-      "id": "n_6d3cf16aec",
+      "id": "n_bd3f7bc849",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "ESA member states approve 1% of funding required for human spaceflight program",
-      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "publishedAt": "2026-12-17T12:15:24.000Z"
-    },
-    {
-      "id": "n_82b4cc9627",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Open models had a moment this year: Here's what you need to know about them.",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "publishedAt": "2026-12-17T12:00:05.000Z"
-    },
-    {
-      "id": "n_97685013c5",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "publishedAt": "2026-12-16T19:46:55.000Z"
-    },
-    {
-      "id": "n_29f276b729",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "publishedAt": "2026-12-16T18:47:34.000Z"
+      "headline": "You can use Claude to dictate text in other apps and websites now",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a t",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "publishedAt": "2026-12-17T18:12:25.000Z"
     },
     {
       "id": "n_0fefa54199",
@@ -583,28 +605,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "publishedAt": "2026-12-16T15:45:27.000Z"
-    },
-    {
-      "id": "n_c08d0e268c",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New Yor",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "publishedAt": "2026-12-16T13:13:06.000Z"
-    },
-    {
-      "id": "n_3e457bc640",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "summary": "Skydive is a good listener. I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's ",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "publishedAt": "2026-12-16T13:00:00.000Z"
     },
     {
       "id": "n_ae85e8ca46",
@@ -695,6 +695,39 @@
       "publishedAt": "2026-12-11T18:23:07.000Z"
     },
     {
+      "id": "n_7e162bc130",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "publishedAt": "2026-12-17T21:19:42.000Z"
+    },
+    {
+      "id": "n_93b78f29c8",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "publishedAt": "2026-12-17T18:42:51.000Z"
+    },
+    {
+      "id": "n_9b73c2d3d6",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "publishedAt": "2026-12-17T18:16:09.000Z"
+    },
+    {
       "id": "n_813c7fa8e9",
       "type": "news",
       "topic": "ai",
@@ -710,8 +743,8 @@
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "headline": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
       "source": "Wired",
       "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "publishedAt": "2026-12-17T11:45:00.000Z"
@@ -750,37 +783,26 @@
       "publishedAt": "2026-12-16T11:45:00.000Z"
     },
     {
-      "id": "n_466c26b8dc",
+      "id": "n_826ff95d40",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "publishedAt": "2026-12-16T11:00:00.000Z"
+      "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18.000Z"
     },
     {
-      "id": "n_cb71c3dff5",
+      "id": "n_f4110be563",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "publishedAt": "2026-12-15T10:00:00.000Z"
-    },
-    {
-      "id": "n_a8221596dd",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "publishedAt": "2026-12-14T17:01:57.000Z"
+      "headline": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "publishedAt": "2026-12-17T17:52:43.000Z"
     },
     {
       "id": "n_2521eacaea",
@@ -847,28 +869,6 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "publishedAt": "2026-12-15T15:47:52.000Z"
-    },
-    {
-      "id": "n_7b1a45eb0a",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "publishedAt": "2026-12-15T15:13:08.000Z"
-    },
-    {
-      "id": "n_1c1029e3ac",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary": "",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "publishedAt": "2026-12-15T00:00:00.000Z"
     },
     {
       "id": "n_6a024ac08c",
