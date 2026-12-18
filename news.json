@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-17T21:34:30.956Z",
+  "generatedAt": "2026-12-18T02:56:47.291Z",
   "items": [
+    {
+      "id": "n_8bd8ccce2f",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+      "summary": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+      "publishedAt": "2026-12-18T02:03:27.000Z"
+    },
+    {
+      "id": "n_15ef646b0a",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+      "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+      "publishedAt": "2026-12-18T00:07:46.000Z"
+    },
     {
       "id": "n_49fc3397a1",
       "type": "news",
@@ -66,28 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
       "publishedAt": "2026-12-17T17:11:04.000Z"
-    },
-    {
-      "id": "n_dbc40212da",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
-      "summary": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
-      "publishedAt": "2026-12-17T16:56:20.000Z"
-    },
-    {
-      "id": "n_230380fd47",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-      "summary": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben - in letzter Minute schob US-Präsident Trump dem einen Riegel vor - und legte sein Veto ein. Das will das Repräsentantenhaus aber nicht akzeptieren.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
-      "publishedAt": "2026-12-17T16:34:16.000Z"
     },
     {
       "id": "n_7600cdeb82",
@@ -266,92 +266,103 @@
       "publishedAt": "2026-12-17T16:34:01.000Z"
     },
     {
-      "id": "n_40c3cf6b0e",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T21:20:29.000Z"
-    },
-    {
       "id": "n_645b9fe0ef",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+      "headline": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T18:26:09.000Z"
+      "publishedAt": "2026-12-18T02:38:57.000Z"
     },
     {
-      "id": "n_520f6c0621",
+      "id": "n_f860cf4db0",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Nigeria hit by nationwide blackouts after power grid collapse",
-      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+      "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T17:46:04.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T02:02:10.000Z"
     },
     {
-      "id": "n_1c3f7530ff",
+      "id": "n_b5b4a1442e",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "headline": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:38:34.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:34:48.000Z"
     },
     {
-      "id": "n_e4daf7d33d",
+      "id": "n_03c63dd3fb",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "headline": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:55:52.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:32:48.000Z"
     },
     {
-      "id": "n_5e5f071060",
+      "id": "n_96bff36a43",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Sicily to offer €500 a month to stop young people leaving",
-      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "headline": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:54:00.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:17:57.000Z"
     },
     {
-      "id": "n_c10984618c",
+      "id": "n_808f45b522",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "headline": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:55:05.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:02:50.000Z"
     },
     {
-      "id": "n_fab2d4342e",
+      "id": "n_e53ffe2366",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:42:20.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T23:57:19.000Z"
+    },
+    {
+      "id": "n_40c3cf6b0e",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T23:22:33.000Z"
+    },
+    {
+      "id": "n_da3da97c36",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T02:13:28.000Z"
     },
     {
       "id": "n_a8cde5b0fd",
@@ -398,37 +409,15 @@
       "publishedAt": "2026-12-17T03:28:01.000Z"
     },
     {
-      "id": "n_eb887cb657",
+      "id": "n_b5db69034a",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T02:23:09.000Z"
-    },
-    {
-      "id": "n_79b4c1af71",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T01:19:32.000Z"
-    },
-    {
-      "id": "n_193de4c2c4",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T00:18:13.000Z"
+      "headline": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "publishedAt": "2026-12-17T21:45:45.000Z"
     },
     {
       "id": "n_1d68d58916",
@@ -508,15 +497,26 @@
       "publishedAt": "2026-12-17T16:51:38.000Z"
     },
     {
-      "id": "n_5d5df38fbe",
+      "id": "n_51ece29d8d",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "publishedAt": "2026-12-17T14:10:45.000Z"
+      "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of b",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "publishedAt": "2026-12-18T02:01:55.000Z"
+    },
+    {
+      "id": "n_cdc41b42f5",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senator",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "publishedAt": "2026-12-17T21:56:23.000Z"
     },
     {
       "id": "n_314173d4f3",
@@ -583,28 +583,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "publishedAt": "2026-12-16T18:20:59.000Z"
-    },
-    {
-      "id": "n_b58f395e0b",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "publishedAt": "2026-12-16T16:33:19.000Z"
-    },
-    {
-      "id": "n_abd11cb3bd",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Photoshop and Lightroom will let you disable generative AI",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in r",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "publishedAt": "2026-12-16T15:45:27.000Z"
     },
     {
       "id": "n_ae85e8ca46",
@@ -783,6 +761,17 @@
       "publishedAt": "2026-12-16T11:45:00.000Z"
     },
     {
+      "id": "n_59f1bf3e6f",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "publishedAt": "2026-12-17T22:51:03.000Z"
+    },
+    {
       "id": "n_826ff95d40",
       "type": "news",
       "topic": "ai",
@@ -847,17 +836,6 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "publishedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "n_0eed3d618a",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "publishedAt": "2026-12-15T18:00:53.000Z"
     },
     {
       "id": "n_ba2aeecae3",
