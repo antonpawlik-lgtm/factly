@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-19T02:53:18.040Z",
+  "generatedAt": "2026-12-19T08:44:29.277Z",
   "items": [
+    {
+      "id": "n_486d269db4",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "summary": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "publishedAt": "2026-12-19T08:27:03.000Z"
+    },
+    {
+      "id": "n_f358600b85",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+      "summary": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+      "publishedAt": "2026-12-19T08:21:55.000Z"
+    },
+    {
+      "id": "n_579a31b2fd",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+      "summary": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden, so die Polizei. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+      "publishedAt": "2026-12-19T06:14:04.000Z"
+    },
+    {
+      "id": "n_aaa80cf4b7",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+      "summary": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+      "publishedAt": "2026-12-19T04:00:25.000Z"
+    },
     {
       "id": "n_9275dc1843",
       "type": "news",
@@ -18,7 +62,7 @@
       "topic": "general",
       "lang": "de",
       "headline": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-      "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+      "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
       "publishedAt": "2026-12-18T23:02:23.000Z"
@@ -44,50 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
       "publishedAt": "2026-12-18T18:53:05.000Z"
-    },
-    {
-      "id": "n_9b8b210f13",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Deutsche Handballerinnen erreichen EM-Finale",
-      "summary": "Deutschlands Handballerinnen stehen erstmals seit 32 Jahren im EM-Finale und haben damit die Silbermedaille sicher. Sie gewannen im Halbfinale gegen Ungarn mit 29:25. Nächster Gegner am Sonntag ist Norwegen oder Frankreich.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html",
-      "publishedAt": "2026-12-18T18:34:45.000Z"
-    },
-    {
-      "id": "n_015a39cda7",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-      "summary": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-      "publishedAt": "2026-12-18T17:54:31.000Z"
-    },
-    {
-      "id": "n_e1b074da3e",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-      "summary": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-      "publishedAt": "2026-12-18T17:22:37.000Z"
-    },
-    {
-      "id": "n_4b9029cf42",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
-      "summary": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
-      "publishedAt": "2026-12-18T17:14:48.000Z"
     },
     {
       "id": "n_e52eaaab21",
@@ -178,6 +178,28 @@
       "publishedAt": "2026-12-17T21:00:00.000Z"
     },
     {
+      "id": "n_4d22ef1fb5",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Bundestag: IP-Adressen: drei Monate auf Vorrat",
+      "summary": "Provider müssen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Der Bundesdatenschutzbeauftragte hält das für zu lange. (Vorratsdatenspeicherung, Datenschutz)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html",
+      "publishedAt": "2026-12-19T08:35:02.000Z"
+    },
+    {
+      "id": "n_d903a77846",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "RC-Auto Arrma Limitless 120 im Test: Komplett absurd und schneller als ein echtes Auto",
+      "summary": "Der Limitless 120 soll 190 km/h schnell sein und hat mich erst einmal stutzen lassen. Ich habe mich als Laie trotzdem ans Steuer gewagt. Ein Erfahrungsbericht von Oliver Nickel (Unterhaltung & Hobby, Lüfter)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/rc-auto-arrma-limitless-120-im-test-komplett-absurd-und-schneller-als-ein-echtes-auto-2612-216517.html",
+      "publishedAt": "2026-12-19T06:30:02.000Z"
+    },
+    {
       "id": "n_fff0c5280b",
       "type": "news",
       "topic": "tech",
@@ -244,26 +266,70 @@
       "publishedAt": "2026-12-18T13:51:02.000Z"
     },
     {
-      "id": "n_45d151f593",
+      "id": "n_fe8e7746ef",
       "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Steam: PC-Spieler verbringen nur 10 Prozent ihrer Spielzeit mit Neuerscheinungen",
-      "summary": "Während die Zahl der Neuerscheinungen auf Steam massiv steigt, verbringen PC-Spieler immer mehr Zeit mit älteren Titeln. (Spiele, Steam)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/steam-pc-spieler-verbringen-nur-10-prozent-ihrer-spielzeit-mit-neuerscheinungen-2612-216557.html",
-      "publishedAt": "2026-12-18T13:34:02.000Z"
+      "topic": "general",
+      "lang": "en",
+      "headline": "Chinese premiere of Dune: Part Three cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T08:04:25.000Z"
     },
     {
-      "id": "n_b456dcbc06",
+      "id": "n_309b41b52f",
       "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "KI-Exportkontrollen: Nvidia-Verwaltungsrat soll zu Chipschmuggel befragt werden",
-      "summary": "Nach Jensen Huang und dem US-Handelsminister soll sich auch der Verwaltungsrat von Nvidia zum Chipschmuggel äußern. (Nvidia, KI)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden-2612-216556.html",
-      "publishedAt": "2026-12-18T13:14:02.000Z"
+      "topic": "general",
+      "lang": "en",
+      "headline": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:27:23.000Z"
+    },
+    {
+      "id": "n_a23ede57b5",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T05:13:33.000Z"
+    },
+    {
+      "id": "n_2a58502ed3",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T04:47:47.000Z"
+    },
+    {
+      "id": "n_c01f818c0f",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T03:33:24.000Z"
+    },
+    {
+      "id": "n_bd0755e589",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T03:10:23.000Z"
     },
     {
       "id": "n_c9ddf6fa4d",
@@ -286,72 +352,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T00:33:50.000Z"
-    },
-    {
-      "id": "n_5235b0ec7e",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:28:59.000Z"
-    },
-    {
-      "id": "n_3bdb2a3550",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:16:22.000Z"
-    },
-    {
-      "id": "n_c063edf981",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:12:39.000Z"
-    },
-    {
-      "id": "n_4d8d4994bf",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "A little boy's thank you letter takes this Indian film to Oscars",
-      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:01:55.000Z"
-    },
-    {
-      "id": "n_4b35dddc92",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T23:54:54.000Z"
-    },
-    {
-      "id": "n_c85842f0f4",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T23:01:59.000Z"
     },
     {
       "id": "n_18f9dc8c2b",
