@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-18T21:22:49.686Z",
+  "generatedAt": "2026-12-19T02:53:18.040Z",
   "items": [
+    {
+      "id": "n_9275dc1843",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+      "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+      "publishedAt": "2026-12-19T01:06:33.000Z"
+    },
+    {
+      "id": "n_8d245ad58f",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+      "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+      "publishedAt": "2026-12-18T23:02:23.000Z"
+    },
     {
       "id": "n_41267e9a6c",
       "type": "news",
@@ -66,28 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
       "publishedAt": "2026-12-18T17:14:48.000Z"
-    },
-    {
-      "id": "n_ef8727d821",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Marktbericht: Anleger greifen bei Aktien wieder zu",
-      "summary": "Der DAX hat eine turbulente Woche versöhnlich abgeschlossen und zugelegt. Damit wird es für den Rest des Jahres wieder spannend. Kommt die Weihnachtsrally doch noch?",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
-      "publishedAt": "2026-12-18T17:10:23.000Z"
-    },
-    {
-      "id": "n_368457b52d",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
-      "summary": "Kurz vor Erreichen der Küste Lampedusas ist ein Flüchtlingsboot untergegangen. Mindestens 16 Menschen starben, ausschließlich Frauen und Kinder. Die Fluchtroute über das Mittelmeer gilt immer noch als die gefährlichste auf dem Weg nach Europa.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
-      "publishedAt": "2026-12-18T16:36:19.000Z"
     },
     {
       "id": "n_e52eaaab21",
@@ -266,92 +266,103 @@
       "publishedAt": "2026-12-18T13:14:02.000Z"
     },
     {
-      "id": "n_029ccae4c6",
+      "id": "n_c9ddf6fa4d",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "headline": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T21:18:24.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T01:58:10.000Z"
     },
     {
       "id": "n_9d3aae27a8",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T20:23:54.000Z"
+      "publishedAt": "2026-12-19T00:33:50.000Z"
     },
     {
-      "id": "n_52bd824d3c",
+      "id": "n_5235b0ec7e",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T19:57:35.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T00:28:59.000Z"
     },
     {
-      "id": "n_9b3776562e",
+      "id": "n_3bdb2a3550",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T19:55:02.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T00:16:22.000Z"
     },
     {
-      "id": "n_cdce1ee2cb",
+      "id": "n_c063edf981",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T19:09:26.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T00:12:39.000Z"
     },
     {
-      "id": "n_a23ede57b5",
+      "id": "n_4d8d4994bf",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "headline": "A little boy's thank you letter takes this Indian film to Oscars",
+      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T18:22:59.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T00:01:55.000Z"
     },
     {
-      "id": "n_03c63dd3fb",
+      "id": "n_4b35dddc92",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T16:25:48.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T23:54:54.000Z"
     },
     {
-      "id": "n_54358e75fd",
+      "id": "n_c85842f0f4",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "headline": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T16:24:32.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T23:01:59.000Z"
+    },
+    {
+      "id": "n_18f9dc8c2b",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Tech Now",
+      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T01:00:00.000Z"
     },
     {
       "id": "n_26a5e940db",
@@ -363,6 +374,17 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T18:08:57.000Z"
+    },
+    {
+      "id": "n_03c63dd3fb",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T16:25:48.000Z"
     },
     {
       "id": "n_30ae53ecab",
@@ -420,15 +442,37 @@
       "publishedAt": "2026-12-17T23:22:33.000Z"
     },
     {
-      "id": "n_a8cde5b0fd",
+      "id": "n_6a4469b64a",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:03:48.000Z"
+      "headline": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "publishedAt": "2026-12-18T23:23:02.000Z"
+    },
+    {
+      "id": "n_c4eafe5620",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "publishedAt": "2026-12-18T22:55:08.000Z"
+    },
+    {
+      "id": "n_153fb1ae79",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "publishedAt": "2026-12-18T21:59:31.000Z"
     },
     {
       "id": "n_1292f17b6f",
@@ -486,37 +530,26 @@
       "publishedAt": "2026-12-18T17:59:32.000Z"
     },
     {
-      "id": "n_e38a815c5b",
+      "id": "n_2fe628f83e",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-      "publishedAt": "2026-12-18T17:45:32.000Z"
+      "headline": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporaril",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "publishedAt": "2026-12-18T23:04:08.000Z"
     },
     {
-      "id": "n_e54c613aa5",
+      "id": "n_d2f963af8d",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "publishedAt": "2026-12-18T17:23:52.000Z"
-    },
-    {
-      "id": "n_4d8bcf20ed",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "publishedAt": "2026-12-18T17:00:22.000Z"
+      "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"rev",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "publishedAt": "2026-12-18T22:37:33.000Z"
     },
     {
       "id": "n_2d01740fb7",
@@ -583,28 +616,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "publishedAt": "2026-12-17T15:00:00.000Z"
-    },
-    {
-      "id": "n_beea060f09",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "publishedAt": "2026-12-17T13:30:00.000Z"
-    },
-    {
-      "id": "n_ea7daf6e72",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, ",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "publishedAt": "2026-12-16T18:30:00.000Z"
     },
     {
       "id": "n_ae85e8ca46",
@@ -1013,6 +1024,18 @@
       "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hqdefault.jpg",
       "publishedAt": "2026-12-11T18:08:20.000Z"
+    },
+    {
+      "id": "n_8abb6120a6",
+      "type": "video",
+      "topic": "video",
+      "lang": "en",
+      "headline": "I'm Sorry for Starting This",
+      "summary": "",
+      "source": "Marques Brownlee",
+      "url": "https://www.youtube.com/watch?v=565uU9YEP18",
+      "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
+      "publishedAt": "2026-12-19T02:11:29.000Z"
     },
     {
       "id": "n_3c84318eea",
