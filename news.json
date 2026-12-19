@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-19T18:56:37.559Z",
+  "generatedAt": "2026-12-19T23:37:30.467Z",
   "items": [
+    {
+      "id": "n_2ea0bbf1b3",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+      "summary": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+      "publishedAt": "2026-12-19T20:11:20.000Z"
+    },
+    {
+      "id": "n_da6873d6da",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+      "summary": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+      "publishedAt": "2026-12-19T20:06:45.000Z"
+    },
     {
       "id": "n_7fffdf96b4",
       "type": "news",
@@ -66,28 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
       "publishedAt": "2026-12-19T15:53:12.000Z"
-    },
-    {
-      "id": "n_35cab88998",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
-      "summary": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
-      "publishedAt": "2026-12-19T15:33:42.000Z"
-    },
-    {
-      "id": "n_42d12b07da",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-      "summary": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-      "publishedAt": "2026-12-19T14:36:27.000Z"
     },
     {
       "id": "n_fe88c42bff",
@@ -178,6 +178,17 @@
       "publishedAt": "2026-12-18T07:42:00.000Z"
     },
     {
+      "id": "n_a6186332fe",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
+      "summary": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. (iOS, Apple)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
+      "publishedAt": "2026-12-19T20:03:02.000Z"
+    },
+    {
       "id": "n_a851ccc647",
       "type": "news",
       "topic": "tech",
@@ -255,15 +266,48 @@
       "publishedAt": "2026-12-19T09:34:01.000Z"
     },
     {
-      "id": "n_9f40703ade",
+      "id": "n_85b987025d",
       "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "(g+) Smart Home mit Go: Bewegungsdaten im Pacman-Stil animieren",
-      "summary": "Strategisch positionierte Bewegungsmelder liefern Signale, die Mike Schilli mit einer Go-Terminal-App im Pacman-Look aufpoliert, um zu sehen, wer wo im Haus entlanggelaufen ist. Eine Anleitung von Michael Schilli (Smart Home, Softwareentwicklung)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/smart-home-mit-go-bewegungsdaten-im-pacman-stil-animieren-2612-216547.html",
-      "publishedAt": "2026-12-19T09:00:02.000Z"
+      "topic": "general",
+      "lang": "en",
+      "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T23:05:29.000Z"
+    },
+    {
+      "id": "n_633d774ffe",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T20:38:17.000Z"
+    },
+    {
+      "id": "n_bf895e4f04",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T19:12:38.000Z"
+    },
+    {
+      "id": "n_e38d62729d",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T19:07:20.000Z"
     },
     {
       "id": "n_19d5fb45d9",
@@ -308,50 +352,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T12:37:58.000Z"
-    },
-    {
-      "id": "n_309b41b52f",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T07:27:23.000Z"
-    },
-    {
-      "id": "n_a23ede57b5",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T05:13:33.000Z"
-    },
-    {
-      "id": "n_2a58502ed3",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T04:47:47.000Z"
-    },
-    {
-      "id": "n_c01f818c0f",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T03:33:24.000Z"
     },
     {
       "id": "n_18f9dc8c2b",
@@ -431,15 +431,15 @@
       "publishedAt": "2026-12-18T00:02:50.000Z"
     },
     {
-      "id": "n_40c3cf6b0e",
+      "id": "n_4f524aab29",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T23:22:33.000Z"
+      "headline": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "publishedAt": "2026-12-19T21:46:30.000Z"
     },
     {
       "id": "n_99610d5858",
@@ -517,17 +517,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
       "publishedAt": "2026-12-18T19:40:03.000Z"
-    },
-    {
-      "id": "n_9e2add8012",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "publishedAt": "2026-12-18T18:41:54.000Z"
     },
     {
       "id": "n_62ac0a4ffa",
