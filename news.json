@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-19T08:44:29.277Z",
+  "generatedAt": "2026-12-19T14:46:17.203Z",
   "items": [
+    {
+      "id": "n_42d12b07da",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+      "summary": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+      "publishedAt": "2026-12-19T14:36:27.000Z"
+    },
+    {
+      "id": "n_6745647bfc",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+      "summary": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+      "publishedAt": "2026-12-19T14:31:49.000Z"
+    },
+    {
+      "id": "n_53fe845d8c",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+      "summary": "Die Berliner Polizei hat einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen. Der Mann soll gegen polizeiliche Auflagen verstoßen haben. Die Festnahme erfolgte in der Nacht zum zehnten Jahrestag des Terroranschlags am Breitscheidplatz.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+      "publishedAt": "2026-12-19T13:46:28.000Z"
+    },
     {
       "id": "n_486d269db4",
       "type": "news",
@@ -10,7 +43,40 @@
       "summary": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-      "publishedAt": "2026-12-19T08:27:03.000Z"
+      "publishedAt": "2026-12-19T12:25:03.000Z"
+    },
+    {
+      "id": "n_579a31b2fd",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+      "summary": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden, so die Polizei. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+      "publishedAt": "2026-12-19T12:24:12.000Z"
+    },
+    {
+      "id": "n_b7dd4d5572",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
+      "summary": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana. In einem Experiment konnte sein eigenes Modell in kurzer Zeit eigenständig Tausende neuer Substanzen entwickeln. Von Georg Restle.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
+      "publishedAt": "2026-12-19T12:09:38.000Z"
+    },
+    {
+      "id": "n_1e312338a5",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+      "summary": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
+      "publishedAt": "2026-12-19T11:12:25.000Z"
     },
     {
       "id": "n_f358600b85",
@@ -24,70 +90,37 @@
       "publishedAt": "2026-12-19T08:21:55.000Z"
     },
     {
-      "id": "n_579a31b2fd",
+      "id": "n_fe88c42bff",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
-      "summary": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden, so die Polizei. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
-      "publishedAt": "2026-12-19T06:14:04.000Z"
+      "headline": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
+      "summary": "Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-19T12:51:00.000Z"
     },
     {
-      "id": "n_aaa80cf4b7",
+      "id": "n_8488d0081c",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-      "summary": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-      "publishedAt": "2026-12-19T04:00:25.000Z"
+      "headline": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+      "summary": "Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-19T11:49:00.000Z"
     },
     {
-      "id": "n_9275dc1843",
+      "id": "n_a38bdcb998",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
-      "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-      "publishedAt": "2026-12-19T01:06:33.000Z"
-    },
-    {
-      "id": "n_8d245ad58f",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-      "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-      "publishedAt": "2026-12-18T23:02:23.000Z"
-    },
-    {
-      "id": "n_41267e9a6c",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-      "summary": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-      "publishedAt": "2026-12-18T19:25:47.000Z"
-    },
-    {
-      "id": "n_b9bafa669e",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-      "summary": "Ilse Aigner soll Frank-Walter Steinmeier nachfolgen: Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin offiziell für das Bundespräsidentenamt vorgeschlagen. Ihre Wahl am 30. Januar gilt als sicher.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-      "publishedAt": "2026-12-18T18:53:05.000Z"
+      "headline": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig – Rest noch nicht",
+      "summary": "Init Cloud Solutions hat ihre Deutschlandticket-App wieder zum Laufen gebracht. Es fehlen weiter Informationen über die Hintergründe des Ausfalls.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-19T09:26:00.000Z"
     },
     {
       "id": "n_e52eaaab21",
@@ -145,136 +178,114 @@
       "publishedAt": "2026-12-18T07:42:00.000Z"
     },
     {
-      "id": "n_11c2c6d704",
+      "id": "n_a851ccc647",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
-      "summary": "Die Datenschutzrichtlinien von Muse, dots und ChatGPT haben es in sich. Was jeder über sie wissen sollte – wir haben es zusammengetragen.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "n_0317281d54",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Erstmals in den USA: New York zwingt Amazon zu Regeln für Paketboten",
-      "summary": "Amazon macht Subunternehmen strikte Vorgaben, übernimmt aber keine Verantwortung. Das soll ein neues Gesetz in New York City bald ändern.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Erstmals-in-den-USA-New-York-zwingt-Amazon-zu-Regeln-fuer-Paketboten-11565408.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-18T05:57:00.000Z"
-    },
-    {
-      "id": "n_7600cdeb82",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Google-Suche: Ohne Login nur noch 30 Treffer",
-      "summary": "Google schränkt die Ausgabe von Suchergebnissen auf Computern ein. Ohne Login ist nach 30 Treffern Schluss.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-17T21:00:00.000Z"
-    },
-    {
-      "id": "n_4d22ef1fb5",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Bundestag: IP-Adressen: drei Monate auf Vorrat",
-      "summary": "Provider müssen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Der Bundesdatenschutzbeauftragte hält das für zu lange. (Vorratsdatenspeicherung, Datenschutz)",
+      "headline": "Helium: Google ersetzt Hydrogen nach einem Monat",
+      "summary": "Google stellt das Modell Gemini Helium vor. Es soll schneller und günstiger arbeiten und deutlich weniger Token verbrauchen. (Gemini, Google)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html",
-      "publishedAt": "2026-12-19T08:35:02.000Z"
+      "url": "https://www.golem.de/news/helium-google-ersetzt-hydrogen-nach-einem-monat-2612-216573.html",
+      "publishedAt": "2026-12-19T13:37:01.000Z"
     },
     {
-      "id": "n_d903a77846",
+      "id": "n_c1729fdd07",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "RC-Auto Arrma Limitless 120 im Test: Komplett absurd und schneller als ein echtes Auto",
-      "summary": "Der Limitless 120 soll 190 km/h schnell sein und hat mich erst einmal stutzen lassen. Ich habe mich als Laie trotzdem ans Steuer gewagt. Ein Erfahrungsbericht von Oliver Nickel (Unterhaltung & Hobby, Lüfter)",
+      "headline": "Anzeige: IT-Jobs in ERP-Beratung, Systemadministration und Datenanalyse",
+      "summary": "Internationale ERP-Projekte, IT-Infrastruktur für die Astrophysik oder der Einstieg ins IT-Berufsleben - sechs Stellen bieten neue Perspektiven. (Golem Karrierewelt, Unternehmenssoftware)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/rc-auto-arrma-limitless-120-im-test-komplett-absurd-und-schneller-als-ein-echtes-auto-2612-216517.html",
-      "publishedAt": "2026-12-19T06:30:02.000Z"
+      "url": "https://www.golem.de/news/anzeige-it-jobs-in-erp-beratung-systemadministration-und-datenanalyse-2612-216540.html",
+      "publishedAt": "2026-12-19T13:00:02.000Z"
     },
     {
-      "id": "n_fff0c5280b",
+      "id": "n_65c8090d56",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Mit Vibe Coding und ChatGPT eigene Anwendungen entwickeln",
-      "summary": "Mit Vibe Coding lassen sich Anwendungen in natürlicher Sprache entwickeln. Ein Online-Workshop zeigt, wie mit ChatGPT eine eigene App für den Arbeitsalltag entsteht. (Golem Karrierewelt, Programmiersprachen)",
+      "headline": "FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor",
+      "summary": "Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. (Luftfahrt, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-mit-vibe-coding-und-chatgpt-eigene-anwendungen-entwickeln-2612-216419.html",
-      "publishedAt": "2026-12-18T17:45:02.000Z"
+      "url": "https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html",
+      "publishedAt": "2026-12-19T12:17:01.000Z"
     },
     {
-      "id": "n_c620a91d94",
+      "id": "n_ba66c43a5c",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Spectator: Ukraine zeigt Gewehrkamera für Blick um die Ecke",
-      "summary": "Ein ukrainisches Kamerasystem soll den Blick um die Ecke ermöglichen und das Schießen aus der Deckung erleichtern. (Ukrainekrieg, Politik)",
+      "headline": "GPT-Live-1.2: ChatGPT tritt in die physische Welt ein",
+      "summary": "ChatGPT schaut jetzt durch die Kamera und redet live mit. OpenAI selbst warnt allerdings vor Fehlern. (ChatGPT, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/spectator-ukraine-zeigt-gewehrkamera-fuer-blick-um-die-ecke-2612-216562.html",
-      "publishedAt": "2026-12-18T16:38:02.000Z"
+      "url": "https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html",
+      "publishedAt": "2026-12-19T11:34:02.000Z"
     },
     {
-      "id": "n_0671c6ad45",
+      "id": "n_6b46f81235",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Macbook Neo jetzt so günstig wie seit Monaten nicht bei Amazon",
-      "summary": "Das Macbook Neo bringt den A18 Pro aus dem iPhone in ein lüfterloses Alu-Notebook und ist bei Amazon so günstig wie seit Monaten nicht. (Technik/Hardware)",
+      "headline": "Arbeitsbedingungen in Rechenzentren: OVHcloud-Techniker streiken wegen Hitze und Personalmangel",
+      "summary": "Der Streik hat drei französische Standorte erfasst: Gefordert werden ein 200 Euro höherer Monatslohn und Hitzezuschlag. (Streik, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-macbook-neo-jetzt-so-guenstig-wie-seit-monaten-nicht-bei-amazon-2612-216564.html",
-      "publishedAt": "2026-12-18T15:40:02.000Z"
+      "url": "https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html",
+      "publishedAt": "2026-12-19T10:47:02.000Z"
     },
     {
-      "id": "n_7f6464ae3c",
+      "id": "n_0fbf191f93",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Internetkontrolle: Russland könnte mobiles Surfen per VPN verteuern",
-      "summary": "Für den internationalen mobilen Datenverkehr sind Aufpreise im Gespräch. Eine Branchenquelle nennt 50 GByte pro Monat als Grenze. (Russland, Server)",
+      "headline": "Datenpanne bei Identitätsprüfung: Booking.com warnt vor Diebstahl von Ausweisdaten",
+      "summary": "Booking.com warnt vor einer Datenpanne bei einem Prüfdienstleister. Es könnten Ausweisdaten und Verifizierungsbilder betroffen sein. (Booking.com, Datenschutz)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/internetkontrolle-russland-koennte-mobiles-surfen-per-vpn-verteuern-2612-216563.html",
-      "publishedAt": "2026-12-18T15:05:01.000Z"
+      "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
+      "publishedAt": "2026-12-19T10:08:01.000Z"
     },
     {
-      "id": "n_66cbd2a650",
+      "id": "n_652810c0f6",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Ankers extradünne und beliebte MagSafe Powerbank für 40 Euro bei Amazon",
-      "summary": "Die Anker Nano-MagSafe-Powerbank ist besonders dünn und leicht. Sie lädt den Smartphone-Akku zügig auf und ist gerade im Preis reduziert. (Anker, Amazon)",
+      "headline": "Nürburgring: BYD unterbietet Porsches Nordschleifenrekord für Serien-Elektroautos",
+      "summary": "Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. (BYD, Elektroauto)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-ankers-extraduenne-und-beliebte-magsafe-powerbank-fuer-40-euro-bei-amazon-2612-216560.html",
-      "publishedAt": "2026-12-18T14:00:02.000Z"
+      "url": "https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html",
+      "publishedAt": "2026-12-19T09:34:01.000Z"
     },
     {
-      "id": "n_c2ce4f028f",
+      "id": "n_9f40703ade",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Lego-2-x-4-Steine: Kombinationsmöglichkeiten für elf Legosteine ausgerechnet",
-      "summary": "Ein Mathematiker hat nach 20 Jahren die Zahl der möglichen Kombinationen gefunden. Hochleistungrechner und KI haben geholfen. (Lego, KI)",
+      "headline": "(g+) Smart Home mit Go: Bewegungsdaten im Pacman-Stil animieren",
+      "summary": "Strategisch positionierte Bewegungsmelder liefern Signale, die Mike Schilli mit einer Go-Terminal-App im Pacman-Look aufpoliert, um zu sehen, wer wo im Haus entlanggelaufen ist. Eine Anleitung von Michael Schilli (Smart Home, Softwareentwicklung)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/lego-2-x-4-steine-kombinationsmoeglichkeiten-fuer-elf-legosteine-ausgerechnet-2612-216558.html",
-      "publishedAt": "2026-12-18T13:51:02.000Z"
+      "url": "https://www.golem.de/news/smart-home-mit-go-bewegungsdaten-im-pacman-stil-animieren-2612-216547.html",
+      "publishedAt": "2026-12-19T09:00:02.000Z"
+    },
+    {
+      "id": "n_060af2479c",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T13:01:23.000Z"
     },
     {
       "id": "n_fe8e7746ef",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Chinese premiere of Dune: Part Three cancelled",
+      "headline": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T08:04:25.000Z"
+      "publishedAt": "2026-12-19T12:37:58.000Z"
     },
     {
       "id": "n_309b41b52f",
@@ -314,7 +325,7 @@
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "headline": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
@@ -341,17 +352,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T01:58:10.000Z"
-    },
-    {
-      "id": "n_9d3aae27a8",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:33:50.000Z"
     },
     {
       "id": "n_18f9dc8c2b",
@@ -442,6 +442,17 @@
       "publishedAt": "2026-12-17T23:22:33.000Z"
     },
     {
+      "id": "n_99610d5858",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "publishedAt": "2026-12-19T12:15:32.000Z"
+    },
+    {
       "id": "n_6a4469b64a",
       "type": "news",
       "topic": "tech",
@@ -519,15 +530,26 @@
       "publishedAt": "2026-12-18T18:41:54.000Z"
     },
     {
-      "id": "n_964c096dc9",
+      "id": "n_e6d959b1ae",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "publishedAt": "2026-12-18T17:59:32.000Z"
+      "headline": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "publishedAt": "2026-12-19T14:00:00.000Z"
+    },
+    {
+      "id": "n_628588c4c4",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "publishedAt": "2026-12-19T13:00:00.000Z"
     },
     {
       "id": "n_2fe628f83e",
@@ -594,28 +616,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "publishedAt": "2026-12-17T18:53:08.000Z"
-    },
-    {
-      "id": "n_bd3f7bc849",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "You can use Claude to dictate text in other apps and websites now",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a t",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "publishedAt": "2026-12-17T18:12:25.000Z"
-    },
-    {
-      "id": "n_0fefa54199",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her exte",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "publishedAt": "2026-12-17T15:00:00.000Z"
     },
     {
       "id": "n_ae85e8ca46",
@@ -706,6 +706,28 @@
       "publishedAt": "2026-12-11T18:23:07.000Z"
     },
     {
+      "id": "n_45e0d3d1be",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "publishedAt": "2026-12-19T13:00:00.000Z"
+    },
+    {
+      "id": "n_72f6cb9016",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "publishedAt": "2026-12-19T11:00:00.000Z"
+    },
+    {
       "id": "n_f1023e5938",
       "type": "news",
       "topic": "ai",
@@ -770,28 +792,6 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
       "publishedAt": "2026-12-17T18:42:51.000Z"
-    },
-    {
-      "id": "n_9b73c2d3d6",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "publishedAt": "2026-12-17T18:16:09.000Z"
-    },
-    {
-      "id": "n_813c7fa8e9",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
     },
     {
       "id": "n_e86c773126",
