@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-19T23:37:30.467Z",
+  "generatedAt": "2026-12-20T02:37:51.467Z",
   "items": [
+    {
+      "id": "n_94f297a9c6",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "summary": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "publishedAt": "2026-12-20T02:36:21.000Z"
+    },
+    {
+      "id": "n_b7a829b477",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+      "summary": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+      "publishedAt": "2026-12-20T01:08:18.000Z"
+    },
     {
       "id": "n_2ea0bbf1b3",
       "type": "news",
@@ -66,28 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
       "publishedAt": "2026-12-19T16:08:54.000Z"
-    },
-    {
-      "id": "n_53fe845d8c",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
-      "summary": "Die Berliner Polizei hat einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen. Der Mann soll gegen polizeiliche Auflagen verstoßen haben. Die Festnahme erfolgte in der Nacht zum zehnten Jahrestag des Terroranschlags am Breitscheidplatz.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
-      "publishedAt": "2026-12-19T15:58:52.000Z"
-    },
-    {
-      "id": "n_5e6c21edd5",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
-      "summary": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
-      "publishedAt": "2026-12-19T15:53:12.000Z"
     },
     {
       "id": "n_fe88c42bff",
@@ -266,6 +266,28 @@
       "publishedAt": "2026-12-19T09:34:01.000Z"
     },
     {
+      "id": "n_dfbfb3c849",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T01:15:27.000Z"
+    },
+    {
+      "id": "n_dd7c89ed4a",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T00:49:44.000Z"
+    },
+    {
       "id": "n_85b987025d",
       "type": "news",
       "topic": "general",
@@ -281,7 +303,7 @@
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "headline": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
@@ -332,26 +354,15 @@
       "publishedAt": "2026-12-19T15:59:59.000Z"
     },
     {
-      "id": "n_060af2479c",
+      "id": "n_75b354342b",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "headline": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T13:01:23.000Z"
-    },
-    {
-      "id": "n_fe8e7746ef",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T12:37:58.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T00:40:33.000Z"
     },
     {
       "id": "n_18f9dc8c2b",
@@ -418,17 +429,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T02:13:28.000Z"
-    },
-    {
-      "id": "n_808f45b522",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Amazon versus Walmart – the race for faster delivery",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:02:50.000Z"
     },
     {
       "id": "n_4f524aab29",
