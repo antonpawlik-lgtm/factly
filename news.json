@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-20T14:55:55.623Z",
+  "generatedAt": "2026-12-20T18:57:37.754Z",
   "items": [
+    {
+      "id": "n_f2a8e36440",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "summary": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+      "publishedAt": "2026-12-20T17:56:12.000Z"
+    },
+    {
+      "id": "n_e23f220730",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+      "summary": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+      "publishedAt": "2026-12-20T17:01:32.000Z"
+    },
     {
       "id": "n_e9d9328889",
       "type": "news",
@@ -11,17 +33,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
       "publishedAt": "2026-12-20T14:15:49.000Z"
-    },
-    {
-      "id": "n_f2a8e36440",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "summary": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-      "publishedAt": "2026-12-20T14:06:43.000Z"
     },
     {
       "id": "n_afbc63e801",
@@ -51,7 +62,7 @@
       "topic": "general",
       "lang": "de",
       "headline": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-      "summary": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum Kompromiss auf.",
+      "summary": "Seit der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremst Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum Kompromiss auf.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
       "publishedAt": "2026-12-20T11:36:08.000Z"
@@ -77,17 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
       "publishedAt": "2026-12-20T10:42:44.000Z"
-    },
-    {
-      "id": "n_dcf2668ee1",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-      "summary": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
-      "publishedAt": "2026-12-20T09:57:16.000Z"
     },
     {
       "id": "n_64738dd3ad",
@@ -178,6 +178,17 @@
       "publishedAt": "2026-12-18T09:33:00.000Z"
     },
     {
+      "id": "n_1bc15a5673",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone",
+      "summary": "Apple entwickelt offenbar KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen. (Siri, Apple)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html",
+      "publishedAt": "2026-12-20T15:03:01.000Z"
+    },
+    {
       "id": "n_820942573c",
       "type": "news",
       "topic": "tech",
@@ -255,15 +266,37 @@
       "publishedAt": "2026-12-20T10:16:01.000Z"
     },
     {
-      "id": "n_adbc1b26e4",
+      "id": "n_0f99f10128",
       "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Anzeige: Balkonkraftwerk mit bifazialen Modulen für Golem-Leser nur 289 Euro bei Kleines Kraftwerk",
-      "summary": "Mit einem Balkonkraftwerk lassen sich die Stromkosten reduzieren. Golem-Leser profitieren bei Kleines Kraftwerk jetzt von 70 Euro Exklusiv-Rabatt. (Balkonkraftwerk, Solarenergie)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-balkonkraftwerk-mit-bifazialen-modulen-fuer-golem-leser-nur-289-euro-bei-kleines-kraftwerk-2612-216553.html",
-      "publishedAt": "2026-12-20T09:40:02.000Z"
+      "topic": "general",
+      "lang": "en",
+      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T17:57:08.000Z"
+    },
+    {
+      "id": "n_633d774ffe",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T17:12:28.000Z"
+    },
+    {
+      "id": "n_04c3d56702",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T16:23:27.000Z"
     },
     {
       "id": "n_daffa6237b",
@@ -274,18 +307,18 @@
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T14:42:11.000Z"
+      "publishedAt": "2026-12-20T15:50:30.000Z"
     },
     {
-      "id": "n_0f99f10128",
+      "id": "n_41b01f79cf",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "headline": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T14:38:23.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T15:29:13.000Z"
     },
     {
       "id": "n_300b5b98c3",
@@ -314,44 +347,11 @@
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T11:14:22.000Z"
-    },
-    {
-      "id": "n_4c839b1315",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T09:37:08.000Z"
-    },
-    {
-      "id": "n_aa4576b9b7",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T05:26:43.000Z"
-    },
-    {
-      "id": "n_41b01f79cf",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T04:15:07.000Z"
     },
     {
       "id": "n_75b354342b",
