@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-20T02:37:51.467Z",
+  "generatedAt": "2026-12-20T08:49:13.064Z",
   "items": [
+    {
+      "id": "n_8c050e0415",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Neue Welle von Cyberangriffen in Australien",
+      "summary": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+      "publishedAt": "2026-12-20T08:17:01.000Z"
+    },
+    {
+      "id": "n_08d3f00cd2",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+      "summary": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+      "publishedAt": "2026-12-20T07:46:03.000Z"
+    },
+    {
+      "id": "n_35cab88998",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+      "summary": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+      "publishedAt": "2026-12-20T04:53:55.000Z"
+    },
+    {
+      "id": "n_622ac23466",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+      "summary": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+      "publishedAt": "2026-12-20T04:40:12.000Z"
+    },
     {
       "id": "n_94f297a9c6",
       "type": "news",
@@ -44,50 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
       "publishedAt": "2026-12-19T20:06:45.000Z"
-    },
-    {
-      "id": "n_7fffdf96b4",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
-      "summary": "Wegen eines Brandes an Bord hat ein ICE kurz vor Bielefeld auf offener Strecke gehalten. Es kam zu zahlreichen Verspätungen und Ausfällen im Bahnverkehr.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
-      "publishedAt": "2026-12-19T18:11:38.000Z"
-    },
-    {
-      "id": "n_579a31b2fd",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
-      "summary": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug wurde laut Polizei niemand verletzt. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
-      "publishedAt": "2026-12-19T18:02:19.000Z"
-    },
-    {
-      "id": "n_f30e8efd9b",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Bayern: Neue Doppelspitze der Freien Wähler",
-      "summary": "Gut sechs Wochen nach dem plötzlichen Tod ihres langjährigen Vorsitzenden Hubert Aiwanger haben die Freien Wähler in Bayern eine neue Landesspitze gewählt: Digitalminister Mehring und Landrätin Rahm bilden das neue Führungsduo.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html",
-      "publishedAt": "2026-12-19T17:23:07.000Z"
-    },
-    {
-      "id": "n_dd5363c334",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
-      "summary": "Die SPD soll mit Schwesig und Heil eine neue Führung bekommen. Aber wer wird künftig hinter dieser Doppelspitze stehen? Die Plätze im Präsidium sind umkämpft, es gab Unstimmigkeiten. Jetzt wurde ein Personalpaket zusammengestellt. Von Moritz Rödle.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
-      "publishedAt": "2026-12-19T16:08:54.000Z"
     },
     {
       "id": "n_fe88c42bff",
@@ -178,6 +178,17 @@
       "publishedAt": "2026-12-18T07:42:00.000Z"
     },
     {
+      "id": "n_8d6c21154b",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "GTA 6 im Test: Grand Theft Auto zwischen ganz großer Freiheit und Quicktime",
+      "summary": "Rockstar Games hat mit GTA 6 eine sensationelle Spielwelt geschaffen. Schade nur, dass uns die Entwickler darin so wenig zutrauen. Ein Test von Peter Steinlechner (GTA 6, Spieletest)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/gta-6-im-test-grand-theft-auto-zwischen-ganz-grosser-freiheit-und-quicktime-2612-216518.html",
+      "publishedAt": "2026-12-20T06:30:02.000Z"
+    },
+    {
       "id": "n_a6186332fe",
       "type": "news",
       "topic": "tech",
@@ -255,15 +266,48 @@
       "publishedAt": "2026-12-19T10:08:01.000Z"
     },
     {
-      "id": "n_652810c0f6",
+      "id": "n_e50a62df78",
       "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Nürburgring: BYD unterbietet Porsches Nordschleifenrekord für Serien-Elektroautos",
-      "summary": "Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. (BYD, Elektroauto)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html",
-      "publishedAt": "2026-12-19T09:34:01.000Z"
+      "topic": "general",
+      "lang": "en",
+      "headline": "Dozens injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T05:48:41.000Z"
+    },
+    {
+      "id": "n_aa4576b9b7",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T05:26:43.000Z"
+    },
+    {
+      "id": "n_41b01f79cf",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T04:15:07.000Z"
+    },
+    {
+      "id": "n_bf4e51de5e",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T02:00:53.000Z"
     },
     {
       "id": "n_dfbfb3c849",
@@ -288,6 +332,17 @@
       "publishedAt": "2026-12-20T00:49:44.000Z"
     },
     {
+      "id": "n_88eaac5f3c",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T00:16:54.000Z"
+    },
+    {
       "id": "n_85b987025d",
       "type": "news",
       "topic": "general",
@@ -297,61 +352,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T23:05:29.000Z"
-    },
-    {
-      "id": "n_633d774ffe",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T20:38:17.000Z"
-    },
-    {
-      "id": "n_bf895e4f04",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T19:12:38.000Z"
-    },
-    {
-      "id": "n_e38d62729d",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T19:07:20.000Z"
-    },
-    {
-      "id": "n_19d5fb45d9",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T17:22:40.000Z"
-    },
-    {
-      "id": "n_0998784221",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T15:59:59.000Z"
     },
     {
       "id": "n_75b354342b",
