@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-20T18:57:37.754Z",
+  "generatedAt": "2026-12-20T23:59:26.130Z",
   "items": [
+    {
+      "id": "n_1cc2ba8f77",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+      "summary": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+      "publishedAt": "2026-12-20T20:43:17.000Z"
+    },
     {
       "id": "n_f2a8e36440",
       "type": "news",
@@ -77,17 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
       "publishedAt": "2026-12-20T11:20:24.000Z"
-    },
-    {
-      "id": "n_4bba739726",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
-      "summary": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
-      "publishedAt": "2026-12-20T10:42:44.000Z"
     },
     {
       "id": "n_64738dd3ad",
@@ -266,6 +266,17 @@
       "publishedAt": "2026-12-20T10:16:01.000Z"
     },
     {
+      "id": "n_daffa6237b",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T22:19:15.000Z"
+    },
+    {
       "id": "n_0f99f10128",
       "type": "news",
       "topic": "general",
@@ -299,23 +310,12 @@
       "publishedAt": "2026-12-20T16:23:27.000Z"
     },
     {
-      "id": "n_daffa6237b",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T15:50:30.000Z"
-    },
-    {
       "id": "n_41b01f79cf",
       "type": "news",
       "topic": "general",
       "lang": "en",
       "headline": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T15:29:13.000Z"
@@ -447,7 +447,7 @@
       "topic": "tech",
       "lang": "en",
       "headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "publishedAt": "2026-12-20T12:05:36.000Z"
@@ -930,6 +930,18 @@
       "publishedAt": "2026-12-10T09:22:15.000Z"
     },
     {
+      "id": "n_b9e429e4d9",
+      "type": "video",
+      "topic": "video",
+      "lang": "en",
+      "headline": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "summary": "",
+      "source": "Lex Fridman",
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg",
+      "publishedAt": "2026-12-20T21:24:17.000Z"
+    },
+    {
       "id": "n_77b0cd1f7b",
       "type": "video",
       "topic": "video",
@@ -964,18 +976,6 @@
       "url": "https://www.youtube.com/watch?v=2hJkprFnzhY",
       "thumbnail": "https://i.ytimg.com/vi/2hJkprFnzhY/hqdefault.jpg",
       "publishedAt": "2026-11-10T23:52:20.000Z"
-    },
-    {
-      "id": "n_3f3a8c8623",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory | Lex Fridman Podcast #503",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
-      "thumbnail": "https://i.ytimg.com/vi/ZAzWPE9CItg/hqdefault.jpg",
-      "publishedAt": "2026-10-26T22:51:51.000Z"
     },
     {
       "id": "n_e53d259b92",
