@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-21T22:17:10.513Z",
+  "generatedAt": "2026-12-22T04:38:09.637Z",
   "items": [
+    {
+      "id": "n_445b0d37a3",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+      "summary": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+      "publishedAt": "2026-12-22T01:36:04.000Z"
+    },
+    {
+      "id": "n_a21ae9beb0",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+      "summary": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+      "publishedAt": "2026-12-22T01:22:36.000Z"
+    },
     {
       "id": "n_a8933e1185",
       "type": "news",
@@ -66,28 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
       "publishedAt": "2026-12-21T16:53:50.000Z"
-    },
-    {
-      "id": "n_fe2daa433c",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-      "summary": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-      "publishedAt": "2026-12-21T16:35:32.000Z"
-    },
-    {
-      "id": "n_1c4ee66abb",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
-      "summary": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
-      "publishedAt": "2026-12-21T15:33:07.000Z"
     },
     {
       "id": "n_b8e7c9f4b6",
@@ -266,15 +266,59 @@
       "publishedAt": "2026-12-21T14:02:02.000Z"
     },
     {
+      "id": "n_36ad2babf5",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T03:36:05.000Z"
+    },
+    {
       "id": "n_1ee2b4c97a",
       "type": "news",
       "topic": "general",
       "lang": "en",
       "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T21:43:20.000Z"
+      "publishedAt": "2026-12-22T01:35:15.000Z"
+    },
+    {
+      "id": "n_09bf2b5880",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T23:06:49.000Z"
+    },
+    {
+      "id": "n_5c8e64b890",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Why Canada is asking citizens to keep cash on hand",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T23:02:47.000Z"
+    },
+    {
+      "id": "n_1d5a3701ea",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T22:46:57.000Z"
     },
     {
       "id": "n_7f0886fbf0",
@@ -285,18 +329,7 @@
       "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T19:58:49.000Z"
-    },
-    {
-      "id": "n_36ad2babf5",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T19:12:03.000Z"
+      "publishedAt": "2026-12-21T22:44:35.000Z"
     },
     {
       "id": "n_da43421a02",
@@ -321,37 +354,15 @@
       "publishedAt": "2026-12-21T18:35:49.000Z"
     },
     {
-      "id": "n_4981f0d137",
+      "id": "n_e24bfe2922",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "headline": "US passes bill to ban prediction market bets on death and war",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T17:59:27.000Z"
-    },
-    {
-      "id": "n_2d9ea86f11",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Greenland's PM says plan made in case he was seized by US",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T16:47:35.000Z"
-    },
-    {
-      "id": "n_cbcdf3a0f5",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T15:23:05.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T02:55:57.000Z"
     },
     {
       "id": "n_424ce04dec",
@@ -359,7 +370,7 @@
       "topic": "tech",
       "lang": "en",
       "headline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T20:46:23.000Z"
@@ -374,17 +385,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T15:54:41.000Z"
-    },
-    {
-      "id": "n_1d5a3701ea",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T14:53:39.000Z"
     },
     {
       "id": "n_75b354342b",
@@ -429,17 +429,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T18:08:57.000Z"
-    },
-    {
-      "id": "n_03c63dd3fb",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T16:25:48.000Z"
     },
     {
       "id": "n_314d3d23b4",
@@ -530,6 +519,17 @@
       "publishedAt": "2026-12-21T16:54:31.000Z"
     },
     {
+      "id": "n_73718ec6f8",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the M",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "publishedAt": "2026-12-21T23:05:26.000Z"
+    },
+    {
       "id": "n_60c0e7ed2f",
       "type": "news",
       "topic": "ai",
@@ -605,17 +605,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "publishedAt": "2026-12-19T15:00:00.000Z"
-    },
-    {
-      "id": "n_e6d959b1ae",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "publishedAt": "2026-12-19T14:00:00.000Z"
     },
     {
       "id": "n_5d589a2e6e",
@@ -728,17 +717,6 @@
       "publishedAt": "2026-12-21T12:00:00.000Z"
     },
     {
-      "id": "n_60ea716b43",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Why People Hate Data Centers This Time Around",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "publishedAt": "2026-12-21T11:00:00.000Z"
-    },
-    {
       "id": "n_2733a76b45",
       "type": "news",
       "topic": "ai",
@@ -747,6 +725,17 @@
       "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
       "source": "Wired",
       "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "publishedAt": "2026-12-21T11:00:00.000Z"
+    },
+    {
+      "id": "n_60ea716b43",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Why People Hate Data Centers This Time Around",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "publishedAt": "2026-12-21T11:00:00.000Z"
     },
     {
@@ -882,59 +871,11 @@
       "publishedAt": "2026-12-16T12:20:44.000Z"
     },
     {
-      "id": "n_6a024ac08c",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "DeepSeek’s New AI: This Is Where It Gets Insane",
-      "summary": "",
-      "source": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-      "thumbnail": "https://i.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
-      "publishedAt": "2026-12-16T10:26:22.000Z"
-    },
-    {
-      "id": "n_8dd14d042d",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "summary": "",
-      "source": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "thumbnail": "https://i.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
-      "publishedAt": "2026-12-15T12:39:27.000Z"
-    },
-    {
-      "id": "n_a815763063",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "summary": "",
-      "source": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "thumbnail": "https://i.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
-      "publishedAt": "2026-12-14T08:23:10.000Z"
-    },
-    {
-      "id": "n_69143df621",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "NVIDIA's AI Just Made Game Physics Insanely Fast",
-      "summary": "",
-      "source": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
-      "thumbnail": "https://i.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
-      "publishedAt": "2026-12-10T09:22:15.000Z"
-    },
-    {
       "id": "n_b9e429e4d9",
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "headline": "Future of Coding, AI & Claude with Anthropic Engineering Team | Lex Fridman Podcast #507",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
@@ -1048,18 +989,6 @@
       "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
       "publishedAt": "2026-12-16T22:47:30.000Z"
-    },
-    {
-      "id": "n_d8062d0ebd",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Is Motorola... Back?",
-      "summary": "",
-      "source": "Marques Brownlee",
-      "url": "https://www.youtube.com/watch?v=m4sSThxGQL4",
-      "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg",
-      "publishedAt": "2026-12-06T20:48:09.000Z"
     }
   ]
 }
