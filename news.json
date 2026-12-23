@@ -1,27 +1,71 @@
 {
-  "generatedAt": "2026-12-23T09:17:21.342Z",
+  "generatedAt": "2026-12-23T18:19:47.275Z",
   "items": [
     {
-      "id": "n_a551223597",
+      "id": "n_797adbe5b2",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
-      "summary": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
+      "headline": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
+      "summary": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
-      "publishedAt": "2026-12-23T09:12:13.000Z"
+      "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
+      "publishedAt": "2026-12-23T17:38:26.000Z"
     },
     {
-      "id": "n_17b60abaa9",
+      "id": "n_4da7394c43",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "summary": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
+      "headline": "Präsidentschaftswahl in Frankreich vorverlegt",
+      "summary": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
-      "publishedAt": "2026-12-23T08:53:41.000Z"
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
+      "publishedAt": "2026-12-23T17:11:52.000Z"
+    },
+    {
+      "id": "n_ec295fc534",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
+      "summary": "Weihnachten ist das Fest der Familie - für viele, aber längst nicht alle. Einsamkeit rund um die Feiertage ist weit verbreitet. Bei älteren, aber immer häufiger auch jungen Menschen. Von Katharina Spreier.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
+      "publishedAt": "2026-12-23T16:42:35.000Z"
+    },
+    {
+      "id": "n_d0f92e3396",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
+      "summary": "Es sind stille Weihnachten in Nazareth. Drei Jahre Krieg haben Spuren hinterlassen. Doch in den Feiertagen bringen weihnachtliche Klänge die Menschen zusammen - über Sorgen, Religion und Unsicherheit hinweg. Von Bettina Meier.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
+      "publishedAt": "2026-12-23T16:33:28.000Z"
+    },
+    {
+      "id": "n_5cab8cb76a",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
+      "summary": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+      "publishedAt": "2026-12-23T16:29:02.000Z"
+    },
+    {
+      "id": "n_24597d9ded",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Finnische Luftwaffe schießt Flugobjekt ab",
+      "summary": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
+      "publishedAt": "2026-12-23T16:13:14.000Z"
     },
     {
       "id": "n_f62d989a96",
@@ -29,65 +73,32 @@
       "topic": "general",
       "lang": "de",
       "headline": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-      "summary": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew zwei. In beiden Städten fiel teils der Strom aus.",
+      "summary": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew fünf. In beiden Städten fiel teils der Strom aus.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-      "publishedAt": "2026-12-23T08:20:23.000Z"
+      "publishedAt": "2026-12-23T15:06:59.000Z"
     },
     {
-      "id": "n_2c7917662a",
+      "id": "n_638062f215",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-      "summary": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+      "headline": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
+      "summary": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
-      "publishedAt": "2026-12-23T07:39:06.000Z"
+      "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
+      "publishedAt": "2026-12-23T14:16:50.000Z"
     },
     {
-      "id": "n_a7f040b4d4",
+      "id": "n_1b31a7352e",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
-      "summary": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
-      "publishedAt": "2026-12-23T07:36:12.000Z"
-    },
-    {
-      "id": "n_e6ebdc4e7f",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
-      "summary": "Tagesschau24 wird eingestellt. Hintergrund ist die Reform des öffentlich-rechtlichen Rundfunks. Ab Januar gibt es tagesschau live mit digitalen Live-Videos der tagesschau. Sie werden zudem bei phoenix im klassischen Fernsehen zu sehen sein.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html",
-      "publishedAt": "2026-12-23T07:03:37.000Z"
-    },
-    {
-      "id": "n_273e9e3ae0",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Gute Chance auf weitere Kursgewinne",
-      "summary": "Am letzten Handelstag der Woche bleibt dem DAX die Chance auf eine Fortsetzung der Weihnachtsrally. Die Sorge um striktere Exportkontrollen der USA bleibt im Hintergrund.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-      "publishedAt": "2026-12-23T06:41:45.000Z"
-    },
-    {
-      "id": "n_a2741fae49",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "60 Jahre \"Zwei glorreiche Halunken\": Ein Italowestern schreibt Filmgeschichte",
-      "summary": "Vor 60 Jahren kam \"The Good, the Bad and the Ugly\" (\"Zwei glorreiche Halunken\") ins Kino. Der Western machte Clint Eastwood endgültig zum Weltstar. Und ist ein Klassiker, der bis heute die Popkultur prägt. Von Lilofee Fettich.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/kultur/60-jahre-glorreiche-halunken-western-100.html",
-      "publishedAt": "2026-12-23T05:54:17.000Z"
+      "headline": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
+      "summary": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     {
       "id": "n_4e77193334",
@@ -167,136 +178,125 @@
       "publishedAt": "2026-12-21T18:11:00.000Z"
     },
     {
-      "id": "n_fb028e864f",
+      "id": "n_63f7e9ab84",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "E-Zigaretten-Verband wird Trusted Flagger für Vape-Markt",
-      "summary": "Der Verband des eZigarettenhandels erhält als fünfte Organisation in Deutschland den Status eines Trusted Flaggers unter dem Digital Services Act.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/E-Zigaretten-Verband-wird-Trusted-Flagger-fuer-Vape-Markt-11568688.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-21T17:46:00.000Z"
-    },
-    {
-      "id": "n_4ad7fa0819",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen",
-      "summary": "Auch Kontroll-KIs geben teils bewusst falsche Antworten: Eine Prüfung hat ergeben, dass Anthropic seine Agenten nicht vollständig kontrollieren kann. (Anthropic, KI)",
+      "headline": "Anzeige: Linux-Systeme mit Bash, systemd und SSH administrieren",
+      "summary": "Die Linux-Systemadministration reicht von der Benutzerverwaltung bis zur Fernwartung. Ein fünftägiger Workshop vermittelt die Grundlagen für mehrere Distributionen. (Golem Karrierewelt, Suse)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html",
-      "publishedAt": "2026-12-23T08:32:02.000Z"
+      "url": "https://www.golem.de/news/anzeige-linux-systeme-mit-bash-systemd-und-ssh-administrieren-2612-216428.html",
+      "publishedAt": "2026-12-23T17:45:01.000Z"
     },
     {
-      "id": "n_0fec1ec2cd",
+      "id": "n_2cfcb0eb7c",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "HP Z8 Fury G6i im Test: Die Workstation, die wir einem Mercedes vorziehen würden",
-      "summary": "HPs neue High-End-Workstation kombiniert einen leistungsfähigen Xeon 600 mit Blackwell-GPUs. Dank durchdachtem Design bleibt sie angenehm ruhig. Ein Test von Johannes Hiltscher (Test, Prozessor)",
+      "headline": "MRSS: 6G kann auf altem Mobilfunkmastennetz laufen",
+      "summary": "Bis 2035 soll der weltweite Umsatz mit 6G-Zugangsnetzen auf fast 30 Milliarden US-Dollar steigen. Laut Dell'Oro Group bleiben die Netzbetreiber aber vorsichtig. (6G, Mobilfunk)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html",
-      "publishedAt": "2026-12-23T08:30:02.000Z"
+      "url": "https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html",
+      "publishedAt": "2026-12-23T17:19:01.000Z"
     },
     {
-      "id": "n_67bcce8e41",
+      "id": "n_4afe1aa64b",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Cyberangriff: Gestohlene Ivanti-Zugänge umgehen Mehrfaktorschutz",
-      "summary": "Ivanti hat seine Cloud abgeschaltet. Sicher sind Firmen erst, wenn sie alle Schlüssel tauschen und fremde Zugänge entfernen. (Cybercrime, SAP)",
+      "headline": "(g+) Anthropic-Gründer: Wie die Amodeis zu den mächtigsten Menschen der KI-Branche wurden",
+      "summary": "Die Financial Times porträtiert ihre Persönlichkeiten des Jahres und lässt Weggefährten, Investoren und Kritiker zu Wort kommen. Von Richard Waters (Anthropic, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/cyberangriff-gestohlene-ivanti-zugaenge-umgehen-mehrfaktorschutz-2612-216683.html",
-      "publishedAt": "2026-12-23T08:16:01.000Z"
+      "url": "https://www.golem.de/news/anthropic-gruender-wie-die-amodeis-zu-den-maechtigsten-menschen-der-ki-branche-wurden-2612-216702.html",
+      "publishedAt": "2026-12-23T17:00:01.000Z"
     },
     {
-      "id": "n_0353ee32ef",
+      "id": "n_94b2b37644",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Titan, Keramik und 21-Tage-Akku - das steckt in Smartwatches",
-      "summary": "Kratzfestes Saphirglas, Leichtbau-Legierungen und energieeffiziente Sensorik: Bei modernem Wearable-Design rückt das Zusammenspiel aus physischer Robustheit und langer Betriebsdauer in den Fokus. (Huawei, Technik/Hardware)",
+      "headline": "KNR Systems: Roboter Super Humanoid soll 600 Kilogramm heben",
+      "summary": "KNR hat einen riesigen Industrieroboter vorgestellt. Er soll schwere Arbeiten an gefährlichen Orten übernehmen. (Roboter, Industrieanlage)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-titan-keramik-und-21-tage-akku-das-steckt-in-smartwatches-2612-216617.html",
-      "publishedAt": "2026-12-23T08:00:02.000Z"
+      "url": "https://www.golem.de/news/knr-systems-roboter-super-humanoid-soll-600-kilogramm-heben-2612-216698.html",
+      "publishedAt": "2026-12-23T16:46:01.000Z"
     },
     {
-      "id": "n_7f6d869e47",
+      "id": "n_9c81b6f800",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Cyberangriff: W3C über öffentlichen HTML-Validator gehackt",
-      "summary": "Durch eine Lücke im HTML-Validator ist ein Angreifer in die IT des W3C eingedrungen. Er hatte unter anderem Zugriff auf Passwort-Hashes. (Cybercrime, Server)",
+      "headline": "Satellitenmobilfunk: US-Netzbetreiber setzen gegen Starlink auf neuen Partner",
+      "summary": "Mit einem Joint Venture wollen AT&T, T-Mobile US und Verizon eine Alternative zu SpaceX aufbauen. Mit AST Spacemobile ist der erste strategische Satellitenpartner benannt worden. (SpaceX, Telekom)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/cyberangriff-w3c-ueber-oeffentlichen-html-validator-gehackt-2612-216681.html",
-      "publishedAt": "2026-12-23T07:48:02.000Z"
+      "url": "https://www.golem.de/news/satellitenmobilfunk-us-netzbetreiber-setzen-gegen-starlink-auf-neuen-partner-2612-216709.html",
+      "publishedAt": "2026-12-23T16:09:02.000Z"
     },
     {
-      "id": "n_fc7e67964c",
+      "id": "n_cb8bd71eac",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Autonomes Fahren: Hamburg erlaubt 100 Robotaxis",
-      "summary": "Neun Firmen sprechen mit der Stadt über autonome Taxis. Wer mehr als 100 Autos will, muss den Nutzen belegen. (Elektroauto, Tesla)",
+      "headline": "Apple Support Community: Apples deutsches Hilfeforum ist Geschichte",
+      "summary": "Apple hat seine letzten beiden Support-Foren geschlossen - darunter auch das deutschsprachige. (Apple, Onlineforum)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html",
-      "publishedAt": "2026-12-23T07:39:02.000Z"
+      "url": "https://www.golem.de/news/apple-support-community-apples-deutsches-hilfeforum-ist-geschichte-2612-216708.html",
+      "publishedAt": "2026-12-23T15:57:02.000Z"
     },
     {
-      "id": "n_58251cd088",
+      "id": "n_469cafdf78",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Mit dem Elastic Stack Logdaten erfassen und auswerten",
-      "summary": "Der Elastic Stack verbindet die Erfassung, Verarbeitung und Visualisierung von Daten. Ein dreitägiger Workshop vermittelt die Einrichtung und den Betrieb der Komponenten. (Golem Karrierewelt, Server-Applikationen)",
+      "headline": "Retrogaming: Verschollene Software für Nintendo Playstation aufgetaucht",
+      "summary": "Rund 35 Jahre nach dem Aus der Nintendo Playstation sind Entwicklungssoftware und der Quellcode zweier Spiele aufgetaucht. (Nintendo, Sony)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html",
-      "publishedAt": "2026-12-23T06:15:01.000Z"
+      "url": "https://www.golem.de/news/retrogaming-verschollene-software-fuer-nintendo-playstation-aufgetaucht-2612-216705.html",
+      "publishedAt": "2026-12-23T15:36:02.000Z"
     },
     {
-      "id": "n_d6d81bfb7b",
+      "id": "n_ca8d0cad39",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Stellenabbau bei BMW: Wie man ein Abfindungsprogramm vergeigt",
-      "summary": "Nicht nur VW, auch BMW hat ein China-Problem und kämpft um die Profitabilität. Doch beim geplanten Stellenabbau lief einiges schief. Ein Bericht von Friedhelm Greis (BMW, Elektroauto)",
+      "headline": "Preisverfall: Telefónica muss Freenet stark entgegenkommen",
+      "summary": "Wegen eines neuen Vertrags mit Telefónica hebt Freenet die Gewinnerwartungen deutlich an. Telefónica bleibt bei Partnerschaften unter Druck. (Freenet, Telefónica)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/stellenabbau-bei-bmw-wie-man-ein-abfindungsprogramm-vergeigt-2612-216668.html",
-      "publishedAt": "2026-12-23T05:00:02.000Z"
+      "url": "https://www.golem.de/news/preisverfall-telefonica-muss-freenet-stark-entgegenkommen-2612-216700.html",
+      "publishedAt": "2026-12-23T15:17:02.000Z"
     },
     {
-      "id": "n_a73fc22634",
+      "id": "n_a025a66246",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T08:04:26.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:56:28.000Z"
     },
     {
-      "id": "n_3832696834",
+      "id": "n_ac10cc2686",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T08:03:46.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:54:36.000Z"
     },
     {
-      "id": "n_af5ddbcad4",
+      "id": "n_9acd6ed262",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T07:21:26.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:02:19.000Z"
     },
     {
       "id": "n_2751d19d40",
@@ -307,51 +307,62 @@
       "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T06:15:28.000Z"
+      "publishedAt": "2026-12-23T15:26:37.000Z"
     },
     {
-      "id": "n_de12a778f5",
+      "id": "n_568ed86c03",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "headline": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T03:03:02.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T14:08:12.000Z"
     },
     {
-      "id": "n_bb55c0946b",
+      "id": "n_af5ddbcad4",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T01:18:57.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T13:37:26.000Z"
     },
     {
-      "id": "n_971764b4e0",
+      "id": "n_a2d0dad599",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T01:08:35.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T12:36:17.000Z"
     },
     {
-      "id": "n_9082a5a298",
+      "id": "n_f832080bea",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T00:36:26.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T11:09:01.000Z"
+    },
+    {
+      "id": "n_e0358021e0",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T09:57:01.000Z"
     },
     {
       "id": "n_bccd499098",
@@ -420,114 +431,158 @@
       "publishedAt": "2026-12-21T22:46:57.000Z"
     },
     {
-      "id": "n_424ce04dec",
+      "id": "n_c240837191",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T20:46:23.000Z"
-    },
-    {
-      "id": "n_28a1b3b04d",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T15:54:41.000Z"
-    },
-    {
-      "id": "n_0cc9e39c8a",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "headline": "Hundreds of papers include randomly generated data",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "publishedAt": "2026-12-22T23:14:44.000Z"
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "publishedAt": "2026-12-23T17:50:51.000Z"
     },
     {
-      "id": "n_1255573675",
+      "id": "n_1ba3804944",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "headline": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "publishedAt": "2026-12-22T22:30:19.000Z"
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "publishedAt": "2026-12-23T17:22:03.000Z"
     },
     {
-      "id": "n_d5a217e7bc",
+      "id": "n_39c8366d1e",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "headline": "Roku's home screen is recommending Fox apps following acquisition",
+      "summary": "Users can opt out of recommendations.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "publishedAt": "2026-12-22T20:54:28.000Z"
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "publishedAt": "2026-12-23T17:20:38.000Z"
     },
     {
-      "id": "n_4bb9fe875a",
+      "id": "n_eb57984e46",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "summary": "The privilege escalation flaw dates back to December 2018.",
+      "headline": "US AI regulations, from principles to (a lack of) actions",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "publishedAt": "2026-12-22T20:30:45.000Z"
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "publishedAt": "2026-12-23T16:01:07.000Z"
     },
     {
-      "id": "n_fa75b63c93",
+      "id": "n_bc6bfb93b5",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "headline": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "publishedAt": "2026-12-22T19:55:05.000Z"
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "publishedAt": "2026-12-23T15:34:47.000Z"
     },
     {
-      "id": "n_544771a39b",
+      "id": "n_c4992319b6",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Live-action Legend of Zelda gets first trailer",
-      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "headline": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "publishedAt": "2026-12-22T19:30:18.000Z"
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "publishedAt": "2026-12-23T15:30:14.000Z"
     },
     {
-      "id": "n_e910a601df",
+      "id": "n_7eec5c1431",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "headline": "Slate starts truck production, says deliveries will start in 2026",
+      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "publishedAt": "2026-12-22T17:20:26.000Z"
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "publishedAt": "2026-12-23T14:41:35.000Z"
     },
     {
-      "id": "n_a386ab1209",
+      "id": "n_8dda392ff7",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+      "headline": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "publishedAt": "2026-12-22T15:22:25.000Z"
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "publishedAt": "2026-12-23T12:00:55.000Z"
+    },
+    {
+      "id": "n_57dfb3160a",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal model",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "publishedAt": "2026-12-23T16:07:21.000Z"
+    },
+    {
+      "id": "n_5998c93a59",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Claude is refusing to do a ton of math now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "publishedAt": "2026-12-23T15:13:22.000Z"
+    },
+    {
+      "id": "n_52e902b33b",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Friend’s AI pendant is now $999 per month",
+      "summary": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "publishedAt": "2026-12-23T14:03:21.000Z"
+    },
+    {
+      "id": "n_6ec7e19a83",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Meta is glasslighting me on smart glasses privacy",
+      "summary": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from priv",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "publishedAt": "2026-12-23T12:30:00.000Z"
+    },
+    {
+      "id": "n_544dbd742c",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "No human in the loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "id": "n_6c0ddd2485",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "This $99 phone has a vibe-codable OS",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, ",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "publishedAt": "2026-12-23T10:39:56.000Z"
     },
     {
       "id": "n_21babb00ff",
@@ -552,70 +607,26 @@
       "publishedAt": "2026-12-22T19:43:10.000Z"
     },
     {
-      "id": "n_4f1781f0cc",
+      "id": "n_c400439ee7",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vino",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "publishedAt": "2026-12-22T13:27:18.000Z"
+      "headline": "See the data behind our investigation of deaths at the border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "publishedAt": "2026-12-23T17:00:00.000Z"
     },
     {
-      "id": "n_ea13722bb6",
+      "id": "n_394918179b",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "Meta Muses can now talk to each other",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "publishedAt": "2026-12-22T10:41:22.000Z"
-    },
-    {
-      "id": "n_73718ec6f8",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the M",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "publishedAt": "2026-12-21T23:05:26.000Z"
-    },
-    {
-      "id": "n_60c0e7ed2f",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its m",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "n_6f66ab28bc",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on th",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "publishedAt": "2026-12-21T15:00:00.000Z"
-    },
-    {
-      "id": "n_130099018c",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from s",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "publishedAt": "2026-12-21T14:00:00.000Z"
+      "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "publishedAt": "2026-12-23T17:00:00.000Z"
     },
     {
       "id": "n_454545459d",
@@ -684,26 +695,15 @@
       "publishedAt": "2026-12-16T13:00:00.000Z"
     },
     {
-      "id": "n_4be2f6ec42",
+      "id": "n_2c8fb06d7d",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "AI taught robots to think. Now they need to learn to move.",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "publishedAt": "2026-12-15T08:24:23.000Z"
-    },
-    {
-      "id": "n_f87c9385f8",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "We might be easier to clone than we think",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), ",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "publishedAt": "2026-12-14T18:07:49.000Z"
+      "headline": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "publishedAt": "2026-12-23T10:30:00.000Z"
     },
     {
       "id": "n_bcee4e2ddf",
@@ -781,17 +781,6 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "publishedAt": "2026-12-21T11:00:00.000Z"
-    },
-    {
-      "id": "n_8b23142fb2",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "publishedAt": "2026-12-21T10:45:00.000Z"
     },
     {
       "id": "n_a1a890e0b6",
