@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-22T20:36:36.480Z",
+  "generatedAt": "2026-12-23T00:51:00.599Z",
   "items": [
+    {
+      "id": "n_f62d989a96",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+      "summary": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+      "publishedAt": "2026-12-23T00:44:05.000Z"
+    },
     {
       "id": "n_6490da3c0d",
       "type": "news",
@@ -77,17 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html",
       "publishedAt": "2026-12-22T15:34:34.000Z"
-    },
-    {
-      "id": "n_fce9f2ff78",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Kommentar: Merz sagt das Falsche zur falschen Zeit am falschen Ort",
-      "summary": "Statt mit anderen Demokraten hinter verschlossenen Türen über den richtigen Weg zu streiten, erteilt Merz per Podcast eine Absage an die Bund-Länder-Gruppe. Es ist das Falsche zur falschen Zeit am falschen Ort, meint Georg Schwarte.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/kommentar/merz-bund-laender-gruppe-100.html",
-      "publishedAt": "2026-12-22T15:17:46.000Z"
     },
     {
       "id": "n_4e77193334",
@@ -266,6 +266,50 @@
       "publishedAt": "2026-12-22T16:56:01.000Z"
     },
     {
+      "id": "n_971764b4e0",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T23:41:27.000Z"
+    },
+    {
+      "id": "n_0b7ef7424e",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T22:17:03.000Z"
+    },
+    {
+      "id": "n_80cd6461c4",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T21:32:03.000Z"
+    },
+    {
+      "id": "n_7ea072646d",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T20:13:34.000Z"
+    },
+    {
       "id": "n_9cde53a75a",
       "type": "news",
       "topic": "general",
@@ -275,17 +319,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T20:04:03.000Z"
-    },
-    {
-      "id": "n_971764b4e0",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T19:51:49.000Z"
     },
     {
       "id": "n_f299e8d714",
@@ -321,37 +354,26 @@
       "publishedAt": "2026-12-22T17:38:10.000Z"
     },
     {
-      "id": "n_f66ae70404",
+      "id": "n_bccd499098",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "Houthis and Yemen government trade blame after strike kills 17",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "headline": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T17:11:51.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T00:01:37.000Z"
     },
     {
-      "id": "n_18cce3a3ec",
+      "id": "n_5bffd42d01",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "headline": "Tech Life",
+      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T16:41:08.000Z"
-    },
-    {
-      "id": "n_80cd6461c4",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T15:18:27.000Z"
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T22:30:00.000Z"
     },
     {
       "id": "n_2f1676b53b",
@@ -420,33 +442,44 @@
       "publishedAt": "2026-12-21T15:54:41.000Z"
     },
     {
-      "id": "n_75b354342b",
+      "id": "n_0cc9e39c8a",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T00:40:33.000Z"
+      "headline": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "publishedAt": "2026-12-22T23:14:44.000Z"
     },
     {
-      "id": "n_85b987025d",
+      "id": "n_1255573675",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T23:05:29.000Z"
+      "headline": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "publishedAt": "2026-12-22T22:30:19.000Z"
+    },
+    {
+      "id": "n_d5a217e7bc",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "publishedAt": "2026-12-22T20:54:28.000Z"
     },
     {
       "id": "n_4bb9fe875a",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities",
+      "headline": "An 8-year-old Linux kernel flaw gives attackers root access",
       "summary": "The privilege escalation flaw dates back to December 2018.",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
@@ -497,37 +530,15 @@
       "publishedAt": "2026-12-22T15:22:25.000Z"
     },
     {
-      "id": "n_d260391a04",
+      "id": "n_21babb00ff",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "publishedAt": "2026-12-22T14:12:21.000Z"
-    },
-    {
-      "id": "n_7a602a63a8",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "publishedAt": "2026-12-22T03:49:39.000Z"
-    },
-    {
-      "id": "n_314d3d23b4",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "publishedAt": "2026-12-21T22:11:56.000Z"
+      "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T22:54:35.000Z"
     },
     {
       "id": "n_17308d4c21",
@@ -605,17 +616,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "publishedAt": "2026-12-21T14:00:00.000Z"
-    },
-    {
-      "id": "n_590a5bff97",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "When we look at AI all we see is ourselves",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Eart",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "publishedAt": "2026-12-21T12:00:00.000Z"
     },
     {
       "id": "n_454545459d",
@@ -934,7 +934,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "Future of AI & Programming with Anthropic Engineering Team | Lex Fridman Podcast #507",
+      "headline": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
