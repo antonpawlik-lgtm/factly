@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-23T18:19:47.275Z",
+  "generatedAt": "2026-12-24T00:58:27.228Z",
   "items": [
+    {
+      "id": "n_53fe29d023",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+      "summary": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu tun - \"ganz gleich, wer regiert\".",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+      "publishedAt": "2026-12-23T23:01:20.000Z"
+    },
+    {
+      "id": "n_dc85ac9aa0",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+      "summary": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+      "publishedAt": "2026-12-23T22:45:50.000Z"
+    },
+    {
+      "id": "n_af609d0e23",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+      "summary": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende in Paraguay mussten ihre Häuser verlassen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+      "publishedAt": "2026-12-23T20:53:25.000Z"
+    },
+    {
+      "id": "n_273e9e3ae0",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
+      "summary": "An der Frankfurter Börse gelingt dem DAX eine kleine Weihnachtsrally. Er beendet den Handel mit dem fünften gewinnbringenden Tag in Folge. Verhaltene US-Konjunkturdaten taten dem keinen Abbruch.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+      "publishedAt": "2026-12-23T18:24:44.000Z"
+    },
     {
       "id": "n_797adbe5b2",
       "type": "news",
@@ -44,50 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
       "publishedAt": "2026-12-23T16:33:28.000Z"
-    },
-    {
-      "id": "n_5cab8cb76a",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-      "summary": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-      "publishedAt": "2026-12-23T16:29:02.000Z"
-    },
-    {
-      "id": "n_24597d9ded",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Finnische Luftwaffe schießt Flugobjekt ab",
-      "summary": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-      "publishedAt": "2026-12-23T16:13:14.000Z"
-    },
-    {
-      "id": "n_f62d989a96",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-      "summary": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew fünf. In beiden Städten fiel teils der Strom aus.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-      "publishedAt": "2026-12-23T15:06:59.000Z"
-    },
-    {
-      "id": "n_638062f215",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-      "summary": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
-      "publishedAt": "2026-12-23T14:16:50.000Z"
     },
     {
       "id": "n_1b31a7352e",
@@ -193,7 +193,7 @@
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "MRSS: 6G kann auf altem Mobilfunkmastennetz laufen",
+      "headline": "MRSS: 6G kann auf altem Mobilfunkmasten-Netz laufen",
       "summary": "Bis 2035 soll der weltweite Umsatz mit 6G-Zugangsnetzen auf fast 30 Milliarden US-Dollar steigen. Laut Dell'Oro Group bleiben die Netzbetreiber aber vorsichtig. (6G, Mobilfunk)",
       "source": "Golem.de",
       "url": "https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html",
@@ -266,6 +266,72 @@
       "publishedAt": "2026-12-23T15:17:02.000Z"
     },
     {
+      "id": "n_c585becafe",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T23:54:02.000Z"
+    },
+    {
+      "id": "n_36e1d42fb9",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T23:35:36.000Z"
+    },
+    {
+      "id": "n_7e597994c8",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T23:00:52.000Z"
+    },
+    {
+      "id": "n_6a30f94fa2",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T23:00:48.000Z"
+    },
+    {
+      "id": "n_1cd44f4be2",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "The doctor taking on India's healthcare giants to save children",
+      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T22:54:43.000Z"
+    },
+    {
+      "id": "n_af5ddbcad4",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T18:43:15.000Z"
+    },
+    {
       "id": "n_a025a66246",
       "type": "news",
       "topic": "general",
@@ -288,70 +354,15 @@
       "publishedAt": "2026-12-23T16:54:36.000Z"
     },
     {
-      "id": "n_9acd6ed262",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T16:02:19.000Z"
-    },
-    {
-      "id": "n_2751d19d40",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T15:26:37.000Z"
-    },
-    {
-      "id": "n_568ed86c03",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T14:08:12.000Z"
-    },
-    {
-      "id": "n_af5ddbcad4",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T13:37:26.000Z"
-    },
-    {
       "id": "n_a2d0dad599",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
       "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
       "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-23T12:36:17.000Z"
-    },
-    {
-      "id": "n_f832080bea",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T11:09:01.000Z"
     },
     {
       "id": "n_e0358021e0",
@@ -420,15 +431,48 @@
       "publishedAt": "2026-12-22T02:55:57.000Z"
     },
     {
-      "id": "n_1d5a3701ea",
+      "id": "n_639b489431",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T22:46:57.000Z"
+      "headline": "In Memoriam: Clint Eastwood",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "publishedAt": "2026-12-23T23:10:59.000Z"
+    },
+    {
+      "id": "n_70d1a57d32",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "publishedAt": "2026-12-23T21:00:50.000Z"
+    },
+    {
+      "id": "n_c1acc2c1cd",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "One of the most intricate planetary missions ever stung by its own complexity",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "publishedAt": "2026-12-23T19:00:10.000Z"
+    },
+    {
+      "id": "n_a22e85875d",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "publishedAt": "2026-12-23T18:30:32.000Z"
     },
     {
       "id": "n_c240837191",
@@ -473,50 +517,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "publishedAt": "2026-12-23T16:01:07.000Z"
-    },
-    {
-      "id": "n_bc6bfb93b5",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "publishedAt": "2026-12-23T15:34:47.000Z"
-    },
-    {
-      "id": "n_c4992319b6",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "publishedAt": "2026-12-23T15:30:14.000Z"
-    },
-    {
-      "id": "n_7eec5c1431",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Slate starts truck production, says deliveries will start in 2026",
-      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "publishedAt": "2026-12-23T14:41:35.000Z"
-    },
-    {
-      "id": "n_8dda392ff7",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "publishedAt": "2026-12-23T12:00:55.000Z"
     },
     {
       "id": "n_57dfb3160a",
@@ -875,7 +875,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "headline": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "summary": "",
       "source": "Two Minute Papers",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
@@ -1013,6 +1013,18 @@
       "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hqdefault.jpg",
       "publishedAt": "2026-12-16T21:15:00.000Z"
+    },
+    {
+      "id": "n_76bc947000",
+      "type": "video",
+      "topic": "video",
+      "lang": "en",
+      "headline": "OnePlus 16 Review But I Respect Your Time",
+      "summary": "",
+      "source": "Marques Brownlee",
+      "url": "https://www.youtube.com/watch?v=UuPoIBXOttw",
+      "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
+      "publishedAt": "2026-12-23T21:05:39.000Z"
     },
     {
       "id": "n_8abb6120a6",
