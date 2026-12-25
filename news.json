@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-24T22:30:14.249Z",
+  "generatedAt": "2026-12-25T03:39:56.785Z",
   "items": [
+    {
+      "id": "n_3f604e2883",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+      "summary": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+      "publishedAt": "2026-12-25T01:00:15.000Z"
+    },
+    {
+      "id": "n_880622a5f9",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+      "summary": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+      "publishedAt": "2026-12-25T00:40:22.000Z"
+    },
     {
       "id": "n_f49aa99044",
       "type": "news",
@@ -46,17 +68,6 @@
       "publishedAt": "2026-12-24T16:31:03.000Z"
     },
     {
-      "id": "n_880622a5f9",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "summary": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-      "publishedAt": "2026-12-24T16:17:52.000Z"
-    },
-    {
       "id": "n_1c9b5e1d98",
       "type": "news",
       "topic": "general",
@@ -77,17 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
       "publishedAt": "2026-12-24T14:16:26.000Z"
-    },
-    {
-      "id": "n_e976287d86",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
-      "summary": "Nach mehreren Jahren Krieg in der Region wird in Bethlehem wieder Weihnachten gefeiert. Einige Palästinenser fassen neue Zuversicht. Doch die christlichen Gemeinden in der Gegend schrumpfen. Von Bettina Meier.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
-      "publishedAt": "2026-12-24T14:01:08.000Z"
     },
     {
       "id": "n_8237da0bae",
@@ -270,11 +270,33 @@
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "headline": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T21:22:33.000Z"
+      "publishedAt": "2026-12-25T01:21:15.000Z"
+    },
+    {
+      "id": "n_7cde4d9b86",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T23:45:25.000Z"
+    },
+    {
+      "id": "n_a0741be7b3",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T22:55:49.000Z"
     },
     {
       "id": "n_ce86bfbe42",
@@ -325,33 +347,11 @@
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "headline": "Demand for cash jumps in Canada after cyber-attack warning",
       "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T19:16:27.000Z"
-    },
-    {
-      "id": "n_a0741be7b3",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T18:08:52.000Z"
-    },
-    {
-      "id": "n_d2da98797a",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T17:33:06.000Z"
     },
     {
       "id": "n_d915091996",
@@ -880,78 +880,6 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "publishedAt": "2026-12-16T12:20:44.000Z"
-    },
-    {
-      "id": "n_b488a9def3",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-      "summary": "",
-      "source": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
-      "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
-      "publishedAt": "2026-12-22T17:09:08.000Z"
-    },
-    {
-      "id": "n_6a024ac08c",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "DeepSeek’s New AI: This Is Where It Gets Insane",
-      "summary": "",
-      "source": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-      "thumbnail": "https://i.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
-      "publishedAt": "2026-12-16T10:26:22.000Z"
-    },
-    {
-      "id": "n_b9e429e4d9",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-      "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg",
-      "publishedAt": "2026-12-20T21:24:17.000Z"
-    },
-    {
-      "id": "n_77b0cd1f7b",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
-      "thumbnail": "https://i.ytimg.com/vi/69lmLakvDdE/hqdefault.jpg",
-      "publishedAt": "2026-12-01T20:53:53.000Z"
-    },
-    {
-      "id": "n_929bcf1b47",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "GTA 6 and the Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
-      "thumbnail": "https://i.ytimg.com/vi/v1X9Fqs5a14/hqdefault.jpg",
-      "publishedAt": "2026-11-19T03:15:09.000Z"
-    },
-    {
-      "id": "n_ba9a43a36e",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=2hJkprFnzhY",
-      "thumbnail": "https://i.ytimg.com/vi/2hJkprFnzhY/hqdefault.jpg",
-      "publishedAt": "2026-11-10T23:52:20.000Z"
     },
     {
       "id": "n_f7ff187811",
