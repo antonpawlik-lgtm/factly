@@ -1,16 +1,82 @@
 {
-  "generatedAt": "2026-12-25T12:44:54.773Z",
+  "generatedAt": "2026-12-25T20:17:56.247Z",
   "items": [
+    {
+      "id": "n_b6ec8eddc0",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "EU: Sorgenvoller Blick auf viele Wahlen",
+      "summary": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+      "publishedAt": "2026-12-25T19:21:23.000Z"
+    },
+    {
+      "id": "n_50a8925d41",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
+      "summary": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz Harry nicht vor. Von F. Hoppen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
+      "publishedAt": "2026-12-25T18:41:30.000Z"
+    },
+    {
+      "id": "n_947a9bff18",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+      "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+      "publishedAt": "2026-12-25T18:09:04.000Z"
+    },
+    {
+      "id": "n_7d2f9f17bb",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+      "summary": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+      "publishedAt": "2026-12-25T16:11:00.000Z"
+    },
+    {
+      "id": "n_ae7e6a9dbe",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Kirchen rufen zu mehr Mitgefühl auf",
+      "summary": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+      "publishedAt": "2026-12-25T16:02:39.000Z"
+    },
+    {
+      "id": "n_c6cee626cc",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+      "summary": "Am Weihnachtstag spendet Papst Leo XIV. den Segen \"Urbi et Orbi\". In seiner Ansprache erinnert er an das Leid von Kindern, die in Konflikten aufwachsen - und erklärt, was es aus seiner Sicht für Frieden braucht. Von Anna Giordano.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+      "publishedAt": "2026-12-25T14:57:35.000Z"
+    },
     {
       "id": "n_5a6059a078",
       "type": "news",
       "topic": "general",
       "lang": "de",
       "headline": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-      "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. NATO-Chef Rutte reagierte.",
+      "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-      "publishedAt": "2026-12-25T12:32:47.000Z"
+      "publishedAt": "2026-12-25T14:09:48.000Z"
     },
     {
       "id": "n_c21fe3be1f",
@@ -22,72 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
       "publishedAt": "2026-12-25T12:16:07.000Z"
-    },
-    {
-      "id": "n_7d2f9f17bb",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "summary": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-      "publishedAt": "2026-12-25T12:15:00.000Z"
-    },
-    {
-      "id": "n_cd2ca6d7d1",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
-      "summary": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
-      "publishedAt": "2026-12-25T11:45:40.000Z"
-    },
-    {
-      "id": "n_74ff5a1437",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
-      "summary": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
-      "publishedAt": "2026-12-25T11:30:37.000Z"
-    },
-    {
-      "id": "n_880622a5f9",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "summary": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-      "publishedAt": "2026-12-25T08:33:08.000Z"
-    },
-    {
-      "id": "n_cff14bdcf3",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-      "summary": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-      "publishedAt": "2026-12-25T08:23:47.000Z"
-    },
-    {
-      "id": "n_a381eb7b5f",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-      "summary": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-      "publishedAt": "2026-12-25T08:10:08.000Z"
     },
     {
       "id": "n_8237da0bae",
@@ -178,92 +178,147 @@
       "publishedAt": "2026-12-21T18:24:00.000Z"
     },
     {
-      "id": "n_d7448e6aa6",
+      "id": "n_80f1baeb65",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Open-Weight: Lokale KI-Modelle liegen elf Monate hinter der Cloud zurück",
-      "summary": "Offene KI-Modelle erreichen die Leistung führender Cloudsysteme offenbar rund elf Monate später, wie eine Analyse zeigt. (KI, Software)",
+      "headline": "US-Cyberstrategie: Pentagon holt Privatfirmen in den Cyberkrieg",
+      "summary": "Die neue Strategie des US-Verteidigungsministeriums setzt stärker auf offensive Cyberoperationen. Private Unternehmen sollen dabei eine größere Rolle spielen. (Cyberwar, Security)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/open-weight-lokale-ki-modelle-liegen-elf-monate-hinter-der-cloud-zurueck-2612-216723.html",
-      "publishedAt": "2026-12-25T12:24:01.000Z"
+      "url": "https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html",
+      "publishedAt": "2026-12-25T17:05:02.000Z"
     },
     {
-      "id": "n_b20b2b7c36",
+      "id": "n_301762fe0f",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "World Liberty Financial: Neue Hinweise auf verdeckte Kryptozahlungen an Trump",
-      "summary": "Auffällige zeitliche Zusammenhänge legen nahe, dass über Donald Trumps Kryptowährungen Einfluss gekauft worden sein könnte. (Donald Trump, Politik)",
+      "headline": "(g+) Milliardengeschäfte mit KI-Chips: Warum Elon Musk und Jensen Huang nicht ohne einander können",
+      "summary": "Als Nvidias Chef Jensen Huang seinen Posten verlor, sprang Elon Musk ihm zur Seite. Die New York Times hat die Gründe recherchiert. Von Grace Kay und Kalley Huang (Elon Musk, Wirtschaft)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/world-liberty-financial-neue-hinweise-auf-verdeckte-kryptozahlungen-an-trump-2612-216722.html",
-      "publishedAt": "2026-12-25T11:57:02.000Z"
+      "url": "https://www.golem.de/news/milliardengeschaefte-mit-ki-chips-warum-elon-musk-und-jensen-huang-nicht-ohne-einander-koennen-2612-216721.html",
+      "publishedAt": "2026-12-25T17:00:01.000Z"
     },
     {
-      "id": "n_9599cb0fd7",
+      "id": "n_c9e8ff3daf",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "(g+) Steam Machine im Test: Valves Steam Machine überzeugt vor allem als Linux-PC",
-      "summary": "Der Mini-PC mit SteamOS ist leise und sparsam, schafft Spiele in Full HD und WQHD, kostet aber mehr als 1.000 Euro. Ein Test von Marius Quabeck (Steam Machine, Steam)",
+      "headline": "Meta Hyperion: Für Meta-Stromleitung sollen Grundstücke enteignet werden",
+      "summary": "Für Rechenzentren sollen in den USA neue Hochspannungsleitungen gebaut werden. Das führt zu Konflikten mit Anwohnern, über deren Land sie führen. (Energie, Rechenzentrum)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html",
-      "publishedAt": "2026-12-25T09:00:02.000Z"
+      "url": "https://www.golem.de/news/meta-hyperion-fuer-meta-stromleitung-sollen-grundstuecke-enteignet-werden-2612-216730.html",
+      "publishedAt": "2026-12-25T16:35:02.000Z"
     },
     {
-      "id": "n_31c9d56c0b",
+      "id": "n_f165472d44",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Huawei bringt mechanische Blutdruckmessung ans Handgelenk",
-      "summary": "Die Huawei Watch D3 kommt mit einem Mikropumpensystem, das eine verlässliche Blutdruckmessung ermöglicht - ganz ohne klassische Oberarmmanschette. (Technik/Hardware, Huawei)",
+      "headline": "Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben",
+      "summary": "US-Behörden werfen Beschäftigten von Super Micro vor, Nvidia-Chips über Umwege nach China geschleust zu haben. (Nvidia, Server)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216620.html",
-      "publishedAt": "2026-12-25T08:00:02.000Z"
+      "url": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
+      "publishedAt": "2026-12-25T16:04:01.000Z"
     },
     {
-      "id": "n_9baf50e8c9",
+      "id": "n_88572e3161",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Megalab München: Deutschlands Beitrag zu Intel-Technologie",
-      "summary": "Aus der Halbleiterfabrik in Magdeburg ist nichts geworden. Dennoch ist Deutschland ein wichtiger Standort für Intel. Golem hat das Megalab München besucht. Ein Bericht von Johannes Hiltscher (Intel, Prozessor)",
+      "headline": "Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus",
+      "summary": "Die Administration eines Supercomputers ist nicht trivial. Jupiter musste 2026 mehrfach ungeplant abgeschaltet werden. (Supercomputer, Computer)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/megalab-muenchen-deutschlands-beitrag-zu-intel-technologie-2612-216592.html",
-      "publishedAt": "2026-12-25T06:30:02.000Z"
+      "url": "https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html",
+      "publishedAt": "2026-12-25T15:34:01.000Z"
     },
     {
-      "id": "n_e7253d68b6",
+      "id": "n_7ae4ba4405",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "(g+) Romane, Filme, Serien: Wir leben längst in der Zukunft, die sich Science-Fiction-Autoren ...",
-      "summary": "Von den Jetsons bis James Bond: Die Financial Times geht der Frage nach, welche Zukunftsvisionen längst Alltag sind. Von John Thornhill (Science-Fiction, KI)",
+      "headline": "Samsung und SK Hynix: KI-Firmen wollen Speicher für sieben Jahre bunkern",
+      "summary": "Mehrere KI-Unternehmen wollen sich offenbar für bis zu sieben Jahre Speicherchips sichern. Einige erwägen sogar Zehnjahresverträge. (Hynix, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/romane-filme-serien-wir-leben-laengst-in-der-zukunft-die-sich-science-fiction-autoren-ausmalten-2612-216703.html",
-      "publishedAt": "2026-12-24T15:00:02.000Z"
+      "url": "https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html",
+      "publishedAt": "2026-12-25T14:29:02.000Z"
     },
     {
-      "id": "n_b796dded7c",
+      "id": "n_c41892f22f",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anthropic Claude Code: Planen dauert bald länger als Programmieren",
-      "summary": "Boris Cherny von Anthropic meint, das Programmieren könnte schon bald weniger Zeit kosten als die Beantwortung der Frage, was überhaupt gebaut werden soll. (Anthropic, KI)",
+      "headline": "Exportkontrollen: China erschwert Ukraine den Kauf von Triebwerken für Drohnen",
+      "summary": "Die Ukraine braucht kleine Jettriebwerke für Drohnen. Chinas schärfere Exportregeln treffen das Land, während Russland wohl munter einkauft. (Drohne, Politik)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html",
-      "publishedAt": "2026-12-24T14:18:02.000Z"
+      "url": "https://www.golem.de/news/exportkontrollen-china-erschwert-ukraine-den-kauf-von-triebwerken-fuer-drohnen-2612-216725.html",
+      "publishedAt": "2026-12-25T13:58:01.000Z"
     },
     {
-      "id": "n_940f751828",
+      "id": "n_095b573216",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "PwC und Nvidia: Whiskey mit Jensen Huang bringt PwC-Chef Ärger ein",
-      "summary": "Ein Auftritt von PwC-USA-Chef Griggs mit Nvidia-Gründer Huang wirft Fragen zur Unabhängigkeit der Abschlussprüfung auf. (Nvidia, Wirtschaft)",
+      "headline": "Öffentlicher Nahverkehr: Verkehrsverbund Berlin-Brandenburg hält Papierticket für überholt",
+      "summary": "Der VBB will schrittweise auf digitale Tickets umstellen. Papier und Bargeld sollen weniger werden, aber nicht von heute auf morgen verschwinden. (VBB, BVG)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/pwc-und-nvidia-whiskey-mit-jensen-huang-bringt-pwc-chef-aerger-ein-2612-216720.html",
-      "publishedAt": "2026-12-24T13:43:01.000Z"
+      "url": "https://www.golem.de/news/oeffentlicher-nahverkehr-verkehrsverbund-berlin-brandenburg-haelt-papierticket-fuer-ueberholt-2612-216724.html",
+      "publishedAt": "2026-12-25T13:27:01.000Z"
+    },
+    {
+      "id": "n_387062d507",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T19:26:38.000Z"
+    },
+    {
+      "id": "n_95a6ef9380",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T17:30:13.000Z"
+    },
+    {
+      "id": "n_cb09c09c50",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T16:09:00.000Z"
+    },
+    {
+      "id": "n_151b67d0e9",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T14:55:53.000Z"
+    },
+    {
+      "id": "n_90aff02431",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T14:01:20.000Z"
     },
     {
       "id": "n_e83c159901",
@@ -271,21 +326,10 @@
       "topic": "general",
       "lang": "en",
       "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T12:09:52.000Z"
-    },
-    {
-      "id": "n_853ba80b35",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T01:21:15.000Z"
+      "publishedAt": "2026-12-25T13:03:48.000Z"
     },
     {
       "id": "n_2bbc651651",
@@ -299,59 +343,15 @@
       "publishedAt": "2026-12-25T00:22:28.000Z"
     },
     {
-      "id": "n_7cde4d9b86",
+      "id": "n_2c431359f3",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Australian mainland set for first white Christmas in 20 years",
-      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "headline": "The Nairobi roundabout home to 50 churches",
+      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T23:45:25.000Z"
-    },
-    {
-      "id": "n_a0741be7b3",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T22:55:49.000Z"
-    },
-    {
-      "id": "n_ce86bfbe42",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T20:56:02.000Z"
-    },
-    {
-      "id": "n_7051d7c7db",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T20:54:43.000Z"
-    },
-    {
-      "id": "n_47ac43ffc1",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T19:53:56.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T00:09:13.000Z"
     },
     {
       "id": "n_d915091996",
@@ -429,17 +429,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T17:21:29.000Z"
-    },
-    {
-      "id": "n_50f0747c66",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T11:56:42.000Z"
     },
     {
       "id": "n_f0b9365ea6",
@@ -910,7 +899,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
+      "headline": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
