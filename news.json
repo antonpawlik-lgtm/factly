@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T17:02:38.818Z",
+  "generatedAt": "2026-12-26T21:09:19.615Z",
   "items": [
     {
-      "id": "n_2f684504c4",
+      "id": "n_d5e27083be",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-      "summary": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+      "headline": "Erneut Proteste gegen Regierung in Israel",
+      "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-      "publishedAt": "2026-12-26T17:01:02.000Z"
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+      "publishedAt": "2026-12-26T21:00:34.000Z"
     },
     {
       "id": "n_7d2f9f17bb",
@@ -21,7 +21,40 @@
       "summary": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-      "publishedAt": "2026-12-26T16:53:00.000Z"
+      "publishedAt": "2026-12-26T19:56:00.000Z"
+    },
+    {
+      "id": "n_f1771dfe13",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+      "summary": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+      "publishedAt": "2026-12-26T19:45:20.000Z"
+    },
+    {
+      "id": "n_b22b3a7cc2",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Selenskyj warnt vor neuen russischen Angriffen",
+      "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+      "publishedAt": "2026-12-26T19:15:12.000Z"
+    },
+    {
+      "id": "n_2f684504c4",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+      "summary": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+      "publishedAt": "2026-12-26T17:01:02.000Z"
     },
     {
       "id": "n_f0d24ceac1",
@@ -46,17 +79,6 @@
       "publishedAt": "2026-12-26T16:33:47.000Z"
     },
     {
-      "id": "n_b22b3a7cc2",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Selenskyj warnt vor neuen russischen Angriffen",
-      "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-      "publishedAt": "2026-12-26T15:56:28.000Z"
-    },
-    {
       "id": "n_8316d5cff6",
       "type": "news",
       "topic": "general",
@@ -66,28 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
       "publishedAt": "2026-12-26T15:45:43.000Z"
-    },
-    {
-      "id": "n_5d4f112d1b",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
-      "summary": "In der Therme im brandenburgischen Bad Saarow in Brandenburg ist am Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Mehrere Männer sollen demnach in Bademänteln vom Tatort geflüchtet sein. Die Fahndung läuft.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
-      "publishedAt": "2026-12-26T13:34:54.000Z"
-    },
-    {
-      "id": "n_9e1ee62acb",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Islamistischer Gefährder in Berlin wieder frei",
-      "summary": "Vergangenes Wochenende hatte ein islamistischer Gefährder in Berlin gegen seine Auflagen verstoßen und einen Weihnachtsmarkt betreten. Er wurde vorsorglich festgenommen. Nun ist der Mann wieder frei. Überwacht wird er aber weiterhin.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/islamistischer-gefaehrder-berlin-100.html",
-      "publishedAt": "2026-12-26T13:26:46.000Z"
     },
     {
       "id": "n_183e6924f8",
@@ -266,6 +266,50 @@
       "publishedAt": "2026-12-26T09:00:02.000Z"
     },
     {
+      "id": "n_cc276c3a55",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T20:45:16.000Z"
+    },
+    {
+      "id": "n_48bf71ab20",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T19:03:59.000Z"
+    },
+    {
+      "id": "n_836ed3c6ec",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T18:27:47.000Z"
+    },
+    {
+      "id": "n_151b67d0e9",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T17:10:46.000Z"
+    },
+    {
       "id": "n_d8aad28a0a",
       "type": "news",
       "topic": "general",
@@ -308,50 +352,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T15:12:08.000Z"
-    },
-    {
-      "id": "n_c89fbb4aa1",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T13:05:14.000Z"
-    },
-    {
-      "id": "n_f8ff97e180",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T12:10:29.000Z"
-    },
-    {
-      "id": "n_f56981a5a2",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Al Jazeera network banned from operating in Pakistan",
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T07:05:51.000Z"
-    },
-    {
-      "id": "n_22a9bda61c",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Japan's defence minister admits failures over soldier's death",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T05:10:00.000Z"
     },
     {
       "id": "n_6541381428",
