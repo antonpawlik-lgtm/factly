@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-27T03:06:29.809Z",
+  "generatedAt": "2026-12-27T12:14:42.868Z",
   "items": [
+    {
+      "id": "n_28c58b322d",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+      "summary": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
+      "publishedAt": "2026-12-27T11:02:27.000Z"
+    },
+    {
+      "id": "n_bc7cc261e3",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+      "summary": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+      "publishedAt": "2026-12-27T10:11:58.000Z"
+    },
+    {
+      "id": "n_3fae9fa8a8",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+      "summary": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+      "publishedAt": "2026-12-27T09:38:33.000Z"
+    },
     {
       "id": "n_d5e27083be",
       "type": "news",
@@ -10,84 +43,51 @@
       "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-      "publishedAt": "2026-12-27T01:54:06.000Z"
+      "publishedAt": "2026-12-27T09:37:45.000Z"
     },
     {
-      "id": "n_b92b8df647",
+      "id": "n_8a8043deb3",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
-      "summary": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+      "headline": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+      "summary": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
-      "publishedAt": "2026-12-27T01:45:48.000Z"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+      "publishedAt": "2026-12-27T09:13:39.000Z"
     },
     {
-      "id": "n_bc7cc261e3",
+      "id": "n_428fb5bcba",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
-      "summary": "Der Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Noch wurde der Tod des hochrangingen Mitglieds der Miliz aber nicht bestätigt.",
+      "headline": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden",
+      "summary": "Endometriose verursacht bei vielen Frauen chronische Schmerzen und viele weitere Symptome. Das Saarland möchte zur Modellregion für eine bessere Versorgung werden. Was hat sich bereits geändert - und was sagen die Betroffenen? Von R. Wehrmann.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-      "publishedAt": "2026-12-26T23:53:19.000Z"
+      "url": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html",
+      "publishedAt": "2026-12-27T07:45:16.000Z"
     },
     {
-      "id": "n_7d2f9f17bb",
+      "id": "n_184ad85d83",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "summary": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
+      "headline": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+      "summary": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-      "publishedAt": "2026-12-26T19:56:00.000Z"
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+      "publishedAt": "2026-12-27T04:03:54.000Z"
     },
     {
-      "id": "n_f1771dfe13",
+      "id": "n_efa1a17d27",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
-      "summary": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
+      "headline": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+      "summary": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
-      "publishedAt": "2026-12-26T19:45:20.000Z"
-    },
-    {
-      "id": "n_b22b3a7cc2",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Selenskyj warnt vor neuen russischen Angriffen",
-      "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-      "publishedAt": "2026-12-26T19:15:12.000Z"
-    },
-    {
-      "id": "n_2f684504c4",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-      "summary": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-      "publishedAt": "2026-12-26T17:01:02.000Z"
-    },
-    {
-      "id": "n_f0d24ceac1",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
-      "summary": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
-      "publishedAt": "2026-12-26T16:43:58.000Z"
+      "url": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
+      "publishedAt": "2026-12-27T03:51:34.000Z"
     },
     {
       "id": "n_183e6924f8",
@@ -178,114 +178,147 @@
       "publishedAt": "2026-12-22T06:24:00.000Z"
     },
     {
-      "id": "n_a6f8111cf0",
+      "id": "n_43e2ed5c0a",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "(g+) Automatisierte Vernehmungsprotokolle: KI-Transkription erweist sich im britischen ...",
-      "summary": "PoliceAI-Direktor Alex Murray erklärt der Financial Times, warum seine Organisation manchen KI-Tools die Freigabe verweigert. Unsere heutige Leseempfehlung. Von Robert Wright (KI, Software)",
+      "headline": "Weltraum: Curiosity nun längste Mission auf fremdem Planeten",
+      "summary": "Mehr als 14 Jahre nach der Landung macht der Mars-Rover Curiosity noch immer neue Entdeckungen - und übertrifft jetzt die Missionsdauer eines Vorgängers. (Curiosity, Nasa)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/automatisierte-vernehmungsprotokolle-ki-transkription-erweist-sich-im-britischen-polizeialltag-als-zeitfresser-2612-216706.html",
-      "publishedAt": "2026-12-26T17:00:02.000Z"
+      "url": "https://www.golem.de/news/weltraum-curiosity-nun-laengste-mission-auf-fremdem-planeten-2612-216744.html",
+      "publishedAt": "2026-12-27T11:51:02.000Z"
     },
     {
-      "id": "n_17459a841e",
+      "id": "n_8b70190b8e",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Datenpanne: Newsletter-Versender CleverReach gehackt",
-      "summary": "Der Newsletter-Versender CleverReach ist Opfer eines Hackerangriffs geworden, wobei auch personenbezogene Daten abflossen. (Datenschutz, Spam)",
+      "headline": "Oxfam: Gebrauchte CDs und DVDs plötzlich wieder gefragt",
+      "summary": "Die britische Hilfsorganisation Oxfam verkauft deutlich mehr gebrauchte CDs und DVDs. Maxell begrüßt die Zahlen, auch wenn sie nicht direkt für mehr eigene Aufträge sorgen. (CD, Audio/Video)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html",
-      "publishedAt": "2026-12-26T16:16:01.000Z"
+      "url": "https://www.golem.de/news/oxfam-gebrauchte-cds-und-dvds-ploetzlich-wieder-gefragt-2612-216740.html",
+      "publishedAt": "2026-12-27T11:21:02.000Z"
     },
     {
-      "id": "n_2e5c19d39c",
+      "id": "n_68f93a83f9",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Kickstarter: Neue Cartridge macht den Game Boy zum Musikplayer",
-      "summary": "Eine neue Cartridge macht den Game Boy zum Musikplayer und bringt MP3, Flac sowie Albumcover auf das Handheld. (Game Boy, Spiele)",
+      "headline": "Hackintosh 2.0: Projekt bringt MacOS 27 auf Raspberry Pi 5 und Ampere-CPU",
+      "summary": "Der Hackintosh ist doch nicht tot: Mit KI bringen Entwickler Apples Betriebssystem auf den Raspberry Pi 5 sowie weitere ARM-Plattformen. (MacOS, Apple)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/kickstarter-neue-cartridge-macht-den-game-boy-zum-musikplayer-2612-216732.html",
-      "publishedAt": "2026-12-26T11:40:01.000Z"
+      "url": "https://www.golem.de/news/hackintosh-2-0-projekt-bringt-macos-27-auf-raspberry-pi-5-und-ampere-cpu-2612-216742.html",
+      "publishedAt": "2026-12-27T10:58:01.000Z"
     },
     {
-      "id": "n_39adf37d3c",
+      "id": "n_3ac2200156",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Rockstar Games: SixM könnte GTA 6 um Multiplayer-Server und Mods erweitern",
-      "summary": "Eine Markenanmeldung von Take-Two gibt Hinweise auf Rollenspielserver, Modding-Werkzeuge und einen Marktplatz für GTA 6. (GTA 6, Take-Two)",
+      "headline": "Versicherungsschutz fehlt oft: Luxusyachten im Visier von Hackern",
+      "summary": "Auch auf hoher See sind Luxusyachten nicht vor digitalen Angriffen wie Erpressung, Schadsoftware und manipulierter Navigation sicher. (Cybercrime, Malware)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/rockstar-games-sixm-koennte-gta-6-um-multiplayer-server-und-mods-erweitern-2612-216736.html",
-      "publishedAt": "2026-12-26T10:31:02.000Z"
+      "url": "https://www.golem.de/news/versicherungsschutz-fehlt-oft-luxusyachten-im-visier-von-hackern-2612-216738.html",
+      "publishedAt": "2026-12-27T10:36:02.000Z"
     },
     {
-      "id": "n_e21e66b498",
+      "id": "n_1b7f0b4645",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "BDI: Lage der Industrie spitzt sich zu, Produktion nimmt weiterhin ab",
-      "summary": "Monatlich gehen laut BDI 15.000 Industriejobs verloren. Große Chancen für neues Wachstum sieht der Verband in Physical AI. (Wirtschaft, KI)",
+      "headline": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen",
+      "summary": "VW prüft, in China entwickelte Autos nach Europa zu holen. Damit könnten in Deutschland zwei technische VW-Welten nebeneinander stehen. (VW, Elektroauto)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/bdi-lage-der-indstrie-spitzt-sich-zu-produktion-nimmt-weiterhin-ab-2612-216735.html",
-      "publishedAt": "2026-12-26T10:09:02.000Z"
+      "url": "https://www.golem.de/news/volkswagen-und-xpeng-chinesische-vws-koennten-nach-deutschland-kommen-2612-216739.html",
+      "publishedAt": "2026-12-27T10:16:02.000Z"
     },
     {
-      "id": "n_0593ff2d96",
+      "id": "n_6bbf00a512",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird",
-      "summary": "Claude Opus soll aus Sicherheitsbedenken wissenschaftliche Trainingsdaten verändert haben, ohne Nutzer zu informieren. (Anthropic, KI)",
+      "headline": "Universitäten: China setzt auf KI-Studiengänge statt auf Geisteswissenschaften",
+      "summary": "Chinas Führung will bei Technik an den USA vorbeiziehen. Um das zu ermöglichen, sollen die Absolventenzahlen technischer Studiengänge steigen. (Bildung, Roboter)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html",
-      "publishedAt": "2026-12-26T09:54:02.000Z"
+      "url": "https://www.golem.de/news/universitaeten-china-setzt-auf-ki-studiengaenge-statt-auf-geisteswissenschaften-2612-216741.html",
+      "publishedAt": "2026-12-27T09:39:02.000Z"
     },
     {
-      "id": "n_1b8fe0b227",
+      "id": "n_2ec6354a7f",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen",
-      "summary": "Ein nativer NVMe-Treiber beschleunigt zufällige Lesezugriffe unter Windows Server um bis zu 65 Prozent - und ist auch für Windows 11 geplant. (Windows 11, Microsoft)",
+      "headline": "(g+) Digitale Souveränität: Libreoffice überall, Linux fast nirgends",
+      "summary": "183 Fachverfahren brauchen noch Microsoft Office. Warum Schleswig-Holsteins Abschied von Microsoft so schwierig ist und was IT-Verantwortliche aus diesem Umstieg lernen können. Eine Analyse von Steffen Zahn (Souveränität, Microsoft)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html",
-      "publishedAt": "2026-12-26T09:39:02.000Z"
+      "url": "https://www.golem.de/news/digitale-souveraenitaet-libreoffice-ueberall-linux-fast-nirgends-2612-216696.html",
+      "publishedAt": "2026-12-27T09:00:02.000Z"
     },
     {
-      "id": "n_9910b0fa44",
+      "id": "n_812628fefa",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "(g+) WebGPU und Datenschutz: Wie die Grafikkarte zum Fingerabdruck wird",
-      "summary": "GPU-Fingerprinting stellt bisherige Schutzmechanismen infrage. Wir zeigen, was Sicherheitsexperten darüber wissen sollten und testen Chrome und Brave. Eine Analyse von Oliver Jessner (Datenschutz, Grafikkarten)",
+      "headline": "Standortstreit in Bayern: Wie sich ein Dorf gegen ein KI-Rechenzentrum wehrte",
+      "summary": "Das 300-Megawatt-Projekt in Wenzenbach scheitert vorerst am Netzanschluss. Auch andernorts in Deutschland wächst der Widerstand. Ein Bericht von Markus Feilner (Rechenzentrum, Web Service)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html",
-      "publishedAt": "2026-12-26T09:00:02.000Z"
+      "url": "https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html",
+      "publishedAt": "2026-12-27T06:30:02.000Z"
+    },
+    {
+      "id": "n_836ed3c6ec",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Beirut flights to resume after street protests stopped air travel",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T09:18:03.000Z"
     },
     {
       "id": "n_f163061b81",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:40:13.000Z"
+      "publishedAt": "2026-12-27T09:13:58.000Z"
+    },
+    {
+      "id": "n_e3bdc3359e",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T08:33:11.000Z"
+    },
+    {
+      "id": "n_77a411f002",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T07:26:19.000Z"
     },
     {
       "id": "n_9f92ca6717",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "headline": "Hezbollah's top military commander killed in Israeli air strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:38:41.000Z"
+      "publishedAt": "2026-12-27T06:48:17.000Z"
     },
     {
       "id": "n_5c6b9a518d",
@@ -319,39 +352,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T23:05:52.000Z"
-    },
-    {
-      "id": "n_836ed3c6ec",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:03:13.000Z"
-    },
-    {
-      "id": "n_cc276c3a55",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T20:45:16.000Z"
-    },
-    {
-      "id": "n_98abf65f28",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Watch: Landslide captured on CCTV in Indonesia",
-      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T20:33:37.000Z"
     },
     {
       "id": "n_6541381428",
@@ -706,6 +706,28 @@
       "publishedAt": "2026-12-16T13:30:00.000Z"
     },
     {
+      "id": "n_aa71f5ce93",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "publishedAt": "2026-12-27T11:00:00.000Z"
+    },
+    {
+      "id": "n_a099ac1c82",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "publishedAt": "2026-12-27T10:30:00.000Z"
+    },
+    {
       "id": "n_c2ac9fa1e6",
       "type": "news",
       "topic": "ai",
@@ -770,28 +792,6 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
       "publishedAt": "2026-12-23T07:00:00.000Z"
-    },
-    {
-      "id": "n_670cdb9d59",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "publishedAt": "2026-12-22T18:00:43.000Z"
-    },
-    {
-      "id": "n_1276c88183",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "publishedAt": "2026-12-22T11:00:00.000Z"
     },
     {
       "id": "n_a1a890e0b6",
@@ -886,7 +886,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "headline": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
@@ -976,6 +976,42 @@
       "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hqdefault.jpg",
       "publishedAt": "2026-12-16T21:15:00.000Z"
+    },
+    {
+      "id": "n_76bc947000",
+      "type": "video",
+      "topic": "video",
+      "lang": "en",
+      "headline": "OnePlus 16 Review But I Respect Your Time",
+      "summary": "",
+      "source": "Marques Brownlee",
+      "url": "https://www.youtube.com/watch?v=UuPoIBXOttw",
+      "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
+      "publishedAt": "2026-12-23T21:05:39.000Z"
+    },
+    {
+      "id": "n_8abb6120a6",
+      "type": "video",
+      "topic": "video",
+      "lang": "en",
+      "headline": "I'm Sorry for Starting This",
+      "summary": "",
+      "source": "Marques Brownlee",
+      "url": "https://www.youtube.com/watch?v=565uU9YEP18",
+      "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
+      "publishedAt": "2026-12-19T02:11:29.000Z"
+    },
+    {
+      "id": "n_3c84318eea",
+      "type": "video",
+      "topic": "video",
+      "lang": "en",
+      "headline": "Smartphone Awards 2026!",
+      "summary": "",
+      "source": "Marques Brownlee",
+      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+      "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
+      "publishedAt": "2026-12-16T22:47:30.000Z"
     }
   ]
 }
