@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:09:19.615Z",
+  "generatedAt": "2026-12-27T03:06:29.809Z",
   "items": [
     {
       "id": "n_d5e27083be",
@@ -7,10 +7,32 @@
       "topic": "general",
       "lang": "de",
       "headline": "Erneut Proteste gegen Regierung in Israel",
-      "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+      "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-      "publishedAt": "2026-12-26T21:00:34.000Z"
+      "publishedAt": "2026-12-27T01:54:06.000Z"
+    },
+    {
+      "id": "n_b92b8df647",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+      "summary": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+      "publishedAt": "2026-12-27T01:45:48.000Z"
+    },
+    {
+      "id": "n_bc7cc261e3",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+      "summary": "Der Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Noch wurde der Tod des hochrangingen Mitglieds der Miliz aber nicht bestätigt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+      "publishedAt": "2026-12-26T23:53:19.000Z"
     },
     {
       "id": "n_7d2f9f17bb",
@@ -66,28 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
       "publishedAt": "2026-12-26T16:43:58.000Z"
-    },
-    {
-      "id": "n_3525b159fe",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Diese Änderungen kommen 2027 auf Versicherte zu",
-      "summary": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
-      "publishedAt": "2026-12-26T16:33:47.000Z"
-    },
-    {
-      "id": "n_8316d5cff6",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-      "summary": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-      "publishedAt": "2026-12-26T15:45:43.000Z"
     },
     {
       "id": "n_183e6924f8",
@@ -266,6 +266,72 @@
       "publishedAt": "2026-12-26T09:00:02.000Z"
     },
     {
+      "id": "n_f163061b81",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T00:40:13.000Z"
+    },
+    {
+      "id": "n_9f92ca6717",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T00:38:41.000Z"
+    },
+    {
+      "id": "n_5c6b9a518d",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T00:03:03.000Z"
+    },
+    {
+      "id": "n_c4999bcc7b",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T23:06:43.000Z"
+    },
+    {
+      "id": "n_fed2cf5257",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Korean food is having a global moment - but is struggling at home",
+      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T23:05:52.000Z"
+    },
+    {
+      "id": "n_836ed3c6ec",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T23:03:13.000Z"
+    },
+    {
       "id": "n_cc276c3a55",
       "type": "news",
       "topic": "general",
@@ -277,81 +343,15 @@
       "publishedAt": "2026-12-26T20:45:16.000Z"
     },
     {
-      "id": "n_48bf71ab20",
+      "id": "n_98abf65f28",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "headline": "Watch: Landslide captured on CCTV in Indonesia",
+      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T19:03:59.000Z"
-    },
-    {
-      "id": "n_836ed3c6ec",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T18:27:47.000Z"
-    },
-    {
-      "id": "n_151b67d0e9",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T17:10:46.000Z"
-    },
-    {
-      "id": "n_d8aad28a0a",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:48:08.000Z"
-    },
-    {
-      "id": "n_c01ece5839",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:14:23.000Z"
-    },
-    {
-      "id": "n_4d4bb7c82c",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T15:19:58.000Z"
-    },
-    {
-      "id": "n_95a6ef9380",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "US storm continues to disrupt holiday travel",
-      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T15:12:08.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T20:33:37.000Z"
     },
     {
       "id": "n_6541381428",
@@ -976,42 +976,6 @@
       "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hqdefault.jpg",
       "publishedAt": "2026-12-16T21:15:00.000Z"
-    },
-    {
-      "id": "n_76bc947000",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "OnePlus 16 Review But I Respect Your Time",
-      "summary": "",
-      "source": "Marques Brownlee",
-      "url": "https://www.youtube.com/watch?v=UuPoIBXOttw",
-      "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
-      "publishedAt": "2026-12-23T21:05:39.000Z"
-    },
-    {
-      "id": "n_8abb6120a6",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "I'm Sorry for Starting This",
-      "summary": "",
-      "source": "Marques Brownlee",
-      "url": "https://www.youtube.com/watch?v=565uU9YEP18",
-      "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
-      "publishedAt": "2026-12-19T02:11:29.000Z"
-    },
-    {
-      "id": "n_3c84318eea",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Smartphone Awards 2026!",
-      "summary": "",
-      "source": "Marques Brownlee",
-      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
-      "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
-      "publishedAt": "2026-12-16T22:47:30.000Z"
     }
   ]
 }
