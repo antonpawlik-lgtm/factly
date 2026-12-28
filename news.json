@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-27T19:16:05.114Z",
+  "generatedAt": "2026-12-28T00:22:09.673Z",
   "items": [
+    {
+      "id": "n_33a5bb924b",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+      "publishedAt": "2026-12-27T23:36:34.000Z"
+    },
+    {
+      "id": "n_d2d5fb7af7",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+      "summary": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+      "publishedAt": "2026-12-27T20:12:12.000Z"
+    },
+    {
+      "id": "n_bf2a2e3a22",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Erneut Tote bei russischen Angriffen in der Ukraine",
+      "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+      "publishedAt": "2026-12-27T19:19:57.000Z"
+    },
     {
       "id": "n_619e0b98e9",
       "type": "news",
@@ -55,39 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
       "publishedAt": "2026-12-27T16:10:27.000Z"
-    },
-    {
-      "id": "n_b93d75a3ea",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\"",
-      "summary": "Der \"Eiserne Felix\" war einer der gefürchtetsten Männer der frühen Sowjetunion. Dserschinskis Geheimpolizei verfolgte, folterte und ermordete. Jetzt soll seine 1991 gestürzte Statue wieder an ihren alten Platz in Moskau zurückkehren. Von S. Laack.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html",
-      "publishedAt": "2026-12-27T15:52:15.000Z"
-    },
-    {
-      "id": "n_bf2a2e3a22",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
-      "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens vier Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-      "publishedAt": "2026-12-27T15:19:49.000Z"
-    },
-    {
-      "id": "n_2d40fff6e5",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Noch schnell tanken vor dem Jahreswechsel?",
-      "summary": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
-      "publishedAt": "2026-12-27T14:45:22.000Z"
     },
     {
       "id": "n_ce282731d7",
@@ -266,6 +266,39 @@
       "publishedAt": "2026-12-27T11:51:02.000Z"
     },
     {
+      "id": "n_f904532cbb",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T22:37:54.000Z"
+    },
+    {
+      "id": "n_77a411f002",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T21:55:31.000Z"
+    },
+    {
+      "id": "n_1829b34c45",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T21:08:48.000Z"
+    },
+    {
       "id": "n_823179e7a7",
       "type": "news",
       "topic": "general",
@@ -275,17 +308,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T19:07:14.000Z"
-    },
-    {
-      "id": "n_f904532cbb",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T18:18:37.000Z"
     },
     {
       "id": "n_9f92ca6717",
@@ -321,17 +343,6 @@
       "publishedAt": "2026-12-27T16:09:39.000Z"
     },
     {
-      "id": "n_77a411f002",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T15:37:15.000Z"
-    },
-    {
       "id": "n_592a876d21",
       "type": "news",
       "topic": "general",
@@ -343,15 +354,15 @@
       "publishedAt": "2026-12-27T13:34:38.000Z"
     },
     {
-      "id": "n_109ee98725",
+      "id": "n_f8f1d025eb",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "headline": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T12:01:12.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T00:20:31.000Z"
     },
     {
       "id": "n_6541381428",
@@ -429,17 +440,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-23T00:01:37.000Z"
-    },
-    {
-      "id": "n_5bffd42d01",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Tech Life",
-      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T22:30:00.000Z"
     },
     {
       "id": "n_f0b9365ea6",
@@ -886,7 +886,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "headline": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
