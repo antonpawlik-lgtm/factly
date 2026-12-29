@@ -1,93 +1,104 @@
 {
-  "generatedAt": "2026-12-29T14:06:07.088Z",
+  "generatedAt": "2026-12-29T21:38:25.974Z",
   "items": [
+    {
+      "id": "n_d87922309a",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+      "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+      "publishedAt": "2026-12-29T20:35:10.000Z"
+    },
+    {
+      "id": "n_4fe45aa32a",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+      "summary": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+      "publishedAt": "2026-12-29T20:24:21.000Z"
+    },
     {
       "id": "n_8d6fadbae2",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
-      "summary": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
+      "headline": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+      "summary": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "publishedAt": "2026-12-29T13:51:16.000Z"
+      "publishedAt": "2026-12-29T20:23:20.000Z"
     },
     {
       "id": "n_ef9c508457",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Liveblog: Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
-      "summary": "Nach der Explosion in Leverkusen gehen die Rettungskräfte inzwischen noch von sechs Vermissten aus. Die Suche nach ihnen dauert an. Die zwei Toten sind identifiziert. Alle Informationen im Liveblog.",
+      "headline": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
+      "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. Vier Tote wurden bislang geborgen.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "publishedAt": "2026-12-29T13:40:00.000Z"
+      "publishedAt": "2026-12-29T19:58:00.000Z"
     },
     {
-      "id": "n_0d107a9cd5",
+      "id": "n_cabdd8e3b6",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Auch London distanziert sich von US-Angriffen auf Kuba",
-      "summary": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+      "headline": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
+      "summary": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-      "publishedAt": "2026-12-29T13:28:55.000Z"
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+      "publishedAt": "2026-12-29T18:25:24.000Z"
     },
     {
-      "id": "n_552b45afad",
+      "id": "n_88ae6a77c0",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
-      "summary": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
+      "headline": "Unbekannte stehlen Gedenktafel für zerstörte Synagoge in Cottbus",
+      "summary": "Eine Gedenktafel erinnerte in Cottbus an die jüdische Synagoge, die während der Novemberpogrome der Nationalsozialisten 1938 zerstört worden war. Über die Weihnachfsfeiertage wurde sie gestohlen. Der Staatsschutz ermittelt.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-      "publishedAt": "2026-12-29T12:22:59.000Z"
+      "url": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
+      "publishedAt": "2026-12-29T18:18:50.000Z"
     },
     {
-      "id": "n_3048c0c702",
+      "id": "n_f10d30583e",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-      "summary": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
+      "headline": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
+      "summary": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der Notenbank Fed.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-      "publishedAt": "2026-12-29T12:03:54.000Z"
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+      "publishedAt": "2026-12-29T17:43:26.000Z"
     },
     {
-      "id": "n_8a61a8ed7a",
+      "id": "n_951b671905",
       "type": "news",
       "topic": "general",
       "lang": "de",
-      "headline": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-      "summary": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+      "headline": "Wie Weidel und Höcke sich annäherten",
+      "summary": "Einst wollte Alice Weidel den thüringischen Landeschef Björn Höcke aus der AfD werfen. Inzwischen sucht sie demonstrativ seine Nähe. Wie kam es dazu, dass aus den ehemaligen Gegnern Verbündete wurden? Von Kilian Pfeffer und Julie Kurz.",
       "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
-      "publishedAt": "2026-12-29T11:59:20.000Z"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
+      "publishedAt": "2026-12-29T16:04:43.000Z"
     },
     {
-      "id": "n_ec923683f0",
+      "id": "n_6fb20263dc",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
-      "summary": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
-      "publishedAt": "2026-12-29T11:47:28.000Z"
-    },
-    {
-      "id": "n_5b38b0135d",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?",
-      "summary": "Gewalt gegen Frauen nimmt weiter zu. Während die Zahlen der Betroffenen steigen, kämpfen Beratungsstellen und Frauenhäuser um verlässliche Unterstützung - und Betroffene um Sicherheit. Doch es gibt auch Grund zur Hoffnung. Von Kim Lucia Ruoff.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html",
-      "publishedAt": "2026-12-29T11:42:00.000Z"
+      "headline": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+      "summary": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-29T17:04:00.000Z"
     },
     {
       "id": "n_15d124cb28",
@@ -167,136 +178,114 @@
       "publishedAt": "2026-12-24T14:19:00.000Z"
     },
     {
-      "id": "n_1b31a7352e",
+      "id": "n_27d455a09a",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
-      "summary": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-24T11:01:00.000Z"
-    },
-    {
-      "id": "n_8b61642990",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Satya Nadella: Microsoft-Chef zweifelt am KI-Nutzen im Alltag",
-      "summary": "Microsoft-Chef Nadella fordert praktisches Nutzen statt Benchmarks und zieht Vergleiche mit der Renaissance. Ob das Microsofts KI-Kurs beeinflussen wird, ist unklar. (Satya Nadella, Microsoft)",
+      "headline": "Anzeige: Ein lokales KI-Labor für IT und Cybersecurity einrichten",
+      "summary": "Ein lokales KI-Labor braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. (Golem Karrierewelt, Server-Applikationen)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/satya-nadella-microsoft-chef-zweifelt-am-ki-nutzen-fuer-den-alltag-2612-216813.html",
-      "publishedAt": "2026-12-29T13:51:02.000Z"
+      "url": "https://www.golem.de/news/anzeige-ein-lokales-ki-labor-fuer-it-und-cybersecurity-einrichten-2612-216803.html",
+      "publishedAt": "2026-12-29T17:45:01.000Z"
     },
     {
-      "id": "n_6219d998b4",
+      "id": "n_c45e0d7dcd",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Leichte Kompakt-Powerbank mit 10.000 mAh und 45 Watt zum Amazon-Tiefstpreis",
-      "summary": "So klein wie ein Hörstöpsel-Etui und trotzdem 10.000 mAh Kapazität. Das leistet die beliebte Inui P50 Ultra Mini Powerbank zum Amazon-Bestpreis. (Technik/Hardware, Amazon)",
+      "headline": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht",
+      "summary": "Der VW-Hacker Felix Domke hat nach einem Akkuproblem die Software seines Teslas analysiert. Gab es angebliche Selbstheilung wirklich? Ein Bericht von Friedhelm Greis (Tesla, Elektroauto)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-leichte-kompakt-powerbank-mit-10-000-mah-und-45-watt-zum-amazon-tiefstpreis-2612-216812.html",
-      "publishedAt": "2026-12-29T13:31:02.000Z"
+      "url": "https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html",
+      "publishedAt": "2026-12-29T17:22:01.000Z"
     },
     {
-      "id": "n_ae7b115672",
+      "id": "n_70dd290256",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Systeme abgeschaltet: Cybersicherheitsvorfall bei Wissenschaftsverlag Springer Nature",
-      "summary": "Auch die Website des Wissenschaftsmagazins Nature ist betroffen. Die Untersuchung des Vorfalls läuft noch. (Wissenschaft, Cyberwar)",
+      "headline": "(g+) Security: Wie KI das Kräfteverhältnis zwischen Banken und Hackern verändert",
+      "summary": "Die Financial Times hat mit Bankmanagern und Sicherheitsexperten über Systemausfälle und überlastete IT-Teams gesprochen. Unsere Leseempfehlung. Von Tabby Kinder (Security, Bitcoin)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/systeme-abgeschaltet-cybersicherheitsvorfall-bei-wissenschaftsverlag-springer-nature-2612-216811.html",
-      "publishedAt": "2026-12-29T13:05:02.000Z"
+      "url": "https://www.golem.de/news/security-wie-ki-das-kraefteverhaeltnis-zwischen-banken-und-hackern-veraendert-2612-216810.html",
+      "publishedAt": "2026-12-29T17:00:01.000Z"
     },
     {
-      "id": "n_99e67396bd",
+      "id": "n_fe92a680e7",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "(g+) Softwareentwicklung: Diese neuen Pflichtskills müssen Devs haben, wenn KI den Code schreibt",
-      "summary": "Von besseren Prompts bis zum Code-Review: Mit konkreten Beispielen zeigen wir, was Entwickler im Alltag trainieren können. Ein Ratgebertext von Klaus Manhart (Stirbt das Coding?, KI)",
+      "headline": "Emissionen: Ölindustrie verdient an US-Regeln zum CO2-Preis",
+      "summary": "Ölfirmen haben die Nutzung von Kohlenstoffdioxid für sich entdeckt, weil sie dank der Trump-Regierung großzügig dafür bezahlt werden. (Klimakrise, Rechenzentrum)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/softwareentwicklung-diese-neuen-pflichtskills-muessen-devs-haben-wenn-ki-den-code-schreibt-2612-216799.html",
-      "publishedAt": "2026-12-29T12:30:02.000Z"
+      "url": "https://www.golem.de/news/emissionen-oelindustrie-verdient-an-us-regeln-zum-co2-preis-2612-216818.html",
+      "publishedAt": "2026-12-29T15:24:02.000Z"
     },
     {
-      "id": "n_0f90d6cbef",
+      "id": "n_7fbdecd157",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Datensicherheit: Wie der Bund aus normalen iPhones sichere Diensthandys macht",
-      "summary": "Bis zu 300.000 Apple-Geräte für Verschlusssachen sieht ein Rahmenvertrag des Bundes vor. Die Sicherheitsprofile sind öffentlich. (40C3, Smartphone)",
+      "headline": "Gamedev: KI könnte Singleplayer-Spiele unter Druck setzen",
+      "summary": "Wenn jeder mit KI eigene Spiele entwickeln kann, gewinnen Marken und Communitys an Bedeutung - meint ein Mitarbeiter von Google Deepmind. (Spiele-Entwicklung, Google)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/datensicherheit-wie-der-bund-aus-normalen-iphones-sichere-diensthandys-macht-2612-216804.html",
-      "publishedAt": "2026-12-29T12:02:02.000Z"
+      "url": "https://www.golem.de/news/gamedev-ki-koennte-singleplayer-spiele-unter-druck-setzen-2612-216815.html",
+      "publishedAt": "2026-12-29T15:09:02.000Z"
     },
     {
-      "id": "n_4ce1f0d9b6",
+      "id": "n_44f8c16723",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Aktion: Congstar erhöht beim Prepaid-Jahrespaket das Datenvolumen",
-      "summary": "Die Telekom-Tochter startet zum Jahresende mit einer Aktion. Das Jahrespaket bietet 365 statt 240 GByte bei gleicher Grundgebühr. (Congstar, Telekom)",
+      "headline": "Bitcoin: China erwägt Verbot für Herstellung von Krypto-Mining-Hardware",
+      "summary": "Laut einem Gesetzesentwurf könnten Herstellung, Verkauf und Lagerung von Bitcoin-Mining-Geräten in China verboten werden. (Kryptomining, Politik)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/aktion-congstar-erhoeht-beim-prepaid-jahrespaket-das-datenvolumen-2612-216802.html",
-      "publishedAt": "2026-12-29T11:41:01.000Z"
+      "url": "https://www.golem.de/news/bitcoin-china-erwaegt-verbot-fuer-herstellung-von-krypto-mining-hardware-2612-216816.html",
+      "publishedAt": "2026-12-29T14:47:02.000Z"
     },
     {
-      "id": "n_9d2fcd7d96",
+      "id": "n_d518ea7d5a",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Kompromittierte Anmeldedaten: Citrix meldet Cyberangriff auf Citrix Endpoint Management",
-      "summary": "Den unbekannten Angreifern fallen Anmeldedaten und Zertifikate, auch von Citrix-Kunden, in die Hände. Einfallstor ist eine bekannte Sicherheitslücke. (Security, Server)",
+      "headline": "Saint-Jérôme: KI-Ampeln verursachen Stauchaos in kanadischer Kleinstadt",
+      "summary": "In Saint-Jérôme ist es kurz vor Weihnachten zu einem Verkehrschaos gekommen. Die KI-Ampeln sind mittlerweile nachjustiert worden. (KI, Verkehr)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/kompromittierte-anmeldedaten-citrix-meldet-cyberangriff-auf-citrix-endpoint-management-2612-216801.html",
-      "publishedAt": "2026-12-29T11:18:01.000Z"
+      "url": "https://www.golem.de/news/saint-jerome-ki-ampeln-verursachen-stauchaos-in-kanadischer-kleinstadt-2612-216817.html",
+      "publishedAt": "2026-12-29T14:33:02.000Z"
     },
     {
-      "id": "n_b78c3eeec5",
+      "id": "n_e2e257662b",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "VW ID.Up: Volkswagen bestätigt Namen des Einstiegsstromers",
-      "summary": "Der ID.Up soll 2027 auf den Markt kommen. Bislang nennt VW nur den Namen, weitere Details folgen in Kürze. (Volkswagen ID., Elektroauto)",
+      "headline": "Android Head Units: Die Geheimcodes für vollen Zugriff auf das Autonavi",
+      "summary": "Ältere Autos lassen sich mit Android-Geräten für Infotainment nachrüsten. Mit einigen Tricks geben sie zusätzliche Funktionen und gefakte Hardware-Angaben frei. Ein Bericht von Friedhelm Greis (Android, Malware)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/vw-id-up-volkswagen-bestaetigt-namen-des-einstiegsstromers-2612-216797.html",
-      "publishedAt": "2026-12-29T11:00:02.000Z"
+      "url": "https://www.golem.de/news/android-head-units-geheimcodes-fuer-vollen-zugriff-auf-das-autonavi-2612-216814.html",
+      "publishedAt": "2026-12-29T14:13:02.000Z"
     },
     {
-      "id": "n_8904df593f",
+      "id": "n_457cd696cb",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T13:52:30.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T21:34:32.000Z"
     },
     {
-      "id": "n_2ed07183df",
+      "id": "n_7928b30093",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T11:22:35.000Z"
-    },
-    {
-      "id": "n_bcbb1d68a0",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T11:19:52.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T20:40:58.000Z"
     },
     {
       "id": "n_4a29f4e016",
@@ -307,51 +296,73 @@
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T05:18:53.000Z"
+      "publishedAt": "2026-12-29T19:26:38.000Z"
     },
     {
-      "id": "n_7817a30430",
+      "id": "n_4bd7ddb820",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "headline": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T02:49:28.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T18:33:55.000Z"
     },
     {
-      "id": "n_c4793b052b",
+      "id": "n_7d0ec30e46",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T01:41:10.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T17:54:00.000Z"
     },
     {
-      "id": "n_82f150fbbb",
+      "id": "n_2f7cddca67",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "headline": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T01:01:47.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T17:48:33.000Z"
     },
     {
-      "id": "n_72884ff634",
+      "id": "n_2a081269ba",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "How Canada is turning its cultural hits into a soft power play",
-      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T00:08:40.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T16:44:33.000Z"
+    },
+    {
+      "id": "n_fbc6b139c5",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "How the rivalry between the US and Cuba began",
+      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T15:02:48.000Z"
+    },
+    {
+      "id": "n_9f48ad608f",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Tech Life",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T20:30:00.000Z"
     },
     {
       "id": "n_7b5397fcf8",
@@ -431,15 +442,26 @@
       "publishedAt": "2026-12-24T12:52:12.000Z"
     },
     {
-      "id": "n_a2d0dad599",
+      "id": "n_1fd12c35b2",
       "type": "news",
       "topic": "tech",
       "lang": "en",
-      "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T12:36:17.000Z"
+      "headline": "Politics overrules personal experience: partisanship and antidepressants",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "publishedAt": "2026-12-29T20:41:40.000Z"
+    },
+    {
+      "id": "n_23cc178214",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "publishedAt": "2026-12-29T18:10:01.000Z"
     },
     {
       "id": "n_5d6ba2c1d2",
@@ -508,34 +530,12 @@
       "publishedAt": "2026-12-28T15:13:05.000Z"
     },
     {
-      "id": "n_cc5cae8d48",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "publishedAt": "2026-12-28T14:00:34.000Z"
-    },
-    {
-      "id": "n_535832d711",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "2026 was the year that AI changed security forever",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "publishedAt": "2026-12-28T13:00:38.000Z"
-    },
-    {
       "id": "n_91e4d69ff7",
       "type": "news",
       "topic": "ai",
       "lang": "en",
       "headline": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to PlayStation owners (including Verge editor Tom War",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warr",
       "source": "The Verge",
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "publishedAt": "2026-12-29T13:57:14.000Z"
