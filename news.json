@@ -1,6 +1,72 @@
 {
-  "generatedAt": "2026-12-29T21:38:25.974Z",
+  "generatedAt": "2026-12-30T03:56:02.329Z",
   "items": [
+    {
+      "id": "n_182058976b",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "summary": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+      "publishedAt": "2026-12-30T03:47:47.000Z"
+    },
+    {
+      "id": "n_ef9c508457",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Liveblog: ++ Sechstes Todesopfer geborgen ++",
+      "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. Sechs Tote wurden bislang geborgen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "publishedAt": "2026-12-30T03:45:02.000Z"
+    },
+    {
+      "id": "n_a5188fdef1",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+      "summary": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+      "publishedAt": "2026-12-30T02:49:12.000Z"
+    },
+    {
+      "id": "n_8d6fadbae2",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+      "summary": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "publishedAt": "2026-12-30T01:23:57.000Z"
+    },
+    {
+      "id": "n_70aecb69ac",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
+      "summary": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Politik für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+      "publishedAt": "2026-12-30T00:39:41.000Z"
+    },
+    {
+      "id": "n_3a5a9d0097",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+      "summary": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+      "publishedAt": "2026-12-29T23:05:20.000Z"
+    },
     {
       "id": "n_d87922309a",
       "type": "news",
@@ -22,72 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
       "publishedAt": "2026-12-29T20:24:21.000Z"
-    },
-    {
-      "id": "n_8d6fadbae2",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-      "summary": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "publishedAt": "2026-12-29T20:23:20.000Z"
-    },
-    {
-      "id": "n_ef9c508457",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
-      "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. Vier Tote wurden bislang geborgen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "publishedAt": "2026-12-29T19:58:00.000Z"
-    },
-    {
-      "id": "n_cabdd8e3b6",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
-      "summary": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
-      "publishedAt": "2026-12-29T18:25:24.000Z"
-    },
-    {
-      "id": "n_88ae6a77c0",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Unbekannte stehlen Gedenktafel für zerstörte Synagoge in Cottbus",
-      "summary": "Eine Gedenktafel erinnerte in Cottbus an die jüdische Synagoge, die während der Novemberpogrome der Nationalsozialisten 1938 zerstört worden war. Über die Weihnachfsfeiertage wurde sie gestohlen. Der Staatsschutz ermittelt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
-      "publishedAt": "2026-12-29T18:18:50.000Z"
-    },
-    {
-      "id": "n_f10d30583e",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
-      "summary": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der Notenbank Fed.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-      "publishedAt": "2026-12-29T17:43:26.000Z"
-    },
-    {
-      "id": "n_951b671905",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Wie Weidel und Höcke sich annäherten",
-      "summary": "Einst wollte Alice Weidel den thüringischen Landeschef Björn Höcke aus der AfD werfen. Inzwischen sucht sie demonstrativ seine Nähe. Wie kam es dazu, dass aus den ehemaligen Gegnern Verbündete wurden? Von Kilian Pfeffer und Julie Kurz.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
-      "publishedAt": "2026-12-29T16:04:43.000Z"
     },
     {
       "id": "n_6fb20263dc",
@@ -266,48 +266,37 @@
       "publishedAt": "2026-12-29T14:13:02.000Z"
     },
     {
-      "id": "n_457cd696cb",
+      "id": "n_7b91e58084",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T21:34:32.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T03:43:45.000Z"
     },
     {
-      "id": "n_7928b30093",
+      "id": "n_a8c3ce9e13",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "headline": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T20:40:58.000Z"
-    },
-    {
-      "id": "n_4a29f4e016",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T19:26:38.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T03:31:51.000Z"
     },
     {
       "id": "n_4bd7ddb820",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "headline": "Four dead after storms in US northeast as West Coast braces for severe weather",
       "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T18:33:55.000Z"
+      "publishedAt": "2026-12-30T02:28:36.000Z"
     },
     {
       "id": "n_7d0ec30e46",
@@ -318,50 +307,61 @@
       "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T17:54:00.000Z"
+      "publishedAt": "2026-12-30T02:07:07.000Z"
     },
     {
-      "id": "n_2f7cddca67",
+      "id": "n_f96bf6afa4",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Hawaii volcano breaks record with 59th eruption since 2024",
-      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "headline": "Cuba backlash puts distance between US and European allies",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T17:48:33.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:33:11.000Z"
     },
     {
-      "id": "n_2a081269ba",
+      "id": "n_7928b30093",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T16:44:33.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:21:28.000Z"
     },
     {
-      "id": "n_fbc6b139c5",
+      "id": "n_53c412c644",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "How the rivalry between the US and Cuba began",
-      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "headline": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T15:02:48.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:03:49.000Z"
     },
     {
-      "id": "n_9f48ad608f",
+      "id": "n_e26d74fc19",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T00:47:02.000Z"
+    },
+    {
+      "id": "n_df35be5a59",
       "type": "news",
       "topic": "tech",
       "lang": "en",
       "headline": "Tech Life",
       "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T20:30:00.000Z"
     },
     {
@@ -429,17 +429,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T16:40:54.000Z"
-    },
-    {
-      "id": "n_c585becafe",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T12:52:12.000Z"
     },
     {
       "id": "n_1fd12c35b2",
@@ -530,6 +519,17 @@
       "publishedAt": "2026-12-28T15:13:05.000Z"
     },
     {
+      "id": "n_f8c877cc7f",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his compan",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "publishedAt": "2026-12-29T22:44:41.000Z"
+    },
+    {
       "id": "n_91e4d69ff7",
       "type": "news",
       "topic": "ai",
@@ -605,17 +605,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "publishedAt": "2026-12-28T12:30:00.000Z"
-    },
-    {
-      "id": "n_24aa254149",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "publishedAt": "2026-12-28T12:00:00.000Z"
     },
     {
       "id": "n_28332c2619",
@@ -880,138 +869,6 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "publishedAt": "2026-12-16T12:20:44.000Z"
-    },
-    {
-      "id": "n_b9e429e4d9",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-      "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg",
-      "publishedAt": "2026-12-20T21:24:17.000Z"
-    },
-    {
-      "id": "n_77b0cd1f7b",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
-      "thumbnail": "https://i.ytimg.com/vi/69lmLakvDdE/hqdefault.jpg",
-      "publishedAt": "2026-12-01T20:53:53.000Z"
-    },
-    {
-      "id": "n_929bcf1b47",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "GTA 6, Crime, Money, Prison & the Biggest Jewel Thief in US History | Lex Fridman Podcast #505",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
-      "thumbnail": "https://i.ytimg.com/vi/v1X9Fqs5a14/hqdefault.jpg",
-      "publishedAt": "2026-11-19T03:15:09.000Z"
-    },
-    {
-      "id": "n_ba9a43a36e",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=2hJkprFnzhY",
-      "thumbnail": "https://i.ytimg.com/vi/2hJkprFnzhY/hqdefault.jpg",
-      "publishedAt": "2026-11-10T23:52:20.000Z"
-    },
-    {
-      "id": "n_f7ff187811",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Anthropic's best model now comes with a very long naughty list...",
-      "summary": "",
-      "source": "Fireship",
-      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
-      "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg",
-      "publishedAt": "2026-12-22T20:12:56.000Z"
-    },
-    {
-      "id": "n_f4d2d702a3",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Did Anthropic just kill Rust?",
-      "summary": "",
-      "source": "Fireship",
-      "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
-      "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg",
-      "publishedAt": "2026-12-21T20:12:46.000Z"
-    },
-    {
-      "id": "n_e53d259b92",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Computers have 11 years left to learn how to count...",
-      "summary": "",
-      "source": "Fireship",
-      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
-      "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg",
-      "publishedAt": "2026-12-18T17:06:49.000Z"
-    },
-    {
-      "id": "n_8d8b412732",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Jensen's worst month just got even worse...",
-      "summary": "",
-      "source": "Fireship",
-      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
-      "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hqdefault.jpg",
-      "publishedAt": "2026-12-16T21:15:00.000Z"
-    },
-    {
-      "id": "n_76bc947000",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "OnePlus 16 Review But I Respect Your Time",
-      "summary": "",
-      "source": "Marques Brownlee",
-      "url": "https://www.youtube.com/watch?v=UuPoIBXOttw",
-      "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
-      "publishedAt": "2026-12-23T21:05:39.000Z"
-    },
-    {
-      "id": "n_8abb6120a6",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "I'm Sorry for Starting This",
-      "summary": "",
-      "source": "Marques Brownlee",
-      "url": "https://www.youtube.com/watch?v=565uU9YEP18",
-      "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
-      "publishedAt": "2026-12-19T02:11:29.000Z"
-    },
-    {
-      "id": "n_3c84318eea",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Smartphone Awards 2026!",
-      "summary": "",
-      "source": "Marques Brownlee",
-      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
-      "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
-      "publishedAt": "2026-12-16T22:47:30.000Z"
     }
   ]
 }
