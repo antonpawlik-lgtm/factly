@@ -1,6 +1,83 @@
 {
-  "generatedAt": "2026-12-31T09:55:51.941Z",
+  "generatedAt": "2026-12-31T19:10:05.291Z",
   "items": [
+    {
+      "id": "n_2dd05abe6a",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+      "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+      "publishedAt": "2026-12-31T17:07:55.000Z"
+    },
+    {
+      "id": "n_272b331981",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
+      "summary": "Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Shows begrüßt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
+      "publishedAt": "2026-12-31T17:03:11.000Z"
+    },
+    {
+      "id": "n_60ae34d970",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+      "summary": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+      "publishedAt": "2026-12-31T16:49:39.000Z"
+    },
+    {
+      "id": "n_4007efcdc3",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+      "summary": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von R. Barth.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
+      "publishedAt": "2026-12-31T16:26:13.000Z"
+    },
+    {
+      "id": "n_5b3d46b3cd",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+      "summary": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
+      "publishedAt": "2026-12-31T15:47:30.000Z"
+    },
+    {
+      "id": "n_f47d0c485c",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Diese positiven Trends brachte 2026",
+      "summary": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bisch.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
+      "publishedAt": "2026-12-31T15:29:34.000Z"
+    },
+    {
+      "id": "n_f8195a17a6",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+      "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+      "publishedAt": "2026-12-31T15:05:58.000Z"
+    },
     {
       "id": "n_e2b38de764",
       "type": "news",
@@ -10,84 +87,40 @@
       "summary": "Nach dem Hauseinsturz in Leverkusen ermittelt die Staatsanwaltschaft wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen 56-jährigen Hausbewohner. Die Rettungsarbeiten wurden am Mittag beendet. Acht Tote wurden geborgen.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
-      "publishedAt": "2026-12-31T09:47:00.000Z"
+      "publishedAt": "2026-12-31T15:01:00.000Z"
     },
     {
-      "id": "n_70c2fc6a94",
+      "id": "n_3a61c9a878",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Trump setzt Importverbot für chinesische Autos in Kraft",
-      "summary": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesisch Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-      "publishedAt": "2026-12-31T09:39:06.000Z"
+      "headline": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
+      "summary": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-31T16:44:00.000Z"
     },
     {
-      "id": "n_114ffa520f",
+      "id": "n_9d89029c1a",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
-      "summary": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von S. Dodt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
-      "publishedAt": "2026-12-31T09:01:51.000Z"
+      "headline": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
+      "summary": "KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-31T12:27:00.000Z"
     },
     {
-      "id": "n_147efabefa",
+      "id": "n_959ceb11ec",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "de",
-      "headline": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-      "summary": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-      "publishedAt": "2026-12-31T08:09:28.000Z"
-    },
-    {
-      "id": "n_3c5e334f60",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
-      "summary": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
-      "publishedAt": "2026-12-31T07:46:08.000Z"
-    },
-    {
-      "id": "n_002fc50760",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
-      "summary": "Im Oktober stehen in Argentinien Präsidentschaftswahlen an. Der selbsternannte \"Anarcho-Kapitalist\" Milei hat angekündigt, wieder zu kandidieren. Nach drei Amtsjahren ist sein Land zunehmend gespalten. Von Kai Laufen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html",
-      "publishedAt": "2026-12-31T07:32:48.000Z"
-    },
-    {
-      "id": "n_f9ed10d22e",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
-      "summary": "Seit 120 Jahren sinkt am Times Square in New York kurz vor Mitternacht eine leuchtende Kugel herab. Der Ball Drop ist legendär. Wer dabei sein will, braucht Geduld - und sollte vorher zur Toilette gehen. Von M. Ganslmeier.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
-      "publishedAt": "2026-12-31T04:25:46.000Z"
-    },
-    {
-      "id": "n_bb80ecd463",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
-      "summary": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
-      "publishedAt": "2026-12-31T04:10:29.000Z"
+      "headline": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
+      "summary": "Wie rasant neue Technik den Kriegsalltag verändert, zeigte die Hilfsorganisation CADUS auf dem 40C3. Ruben Neugebauer erklärt im Interview, wie CADUS reagiert.",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "publishedAt": "2026-12-31T10:09:00.000Z"
     },
     {
       "id": "n_75978c3b14",
@@ -110,17 +143,6 @@
       "source": "heise online",
       "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
       "publishedAt": "2026-12-30T16:28:00.000Z"
-    },
-    {
-      "id": "n_3a61c9a878",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Website der französischen Nationalversammlung gekapert",
-      "summary": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-30T15:15:00.000Z"
     },
     {
       "id": "n_76d1b2d99b",
@@ -156,180 +178,169 @@
       "publishedAt": "2026-12-29T17:04:00.000Z"
     },
     {
-      "id": "n_15d124cb28",
+      "id": "n_fa74234538",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
-      "summary": "Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-28T07:42:00.000Z"
-    },
-    {
-      "id": "n_ce282731d7",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Kryptobörse Coinbase erleidet Cyberangriff",
-      "summary": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
-      "source": "heise online",
-      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "publishedAt": "2026-12-27T15:49:00.000Z"
-    },
-    {
-      "id": "n_328080701a",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall",
-      "summary": "Neuer Tesla kaputt, baugleicher Ersatz erst in Monaten lieferbar: Wer sich dann für ein teureres Modell entscheidet, bleibt auf dem Aufpreis sitzen. (Tesla, Elektroauto)",
+      "headline": "Gesundheitswesen: Gematik wurde gehackt - Entwarnung für Patienten",
+      "summary": "Bei einem Cyberangriff auf die Gematik sind nach Angaben der Gesellschaft Kontaktdaten abgezogen worden. Die Telematikinfrastruktur ist nicht betroffen. (Gematik, Gesundheitskarte)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/bgh-urteil-lange-lieferzeit-rechtfertigt-keinen-teureren-tesla-nach-unfall-2612-216848.html",
-      "publishedAt": "2026-12-31T09:54:01.000Z"
+      "url": "https://www.golem.de/news/gesundheitswesen-gematik-wurde-gehackt-entwarnung-fuer-patienten-2612-216859.html",
+      "publishedAt": "2026-12-31T13:33:02.000Z"
     },
     {
-      "id": "n_de64e535d6",
+      "id": "n_93c28bfb70",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Tesla: Cybercab fährt 80 km/h, im Winter und bei Regen gar nicht",
-      "summary": "Der Youtuber MKBHD ist einer der ersten Kunden des Tesla Cybercab. Laut einer eigenen Wette muss er sich eventuell den Kopf rasieren. (Tesla, Video-Community)",
+      "headline": "(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck",
+      "summary": "KI hat in einem Labor mit 40 virtuellen Routern bei der Fehlersuche geholfen. Admins können schon vor dem nächsten Patch handeln - wir erklären, wie. Ein Ratgebertext von Steffen Zahn (Router-Lücke, PHP)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/tesla-cybercab-faehrt-80-km-h-im-winter-und-bei-regen-gar-nicht-2612-216853.html",
-      "publishedAt": "2026-12-31T09:39:01.000Z"
+      "url": "https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html",
+      "publishedAt": "2026-12-31T12:30:02.000Z"
     },
     {
-      "id": "n_5daed7c507",
+      "id": "n_d8129f6c3a",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Die große Vorschau: Diese Sci-Fi- und Fantasy-Filme erwarten uns im Jahr 2027",
-      "summary": "Sonic und Godzilla, die Rückkehr der Spaceballs, Star Wars und Avengers - das alles und mehr gibt es im Jahr 2027. Von Peter Osteried (Science-Fiction, George Lucas)",
+      "headline": "USA: Trump setzt Importverbot für chinesische Autos in Kraft",
+      "summary": "Mindestens 15 Jahre darf China keine Autos in den USA verkaufen - mit Option auf endlose Verlängerung. (Politik, Donald Trump)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/die-grosse-vorschau-diese-sci-fi-und-fantasy-filme-erwarten-uns-im-jahr-2027-2612-215916.html",
-      "publishedAt": "2026-12-31T08:00:00.000Z"
+      "url": "https://www.golem.de/news/usa-trump-setzt-importverbot-fuer-chinesische-autos-in-kraft-2612-216858.html",
+      "publishedAt": "2026-12-31T12:27:02.000Z"
     },
     {
-      "id": "n_36ed06c189",
+      "id": "n_e921f95fd7",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Microsoft 365 nach dem Zero-Trust-Prinzip absichern",
-      "summary": "Zero Trust in Microsoft 365 verbindet Zugriffskontrollen mit dem Schutz sensibler Daten. Ein Online-Workshop zeigt, wie sich diese Maßnahmen umsetzen lassen. (Golem Karrierewelt, Server-Applikationen)",
+      "headline": "Südkorea: Nordkorea soll Kryptowerte für sieben Milliarden US-Dollar erbeutet haben",
+      "summary": "Der südkoreanische Geheimdienst schätzt Nordkoreas Kryptobeute 2026 auf umgerechnet 6,95 Milliarden US-Dollar, so viel wie nie zuvor. (Nordkorea, Cyberwar)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-microsoft-365-nach-dem-zero-trust-prinzip-absichern-2612-216808.html",
-      "publishedAt": "2026-12-31T06:15:01.000Z"
+      "url": "https://www.golem.de/news/suedkorea-nordkorea-soll-kryptowerte-fuer-sieben-milliarden-us-dollar-erbeutet-haben-2612-216857.html",
+      "publishedAt": "2026-12-31T12:12:01.000Z"
     },
     {
-      "id": "n_fef7a0cb63",
+      "id": "n_84c06f4023",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Anzeige: Sicherheitsbefunde mit KI auswerten und dokumentieren",
-      "summary": "KI in der IT-Sicherheit kann helfen, Befunde zu strukturieren. Ein Online-Workshop zeigt, wie Teams Ergebnisse prüfen und Empfehlungen daraus ableiten. (Golem Karrierewelt, Server-Applikationen)",
+      "headline": "57 Sekunden: KI knackt 15 Jahre alten Weltrekord in Super Mario Bros.",
+      "summary": "Der TAS-Speedrun in Super Mario Bros. von 4:54:032 Minuten wurde nicht nur unterboten, sondern fiel auf 57 Sekunden. (Claude, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/anzeige-sicherheitsbefunde-mit-ki-auswerten-und-dokumentieren-2612-216806.html",
-      "publishedAt": "2026-12-30T17:45:02.000Z"
+      "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
+      "publishedAt": "2026-12-31T11:47:02.000Z"
     },
     {
-      "id": "n_dd41cf125d",
+      "id": "n_a6a5a51988",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Keine EU-Genehmigung: PV-Branche befürchtet Fehlstart ins Solarjahr 2027",
-      "summary": "Die Koalition hat lange um die Reform des EEG gerungen. Nun gibt es noch keine EU-Genehmigung für die neuen Förderregeln für Solarstrom. (Solarenergie, Politik)",
+      "headline": "Künstliche Intelligenz: Für Metas KI-Chef sind Menschen \"behindert\" und \"dumm\"",
+      "summary": "Alexandr Wang erregte wegen düsterer Prognosen zu KI Aufmerksamkeit. Nun entschuldigt sich Metas KI-Chef ein bisschen. (KI, Mark Zuckerberg)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/keine-eu-genehmigung-pv-branche-befuerchtet-fehlstart-ins-solarjahr-2027-2612-216847.html",
-      "publishedAt": "2026-12-30T17:14:02.000Z"
+      "url": "https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html",
+      "publishedAt": "2026-12-31T11:14:01.000Z"
     },
     {
-      "id": "n_222687f87c",
+      "id": "n_6663de68b8",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "(g+) Private Finanzplanung: Fünf Wege zu einem besseren Umgang mit Geld",
-      "summary": "Die Financial Times hat Finanzexperten befragt und ausprobiert, wie KI beim Umgang mit Geld helfen kann. Unsere heutige Leseempfehlung. Von Claer Barrett (Finanzen, KI)",
+      "headline": "SpaceX: Hat das Starship den Heiligen Gral der Raumfahrt gefunden?",
+      "summary": "SpaceX will mit nur einem Flug schnelle und vollständige Wiederverwendung gezeigt haben und schweigt über Probleme und Geschäftsmodelle. Eine Analyse von Frank Wunderlich-Pfeiffer (Starship, Rechenzentrum)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/private-finanzplanung-fuenf-wege-zu-einem-besseren-umgang-mit-geld-2612-216834.html",
-      "publishedAt": "2026-12-30T17:00:02.000Z"
+      "url": "https://www.golem.de/news/spacex-hat-das-starship-den-heiligen-gral-der-raumfahrt-gefunden-2612-216840.html",
+      "publishedAt": "2026-12-31T11:00:02.000Z"
     },
     {
-      "id": "n_d3da39568f",
+      "id": "n_62b4978a0b",
       "type": "news",
       "topic": "tech",
       "lang": "de",
-      "headline": "Shaheds und Co.: Der Mann, der tonnenweise Drohnen aus der Ukraine mitnimmt",
-      "summary": "Der Museumsdirektor Enno Lenze und sein Team analysieren diverse Drohnen, die in der Ukraine teils einfach auf dem Boden liegen. Eine Drohne lief mit Ubuntu. (40C3, CCC)",
+      "headline": "SpaceX: Grok soll heimlich mit Claude trainiert worden sein",
+      "summary": "SpaceX soll seinen Chatbot Grok unerlaubt mit KI-Modellen von Anthropic trainiert haben. Nach einer Beschwerde wurde der Zugang gesperrt. (Anthropic, KI)",
       "source": "Golem.de",
-      "url": "https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html",
-      "publishedAt": "2026-12-30T15:23:01.000Z"
+      "url": "https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html",
+      "publishedAt": "2026-12-31T10:09:01.000Z"
+    },
+    {
+      "id": "n_64abe42cc1",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T18:59:27.000Z"
     },
     {
       "id": "n_3107503c56",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Dozens feared dead after avalanche buries Kashmir village",
-      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T09:34:08.000Z"
+      "publishedAt": "2026-12-31T17:53:40.000Z"
     },
     {
-      "id": "n_214d16d03a",
+      "id": "n_917879f5e6",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "headline": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T08:35:33.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T17:09:13.000Z"
     },
     {
-      "id": "n_97525aedf2",
+      "id": "n_228565cdf8",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "headline": "Why has the US banned Chinese cars?",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T08:27:19.000Z"
-    },
-    {
-      "id": "n_4cde75a1bd",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T07:20:23.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T15:16:36.000Z"
     },
     {
       "id": "n_201de138a4",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T06:49:42.000Z"
+      "publishedAt": "2026-12-31T14:55:56.000Z"
     },
     {
-      "id": "n_c5f17a5866",
+      "id": "n_fea2c35370",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Former Liberia vice-president ordered back to prison over drug charges",
-      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T06:48:52.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T12:33:17.000Z"
+    },
+    {
+      "id": "n_9a6fa19248",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T11:08:35.000Z"
     },
     {
       "id": "n_1e6b3f29ff",
@@ -340,18 +351,18 @@
       "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T06:32:41.000Z"
+      "publishedAt": "2026-12-31T10:52:37.000Z"
     },
     {
-      "id": "n_64abe42cc1",
+      "id": "n_4cde75a1bd",
       "type": "news",
-      "topic": "general",
+      "topic": "tech",
       "lang": "en",
-      "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "headline": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T02:19:56.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T07:20:23.000Z"
     },
     {
       "id": "n_b8248b618d",
@@ -431,6 +442,28 @@
       "publishedAt": "2026-12-28T03:37:58.000Z"
     },
     {
+      "id": "n_32b8cd412e",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "publishedAt": "2026-12-31T13:00:55.000Z"
+    },
+    {
+      "id": "n_a35d7b9d38",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "The best cars Ars Technica drove in 2026",
+      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "publishedAt": "2026-12-31T12:00:03.000Z"
+    },
+    {
       "id": "n_94bb679db6",
       "type": "news",
       "topic": "tech",
@@ -497,26 +530,15 @@
       "publishedAt": "2026-12-29T18:10:01.000Z"
     },
     {
-      "id": "n_5d6ba2c1d2",
+      "id": "n_c6effd7a31",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "publishedAt": "2026-12-29T13:00:18.000Z"
-    },
-    {
-      "id": "n_5a9f6d12c2",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Film Technica: Our top picks for the best films of 2026",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "publishedAt": "2026-12-29T12:00:15.000Z"
+      "headline": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion p",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
     },
     {
       "id": "n_cbb9f8e25f",
@@ -593,17 +615,6 @@
       "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "publishedAt": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "id": "n_0c742d8bac",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears ",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "publishedAt": "2026-12-29T13:00:00.000Z"
     },
     {
@@ -695,6 +706,28 @@
       "publishedAt": "2026-12-16T13:30:00.000Z"
     },
     {
+      "id": "n_d7cb393fc2",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "publishedAt": "2026-12-31T11:00:00.000Z"
+    },
+    {
+      "id": "n_0ed5fc9d3d",
+      "type": "news",
+      "topic": "ai",
+      "lang": "en",
+      "headline": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "publishedAt": "2026-12-31T10:30:00.000Z"
+    },
+    {
       "id": "n_40943452b7",
       "type": "news",
       "topic": "ai",
@@ -761,26 +794,15 @@
       "publishedAt": "2026-12-27T11:00:00.000Z"
     },
     {
-      "id": "n_a099ac1c82",
+      "id": "n_5ad9c8e16b",
       "type": "news",
       "topic": "ai",
       "lang": "en",
-      "headline": "It’s Official. I’m a Widget Guy Now",
-      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "publishedAt": "2026-12-27T10:30:00.000Z"
-    },
-    {
-      "id": "n_c2ac9fa1e6",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "publishedAt": "2026-12-26T10:30:00.000Z"
+      "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-30T00:00:00.000Z"
     },
     {
       "id": "n_a1a890e0b6",
@@ -860,15 +882,16 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
-      "id": "n_19e31c1d63",
-      "type": "news",
-      "topic": "ai",
+      "id": "n_1a58c86108",
+      "type": "video",
+      "topic": "video",
       "lang": "en",
-      "headline": "Hugging Face Memo Series",
+      "headline": "What Anthropic Just Slipped Onto Your Computer",
       "summary": "",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "publishedAt": "2026-12-16T12:20:44.000Z"
+      "source": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "thumbnail": "https://i.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+      "publishedAt": "2026-12-31T10:15:08.000Z"
     },
     {
       "id": "n_b9e429e4d9",
