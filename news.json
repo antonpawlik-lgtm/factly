@@ -1,6 +1,83 @@
 {
-  "generatedAt": "2027-01-01T10:24:51.346Z",
+  "generatedAt": "2027-01-01T19:09:51.702Z",
   "items": [
+    {
+      "id": "n_301ebd5510",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+      "summary": "Ein schwerer Sturm hat Frankreich getroffen, 400.000 Haushalte waren zeitweise ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+      "publishedAt": "2027-01-01T19:00:49.000Z"
+    },
+    {
+      "id": "n_ef190623b2",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+      "summary": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+      "publishedAt": "2027-01-01T17:45:53.000Z"
+    },
+    {
+      "id": "n_7de7483ad7",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Debatte über Böllerverbot auch zu Neujahr",
+      "summary": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
+      "publishedAt": "2027-01-01T17:38:20.000Z"
+    },
+    {
+      "id": "n_4bd05894d9",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+      "summary": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
+      "publishedAt": "2027-01-01T16:09:13.000Z"
+    },
+    {
+      "id": "n_3393f2b743",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+      "summary": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+      "publishedAt": "2027-01-01T15:46:07.000Z"
+    },
+    {
+      "id": "n_606662f370",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+      "summary": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
+      "publishedAt": "2027-01-01T15:20:02.000Z"
+    },
+    {
+      "id": "n_42172e9cb1",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Mindestlohn auf 14,60 Euro gestiegen",
+      "summary": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+      "publishedAt": "2027-01-01T14:54:06.000Z"
+    },
     {
       "id": "n_0ced1e3b44",
       "type": "news",
@@ -10,84 +87,7 @@
       "summary": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-      "publishedAt": "2027-01-01T10:01:00.000Z"
-    },
-    {
-      "id": "n_a1098dd649",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-      "summary": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-      "publishedAt": "2027-01-01T09:10:58.000Z"
-    },
-    {
-      "id": "n_1d9bd49654",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
-      "summary": "In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
-      "publishedAt": "2027-01-01T08:49:42.000Z"
-    },
-    {
-      "id": "n_17e737b34a",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-      "summary": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen. .",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
-      "publishedAt": "2027-01-01T08:26:28.000Z"
-    },
-    {
-      "id": "n_bcdd2a522f",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
-      "summary": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
-      "publishedAt": "2027-01-01T08:01:21.000Z"
-    },
-    {
-      "id": "n_357e7d3351",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "tagesschau live: So finden Sie unsere Live-Nachrichten",
-      "summary": "Neues Jahr, neues Angebot: Heute beginnt mit tagesschau live eine stärkere digitale Ausrichtung der tagesschau. Es gibt aktuelle Nachrichten, Livebilder und Einordnungen in gewohnter Qualität - heute auch im linearen Programm von phoenix.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/mehr/tagesschau-live-nachrichten-100.html",
-      "publishedAt": "2027-01-01T07:14:52.000Z"
-    },
-    {
-      "id": "n_9c29d50d5f",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
-      "summary": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/benzin-preise-tankrabatt-ende-100.html",
-      "publishedAt": "2027-01-01T06:59:00.000Z"
-    },
-    {
-      "id": "n_f690059e51",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
-      "summary": "In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben. Heute ist die Gemeinschaftswährung nicht mehr wegzudenken. Von Klaus-Rainer Jackisch.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
-      "publishedAt": "2027-01-01T06:42:01.000Z"
+      "publishedAt": "2027-01-01T14:06:00.000Z"
     },
     {
       "id": "n_3a61c9a878",
@@ -178,6 +178,50 @@
       "publishedAt": "2026-12-29T17:04:00.000Z"
     },
     {
+      "id": "n_0c6a38def1",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden",
+      "summary": "Bei Störungen prasseln oft zahlreiche Ansagen auf Bahnreisende ein. Bahn-Chefin Palla will das mit individuellen Informationen per KI ändern. (Deutsche Bahn, KI)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html",
+      "publishedAt": "2027-01-01T12:37:02.000Z"
+    },
+    {
+      "id": "n_84436a6ec3",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen",
+      "summary": "Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben. (Jugendschutz, Zensur)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html",
+      "publishedAt": "2027-01-01T11:58:01.000Z"
+    },
+    {
+      "id": "n_70d2d80cb4",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "NSA: US-Behörden wollen verbreitete Kryptografieverfahren schneller abschaffen",
+      "summary": "Die USA erhöhen das Tempo beim Umstieg auf quantensichere Verschlüsselung. Das könnte auch Folgen für Kryptowährungen haben. (NSA, Datenschutz)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html",
+      "publishedAt": "2027-01-01T11:23:01.000Z"
+    },
+    {
+      "id": "n_deef634fe3",
+      "type": "news",
+      "topic": "tech",
+      "lang": "de",
+      "headline": "Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte",
+      "summary": "Eine KI von OpenAI liefert potenziell bahnbrechende Erkenntnisse zu Einsteins Relativitätstheorie und weiteren großen Rätseln der Wissenschaft. (OpenAI, KI)",
+      "source": "Golem.de",
+      "url": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html",
+      "publishedAt": "2027-01-01T10:50:02.000Z"
+    },
+    {
       "id": "n_49a7db113f",
       "type": "news",
       "topic": "tech",
@@ -222,136 +266,92 @@
       "publishedAt": "2026-12-31T12:30:02.000Z"
     },
     {
-      "id": "n_d8129f6c3a",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "USA: Trump setzt Importverbot für chinesische Autos in Kraft",
-      "summary": "Mindestens 15 Jahre darf China keine Autos in den USA verkaufen - mit Option auf endlose Verlängerung. (Politik, Donald Trump)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/usa-trump-setzt-importverbot-fuer-chinesische-autos-in-kraft-2612-216858.html",
-      "publishedAt": "2026-12-31T12:27:02.000Z"
-    },
-    {
-      "id": "n_e921f95fd7",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Südkorea: Nordkorea soll Kryptowerte für sieben Milliarden US-Dollar erbeutet haben",
-      "summary": "Der südkoreanische Geheimdienst schätzt Nordkoreas Kryptobeute 2026 auf umgerechnet 6,95 Milliarden US-Dollar, so viel wie nie zuvor. (Nordkorea, Cyberwar)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/suedkorea-nordkorea-soll-kryptowerte-fuer-sieben-milliarden-us-dollar-erbeutet-haben-2612-216857.html",
-      "publishedAt": "2026-12-31T12:12:01.000Z"
-    },
-    {
-      "id": "n_84c06f4023",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "57 Sekunden: KI knackt 15 Jahre alten Weltrekord in Super Mario Bros.",
-      "summary": "Der TAS-Speedrun in Super Mario Bros. von 4:54:032 Minuten wurde nicht nur unterboten, sondern fiel auf 57 Sekunden. (Claude, KI)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
-      "publishedAt": "2026-12-31T11:47:02.000Z"
-    },
-    {
-      "id": "n_a6a5a51988",
-      "type": "news",
-      "topic": "tech",
-      "lang": "de",
-      "headline": "Künstliche Intelligenz: Für Metas KI-Chef sind Menschen \"behindert\" und \"dumm\"",
-      "summary": "Alexandr Wang erregte wegen düsterer Prognosen zu KI Aufmerksamkeit. Nun entschuldigt sich Metas KI-Chef ein bisschen. (KI, Mark Zuckerberg)",
-      "source": "Golem.de",
-      "url": "https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html",
-      "publishedAt": "2026-12-31T11:14:01.000Z"
-    },
-    {
-      "id": "n_3ccf670547",
+      "id": "n_85e3859ab4",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "US working to get stranded Americans out of Cuba, Trump says",
-      "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+      "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T10:08:20.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T18:18:02.000Z"
     },
     {
-      "id": "n_e044c17659",
+      "id": "n_56bedb179c",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "headline": "Truck explosion in New York City injures at least three",
+      "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T10:06:43.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T17:52:19.000Z"
     },
     {
-      "id": "n_0f7c6d1f6b",
+      "id": "n_02eb53c2e0",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T06:13:43.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T17:37:50.000Z"
     },
     {
-      "id": "n_f98e7f950a",
+      "id": "n_707866bd52",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "headline": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T04:10:27.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T17:12:38.000Z"
     },
     {
       "id": "n_f33bc30257",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "headline": "Powerful storm threatens second tornado near Los Angeles",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T02:52:11.000Z"
+      "publishedAt": "2027-01-01T16:37:30.000Z"
     },
     {
-      "id": "n_64abe42cc1",
+      "id": "n_b03f61a693",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T02:43:08.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T16:22:45.000Z"
     },
     {
-      "id": "n_5860664b91",
+      "id": "n_45cfb516f5",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "headline": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T01:08:55.000Z"
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T15:21:46.000Z"
     },
     {
-      "id": "n_755a75d505",
+      "id": "n_02bb7b1c3f",
       "type": "news",
       "topic": "general",
       "lang": "en",
-      "headline": "South Africans turn to drones to help tackle sky-high crime rate",
-      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "headline": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T00:38:44.000Z"
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T14:39:55.000Z"
     },
     {
       "id": "n_4cde75a1bd",
@@ -442,6 +442,61 @@
       "publishedAt": "2026-12-28T03:37:58.000Z"
     },
     {
+      "id": "n_c963a1607a",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Bacterial debris can reset cells' internal clocks",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "publishedAt": "2027-01-01T17:01:02.000Z"
+    },
+    {
+      "id": "n_b37f8985f9",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "publishedAt": "2027-01-01T16:21:15.000Z"
+    },
+    {
+      "id": "n_2a237d2655",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "publishedAt": "2027-01-01T14:11:07.000Z"
+    },
+    {
+      "id": "n_a50bf715e4",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Strange prehistoric squid was the chunkiest of its kind",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "id": "n_b9e991443f",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "publishedAt": "2027-01-01T12:00:59.000Z"
+    },
+    {
       "id": "n_32b8cd412e",
       "type": "news",
       "topic": "tech",
@@ -475,59 +530,26 @@
       "publishedAt": "2026-12-30T21:07:58.000Z"
     },
     {
-      "id": "n_cb5f06b929",
+      "id": "n_953292800c",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "The Trump Administration doesn't have a science policy; it has four",
-      "summary": "The administration's approach to science is even more confused than it needs to be.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-      "publishedAt": "2026-12-30T20:12:33.000Z"
+      "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported ea",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47.000Z"
     },
     {
-      "id": "n_5b91923a49",
+      "id": "n_c6fd94d540",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "publishedAt": "2026-12-30T13:00:27.000Z"
-    },
-    {
-      "id": "n_35bd4104f8",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-      "publishedAt": "2026-12-30T12:00:04.000Z"
-    },
-    {
-      "id": "n_1fd12c35b2",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Politics overrules personal experience: partisanship and antidepressants",
-      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "publishedAt": "2026-12-29T20:41:40.000Z"
-    },
-    {
-      "id": "n_23cc178214",
-      "type": "news",
-      "topic": "tech",
-      "lang": "en",
-      "headline": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "publishedAt": "2026-12-29T18:10:01.000Z"
+      "headline": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for fr",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
     },
     {
       "id": "n_c6effd7a31",
@@ -594,28 +616,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "publishedAt": "2026-12-29T22:44:41.000Z"
-    },
-    {
-      "id": "n_91e4d69ff7",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warr",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "publishedAt": "2026-12-29T13:57:14.000Z"
-    },
-    {
-      "id": "n_6577ca1e06",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "publishedAt": "2026-12-29T13:00:00.000Z"
     },
     {
       "id": "n_28332c2619",
@@ -802,7 +802,7 @@
       "summary": "",
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "publishedAt": "2026-12-30T00:00:00.000Z"
+      "publishedAt": "2026-12-31T00:00:00.000Z"
     },
     {
       "id": "n_a1a890e0b6",
@@ -898,7 +898,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+      "headline": "AI Cyberattacks, Breaking Encryption, Spying, Hacking & Software Exploits | Lex Fridman Podcast #508",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
