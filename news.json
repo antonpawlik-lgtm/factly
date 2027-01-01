@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-31T19:10:05.291Z",
+  "generatedAt": "2027-01-01T01:43:23.080Z",
   "items": [
+    {
+      "id": "n_0ced1e3b44",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+      "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht überall mitspielt.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "publishedAt": "2027-01-01T01:15:51.000Z"
+    },
+    {
+      "id": "n_f8195a17a6",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+      "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+      "publishedAt": "2026-12-31T19:18:26.000Z"
+    },
     {
       "id": "n_2dd05abe6a",
       "type": "news",
@@ -66,28 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
       "publishedAt": "2026-12-31T15:29:34.000Z"
-    },
-    {
-      "id": "n_f8195a17a6",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-      "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-      "publishedAt": "2026-12-31T15:05:58.000Z"
-    },
-    {
-      "id": "n_e2b38de764",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen",
-      "summary": "Nach dem Hauseinsturz in Leverkusen ermittelt die Staatsanwaltschaft wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen 56-jährigen Hausbewohner. Die Rettungsarbeiten wurden am Mittag beendet. Acht Tote wurden geborgen.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
-      "publishedAt": "2026-12-31T15:01:00.000Z"
     },
     {
       "id": "n_3a61c9a878",
@@ -266,6 +266,83 @@
       "publishedAt": "2026-12-31T10:09:01.000Z"
     },
     {
+      "id": "n_5860664b91",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T01:08:55.000Z"
+    },
+    {
+      "id": "n_f98e7f950a",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T23:49:15.000Z"
+    },
+    {
+      "id": "n_3a5b7fcc36",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T22:01:34.000Z"
+    },
+    {
+      "id": "n_3ccf670547",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:46:27.000Z"
+    },
+    {
+      "id": "n_214d16d03a",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:12:28.000Z"
+    },
+    {
+      "id": "n_4a6f352648",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:09:02.000Z"
+    },
+    {
+      "id": "n_201de138a4",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T20:15:31.000Z"
+    },
+    {
       "id": "n_64abe42cc1",
       "type": "news",
       "topic": "general",
@@ -275,83 +352,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T18:59:27.000Z"
-    },
-    {
-      "id": "n_3107503c56",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T17:53:40.000Z"
-    },
-    {
-      "id": "n_917879f5e6",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T17:09:13.000Z"
-    },
-    {
-      "id": "n_228565cdf8",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Why has the US banned Chinese cars?",
-      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T15:16:36.000Z"
-    },
-    {
-      "id": "n_201de138a4",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T14:55:56.000Z"
-    },
-    {
-      "id": "n_fea2c35370",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T12:33:17.000Z"
-    },
-    {
-      "id": "n_9a6fa19248",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T11:08:35.000Z"
-    },
-    {
-      "id": "n_1e6b3f29ff",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T10:52:37.000Z"
     },
     {
       "id": "n_4cde75a1bd",
@@ -894,6 +894,18 @@
       "publishedAt": "2026-12-31T10:15:08.000Z"
     },
     {
+      "id": "n_9bdda1c4f5",
+      "type": "video",
+      "topic": "video",
+      "lang": "en",
+      "headline": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+      "summary": "",
+      "source": "Lex Fridman",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "thumbnail": "https://i.ytimg.com/vi/NljjYWP_4g0/hqdefault.jpg",
+      "publishedAt": "2026-12-31T23:18:28.000Z"
+    },
+    {
       "id": "n_b9e429e4d9",
       "type": "video",
       "topic": "video",
@@ -928,18 +940,6 @@
       "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
       "thumbnail": "https://i.ytimg.com/vi/v1X9Fqs5a14/hqdefault.jpg",
       "publishedAt": "2026-11-19T03:15:09.000Z"
-    },
-    {
-      "id": "n_ba9a43a36e",
-      "type": "video",
-      "topic": "video",
-      "lang": "en",
-      "headline": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
-      "summary": "",
-      "source": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=2hJkprFnzhY",
-      "thumbnail": "https://i.ytimg.com/vi/2hJkprFnzhY/hqdefault.jpg",
-      "publishedAt": "2026-11-10T23:52:20.000Z"
     },
     {
       "id": "n_f7ff187811",
