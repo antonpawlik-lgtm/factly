@@ -1,16 +1,49 @@
 {
-  "generatedAt": "2027-01-01T19:09:51.702Z",
+  "generatedAt": "2027-01-02T01:44:42.664Z",
   "items": [
+    {
+      "id": "n_b99d336203",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
+      "summary": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+      "publishedAt": "2027-01-02T01:11:45.000Z"
+    },
+    {
+      "id": "n_c2e4a3dec1",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "USA und Israel greifen Iran an",
+      "summary": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+      "publishedAt": "2027-01-02T00:02:49.000Z"
+    },
     {
       "id": "n_301ebd5510",
       "type": "news",
       "topic": "general",
       "lang": "de",
       "headline": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-      "summary": "Ein schwerer Sturm hat Frankreich getroffen, 400.000 Haushalte waren zeitweise ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+      "summary": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
-      "publishedAt": "2027-01-01T19:00:49.000Z"
+      "publishedAt": "2027-01-01T19:52:14.000Z"
+    },
+    {
+      "id": "n_31b770a086",
+      "type": "news",
+      "topic": "general",
+      "lang": "de",
+      "headline": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
+      "summary": "Kommende Woche trifft sich die CSU zu ihrer traditionellen Klausur - und da soll es auch um die Autoindustrie gehen. Um den Verkauf heimischer E-Autos voranzubringen, will die CSU die staatliche Förderung am Produktionsstandort ausrichten.",
+      "source": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
+      "publishedAt": "2027-01-01T19:41:36.000Z"
     },
     {
       "id": "n_ef190623b2",
@@ -55,39 +88,6 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
       "publishedAt": "2027-01-01T15:46:07.000Z"
-    },
-    {
-      "id": "n_606662f370",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
-      "summary": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
-      "publishedAt": "2027-01-01T15:20:02.000Z"
-    },
-    {
-      "id": "n_42172e9cb1",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Mindestlohn auf 14,60 Euro gestiegen",
-      "summary": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
-      "publishedAt": "2027-01-01T14:54:06.000Z"
-    },
-    {
-      "id": "n_0ced1e3b44",
-      "type": "news",
-      "topic": "general",
-      "lang": "de",
-      "headline": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-      "summary": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
-      "source": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-      "publishedAt": "2027-01-01T14:06:00.000Z"
     },
     {
       "id": "n_3a61c9a878",
@@ -266,6 +266,61 @@
       "publishedAt": "2026-12-31T12:30:02.000Z"
     },
     {
+      "id": "n_c61786dbb8",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T23:42:46.000Z"
+    },
+    {
+      "id": "n_b03f61a693",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T22:20:53.000Z"
+    },
+    {
+      "id": "n_f33bc30257",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T21:48:47.000Z"
+    },
+    {
+      "id": "n_56bedb179c",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Truck explosion in New York City injures eight people",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T20:38:39.000Z"
+    },
+    {
+      "id": "n_a7e4a9dd50",
+      "type": "news",
+      "topic": "general",
+      "lang": "en",
+      "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T19:52:32.000Z"
+    },
+    {
       "id": "n_85e3859ab4",
       "type": "news",
       "topic": "general",
@@ -275,17 +330,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T18:18:02.000Z"
-    },
-    {
-      "id": "n_56bedb179c",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Truck explosion in New York City injures at least three",
-      "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T17:52:19.000Z"
     },
     {
       "id": "n_02eb53c2e0",
@@ -308,50 +352,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T17:12:38.000Z"
-    },
-    {
-      "id": "n_f33bc30257",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Powerful storm threatens second tornado near Los Angeles",
-      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T16:37:30.000Z"
-    },
-    {
-      "id": "n_b03f61a693",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T16:22:45.000Z"
-    },
-    {
-      "id": "n_45cfb516f5",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T15:21:46.000Z"
-    },
-    {
-      "id": "n_02bb7b1c3f",
-      "type": "news",
-      "topic": "general",
-      "lang": "en",
-      "headline": "As war drags on, what are Russians' hopes and fears for 2027?",
-      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T14:39:55.000Z"
     },
     {
       "id": "n_4cde75a1bd",
@@ -442,6 +442,17 @@
       "publishedAt": "2026-12-28T03:37:58.000Z"
     },
     {
+      "id": "n_fad64511b3",
+      "type": "news",
+      "topic": "tech",
+      "lang": "en",
+      "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "publishedAt": "2027-01-01T19:01:50.000Z"
+    },
+    {
       "id": "n_c963a1607a",
       "type": "news",
       "topic": "tech",
@@ -519,15 +530,15 @@
       "publishedAt": "2026-12-31T12:00:03.000Z"
     },
     {
-      "id": "n_94bb679db6",
+      "id": "n_51d23a277c",
       "type": "news",
-      "topic": "tech",
+      "topic": "ai",
       "lang": "en",
-      "headline": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-      "publishedAt": "2026-12-30T21:07:58.000Z"
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the mo",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31.000Z"
     },
     {
       "id": "n_953292800c",
@@ -605,17 +616,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "publishedAt": "2026-12-30T11:00:48.000Z"
-    },
-    {
-      "id": "n_f8c877cc7f",
-      "type": "news",
-      "topic": "ai",
-      "lang": "en",
-      "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his compan",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "publishedAt": "2026-12-29T22:44:41.000Z"
     },
     {
       "id": "n_28332c2619",
@@ -934,7 +934,7 @@
       "type": "video",
       "topic": "video",
       "lang": "en",
-      "headline": "GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
+      "headline": "GTA 6, Money, Gangs, Crime, Prison & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
       "summary": "",
       "source": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
